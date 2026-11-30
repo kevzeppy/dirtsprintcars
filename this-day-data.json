@@ -659,7 +659,10 @@
       "Official USAC release and results: \"Seavey Scores Chase Johnson Classic, Breaks USAC Midget Win Drought at Merced\" (Nov. 22, 2025) https://www.usacracing.com/news/merced-usac-midget-results-nov-22-2025",
       "The Third Turn (event page): https://www.thethirdturn.com/wiki/2025_Chase_Johnson_Classic_Midget_Feature",
       "Race Pro Weekly reprint of the USAC release (Nov. 24, 2025)"
-    ]
+    ],
+    "photo": "images/tdih/2025-chase-johnson-classic-logan-seavey.jpg",
+    "photo_credit": "Photo: Rich Forman / USAC",
+    "photo_source_url": "https://www.usacracing.com/news/merced-usac-midget-results-nov-22-2025"
   },
   {
     "date": "2025-11-22",
@@ -769,7 +772,10 @@
     "verification_sources": [
       "USAC Media release (Nov 25, 2023 dateline)",
       "NBC Sports (Nov 26, 2023)"
-    ]
+    ],
+    "photo": "images/tdih/2023-turkey-night-kyle-larson.jpg",
+    "photo_credit": "Photo: Rich Forman / USAC",
+    "photo_source_url": "https://www.usacracing.com/news/four-score-larson-gets-turkey-night-win-4-at-ventura"
   },
   {
     "date": "2025-11-25",
@@ -907,7 +913,10 @@
     "verification": "single-source",
     "verification_sources": [
       "The Third Turn (event page + season log, same publisher)"
-    ]
+    ],
+    "photo": "images/tdih/2025-turkey-night-corey-day.jpg",
+    "photo_credit": "Photo: Rich Forman / USAC",
+    "photo_source_url": "https://www.usacracing.com/news/turkey-night-grand-prix-results-nov-29-2025"
   },
   {
     "date": "2025-11-29",
@@ -944,7 +953,10 @@
       "RacingJunk News",
       "NBC Sports",
       "Wikipedia Turkey Night winners list"
-    ]
+    ],
+    "photo": "images/tdih/2024-turkey-night-corey-day.jpg",
+    "photo_credit": "Photo: Rich Forman / USAC",
+    "photo_source_url": "https://www.usacracing.com/news/turkey-night-grand-prix-results-nov-30-2024"
   },
   {
     "date": "2025-11-30",
@@ -2034,7 +2046,10 @@
     "verification": "single-source",
     "verification_sources": [
       "The Third Turn (event page + season log, same publisher)"
-    ]
+    ],
+    "photo": "images/tdih/2026-dirtcar-nationals-n1-spencer-bayston.jpg",
+    "photo_credit": "Photo: Tyler Carr / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/end-of-the-rocky-road-spencer-bayston-returns-to-victory-lane-in-volusia-thriller-to-open-2026-season/"
   },
   {
     "date": "2026-02-04",
@@ -2102,7 +2117,10 @@
     "verification": "single-source",
     "verification_sources": [
       "The Third Turn (event page + season log, same publisher)"
-    ]
+    ],
+    "photo": "images/tdih/2025-dirtcar-nationals-n2-christopher-bell.jpg",
+    "photo_credit": "Photo: Trent Gower / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/cbells-back-christopher-bell-fends-off-larson-for-first-world-of-outlaws-win-in-six-years/"
   },
   {
     "date": "2026-02-06",
@@ -2136,7 +2154,10 @@
     "verification": "single-source",
     "verification_sources": [
       "The Third Turn (event page + season log, same publisher)"
-    ]
+    ],
+    "photo": "images/tdih/2025-dirtcar-nationals-n3-kyle-larson.jpg",
+    "photo_credit": "Photo: Trent Gower / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/got-a-gator-kyle-larson-leads-every-lap-for-first-volusia-victory-with-world-of-outlaws/"
   },
   {
     "date": "2026-02-07",
@@ -2170,7 +2191,10 @@
     "verification": "single-source",
     "verification_sources": [
       "The Third Turn (event page + season log, same publisher)"
-    ]
+    ],
+    "photo": "images/tdih/2025-dirtcar-nationals-n4-kyle-larson.jpg",
+    "photo_credit": "Photo: Trent Gower / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/grabbin-gators-kyle-larson-tops-dirtcar-nationals-finale-claims-big-gator-title/"
   },
   {
     "date": "2026-02-08",
@@ -3093,7 +3117,10 @@
     "verification": "single-source",
     "verification_sources": [
       "The Third Turn (event page + season log, same publisher)"
-    ]
+    ],
+    "photo": "images/tdih/2025-cowtown-n1-gio-scelzi.jpg",
+    "photo_credit": "Photo: Trent Gower / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/texas-hot-sauce-scelzi-fends-off-gravel-for-first-2025-world-of-outlaws-victory/"
   },
   {
     "date": "2026-03-14",
@@ -3127,7 +3154,10 @@
     "verification": "single-source",
     "verification_sources": [
       "The Third Turn (event page + season log, same publisher)"
-    ]
+    ],
+    "photo": "images/tdih/2025-cowtown-n2-buddy-kofoid.jpg",
+    "photo_credit": "Photo: Trent Gower / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/buddys-back-kofoid-bests-hafertepe-jr-in-traffic-for-first-win-of-season/"
   },
   {
     "date": "2026-03-16",
@@ -4325,7 +4355,9 @@
     "verification": "single-source",
     "verification_sources": [
       "The Third Turn (event page + season log, same publisher)"
-    ]
+    ],
+    "photo": "images/tdih/2020-knoxville-invitational-david-gravel.jpg",
+    "photo_credit": "Photo: Trent Gower / World of Outlaws"
   },
   {
     "date": "2026-05-08",
@@ -5608,7 +5640,10 @@
     "verification": "single-source",
     "verification_sources": [
       "The Third Turn (event page + season log, same publisher)"
-    ]
+    ],
+    "photo": "images/tdih/2026-husets-high-bank-nationals-david-gravel.jpg",
+    "photo_credit": "Photo: Tyler Carr / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/making-the-boss-proud-david-gravel-dominates-husets-high-bank-nationals-for-record-payday/"
   },
   {
     "date": "2026-06-20",
@@ -6499,7 +6534,10 @@
     "verification_sources": [
       "The Third Turn event table",
       "Wikipedia Kings Royal winners table"
-    ]
+    ],
+    "photo": "images/tdih/2026-kings-royal-anthony-macri.jpg",
+    "photo_credit": "Photo: Tyler Carr / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/king-anthony-xliii-anthony-macri-makes-history-with-second-straight-eldora-kings-royal-crown/"
   },
   {
     "date": "2026-07-18",
@@ -6534,7 +6572,10 @@
     "verification_sources": [
       "The Third Turn event table",
       "Wikipedia Kings Royal winners table"
-    ]
+    ],
+    "photo": "images/tdih/2025-kings-royal-anthony-macri.jpg",
+    "photo_credit": "Photo: Trent Gower / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/king-anthony-xlii-macri-takes-the-kings-royal-crown-from-eldora-to-pennsylvania/"
   },
   {
     "date": "2026-07-19",
@@ -6569,7 +6610,10 @@
     "verification_sources": [
       "The Third Turn event table",
       "Wikipedia Kings Royal winners table"
-    ]
+    ],
+    "photo": "images/tdih/2024-kings-royal-david-gravel.jpg",
+    "photo_credit": "Photo: Trent Gower / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/king-david-xli-david-gravel-bests-donny-schatz-in-a-thriller-for-first-kings-royal-crown/"
   },
   {
     "date": "2026-07-20",
@@ -6603,7 +6647,9 @@
     "verification": "single-source",
     "verification_sources": [
       "The Third Turn (event page + season log, same publisher)"
-    ]
+    ],
+    "photo": "images/tdih/2020-silver-cup-donny-schatz.jpg",
+    "photo_credit": "Photo: Trent Gower / World of Outlaws"
   },
   {
     "date": "2026-07-21",
@@ -7183,7 +7229,10 @@
     "verification_sources": [
       "The Third Turn event table",
       "Wikipedia Knoxville Nationals winners table"
-    ]
+    ],
+    "photo": "images/tdih/2025-knoxville-nationals-ryan-timms.jpg",
+    "photo_credit": "Photo: Trent Gower / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/youth-movement-18-year-old-ryan-timms-dominates-the-knoxville-nationals/"
   },
   {
     "date": "2026-08-09",
@@ -7218,7 +7267,10 @@
     "verification_sources": [
       "The Third Turn event table",
       "Wikipedia Knoxville Nationals winners table"
-    ]
+    ],
+    "photo": "images/tdih/2024-knoxville-nationals-kyle-larson.jpg",
+    "photo_credit": "Photo: Trent Gower / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/back-to-back-kyle-larson-leads-all-50-laps-for-third-knoxville-nationals-title-in-four-years/"
   },
   {
     "date": "2026-08-10",
@@ -7395,7 +7447,10 @@
     "verification_sources": [
       "The Third Turn event table",
       "Wikipedia Knoxville Nationals winners table"
-    ]
+    ],
+    "photo": "images/tdih/2026-knoxville-nationals-kyle-larson.jpg",
+    "photo_credit": "Photo: Tyler Carr / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/stuck-the-landing-kyle-larson-flies-into-iowa-dominates-65th-knoxville-nationals/"
   },
   {
     "date": "2026-08-15",
@@ -8605,7 +8660,10 @@
     "verification": "single-source",
     "verification_sources": [
       "The Third Turn (event page + season log, same publisher)"
-    ]
+    ],
+    "photo": "images/tdih/2025-dennis-roth-classic-david-gravel.jpg",
+    "photo_credit": "Photo: Tyler Carr / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/thunderbowl-thriller-david-gravel-inches-out-spencer-bayston-for-83000-dennis-roth-classic-victory/"
   },
   {
     "date": "2026-09-20",
@@ -9090,7 +9148,10 @@
     "verification_sources": [
       "The Third Turn event table",
       "TJSlideways National Open winners list"
-    ]
+    ],
+    "photo": "images/tdih/2025-national-open-sheldon-haudenschild.jpg",
+    "photo_credit": "Photo: Tyler Carr / World of Outlaws",
+    "photo_source_url": "https://worldofoutlaws.com/sprintcars/natty-o-hio-sheldon-haudenschild-captures-elusive-national-open-title-after-battle-with-balog/"
   },
   {
     "date": "2026-10-04",
