@@ -364,3 +364,8 @@ Kevin typed "push". main 7bc4673 -> 14baa0d (fast-forward). Newton AU title (no 
 - Kevin: "Push" (9:22 AM). Pushed 5d4a81d..bbe13e5 (FF, noreply identity, no base64; index 85.0KB, legends 184.8KB).
 - Live 200: home, Carter WoO 2027 midseason fund story, Massingill feature, legends (Saldana 105 WoO wins live), archive, TDIH (Swindell 1993), images.
 - Terry Gray stays at 43 (Kevin). Open: Turkey Night results tonight, plus legend counts if Larson/Seavey/Grant/Yeley/Coons/Windom win; socials for Carter/Massingill need Kevin approval.
+
+## 2026-11-29 9:52 PM CT — Push 0cf6f84 (Kevin "Push")
+- Fast-forwarded main bbe13e5 -> 0cf6f84: TDIH Kunzman (81fb2cb), Denney Turkey Night GP win + new top story (9fcd635, photo Rich Forman/USAC), weekly preview Nov 29-Dec 5 + Brindle Baypark Nov 28 result (0cf6f84, no photo).
+- Checks: FF ok, noreply emails, nav/footer/site-updated/upcoming present, no base64, local images resolve. Live 200: home, Denney story, weekly preview, results, archive, Denney photo.
+- Next: DSC Social pinged for Turkey Night results post (time needs Kevin approval).
