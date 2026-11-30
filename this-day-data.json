@@ -970,15 +970,17 @@
     "headline": "1988 USAC National Midget feature",
     "series": "USAC National Midget",
     "track": "Peoria Civic Center (Peoria, IL)",
-    "result": "Mel Kenyon wins",
+    "result": "Mel Kenyon wins over Barry Reed, John Meyers, Mack McClellan and Russ Gamester",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1989-01",
-    "source2": "https://www.thethirdturn.com/wiki/1989_USAC_Jolly_Rancher_Candies_National_Midget_Car_Series_Central",
+    "source2": "http://www.wheelsofspeed.com/history/dec_3.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Date, track, winner, and top 5 agreed by The Third Turn event page and Wheels of Speed. FloRacing / USAC Media indoor-history list also records 12/3/1988 Peoria Civic Center / Mel Kenyon. Dropped 1/10-mile size, 1989-opener framing, and indoor career win total as single-source.",
     "birthdays": [],
-    "verification": "single-source",
+    "verification": "multi-source",
     "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
+      "The Third Turn event page",
+      "Wheels of Speed Dec. 3 page",
+      "FloRacing / USAC Media indoor history (March 3, 2020)"
     ]
   },
   {
@@ -13390,6 +13392,46 @@
       "National Sprint Car Hall of Fame inductee list",
       "Wheels of Speed",
       "ChampCarStats"
+    ]
+  },
+  {
+    "date": "2025-12-01",
+    "historical_year": 2018,
+    "headline": "2018 Gateway Dirt Nationals (Midget)",
+    "series": "Midget (Gateway Dirt Nationals)",
+    "track": "The Dome at America's Center (St. Louis, MO)",
+    "result": "Christopher Bell wins over Shane Golobic and Rico Abreu",
+    "source_url": "https://racinboys.com/News/news.asp?ID=26",
+    "source2": "https://stlracing.com/2018/12/02/christopher-bell-takes-gateway-dirt-nationals-midget-win/",
+    "category": "race-result",
+    "verified_notes": "Date, Dome at America's Center, 30-lap midget feature, Bell started 2nd and won, top 5 Golobic-Abreu-Daum-Windom, nine cautions from RacinBoys + STLRacing + The Third Turn. RacingNews confirms date/venue/30 laps/Bell-Golobic-Abreu but lists 4th as Zach Dohm; Daum used (3 sources). Purse, laps led, and 'inaugural' left out as single-source.",
+    "birthdays": [],
+    "verification": "multi-source",
+    "verification_sources": [
+      "RacinBoys (Lee Spencer, Dec. 1, 2018)",
+      "STLRacing (Dec. 2, 2018)",
+      "The Third Turn event page",
+      "RacingNews.co results (4th-place typo flagged)"
+    ]
+  },
+  {
+    "date": "2025-12-02",
+    "historical_year": 2005,
+    "headline": "2005 Mopar-PRI Sprint & Midget Classic (Midget)",
+    "series": "USAC National Midget",
+    "track": "Orlando Speedworld (Bithlo, FL)",
+    "result": "Josh Wise wins; Tracy Hines second. Wise was the 2005 USAC National Midget champion; the event was a non-points special.",
+    "source_url": "https://www.floracing.com/articles/6329518-usac-midget-history-in-florida-continues-on-feb-8-9",
+    "source2": "https://www.thethirdturn.com/wiki/2005_Mopar-PRI_Sprint_%26_Midget_Classic_(Midget)",
+    "category": "race-result",
+    "verified_notes": "Winner, date, Orlando Speedworld / Bithlo, and non-points special from USAC Media (FloRacing) + The Third Turn. 2005 title from that USAC article + TTT 2005 standings (points season ended Nov. 24 at Irwindale; not a clinch). Hines 2nd from TTT + Hoffman Racing report. Wheels of Speed confirms Wise won but lists 'Tracy Wise' 2nd (typo). Dropped TSR No. 20, Wente comparison, 40 laps, laps led, and the $50,000 challenge (conflicts with sprint result).",
+    "birthdays": [],
+    "verification": "multi-source",
+    "verification_sources": [
+      "USAC Media / Richie Murray via FloRacing (Jan. 23, 2019)",
+      "The Third Turn event page and 2005 season standings",
+      "Wheels of Speed Dec. 2 page (2nd-place typo flagged)",
+      "Hoffman Racing contemporaneous Orlando report"
     ]
   }
 ]
