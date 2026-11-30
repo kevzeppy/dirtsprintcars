@@ -1,0 +1,57 @@
+{
+  "purpose": "WRG Dropbox photos reviewed with the TDIH contact sheets that do not match the listed TDIH winner. Saved here for later use; not attached to this-day-data.json.",
+  "credit_line": "Use photo_credit as written. 2023–2025 Trent Gower / World of Outlaws.",
+  "photos": [
+    {
+      "file": "images/library/2024-dirtcar-nationals-brad-sweet.jpg",
+      "driver": "Brad Sweet",
+      "event": "DIRTcar Nationals",
+      "year": 2024,
+      "photographer": "Trent Gower",
+      "photo_credit": "Photo: Trent Gower / World of Outlaws",
+      "dropbox_path": "/World of Outlaws Sprint Cars/Photos/2024 Photos by Trent Gower/0207_0210_DIRTcar Nationals/150A3731.jpg",
+      "contact_sheet_number": 12,
+      "sheet_label": "Feb 9, 2024 — DIRTcar Nationals Night 5 (listed TDIH winner was Tyler Courtney)",
+      "notes": "Contact sheet labeled this as Feb 9, 2024 Night 5. Kevin identified the driver as Brad Sweet, not Tyler Courtney. Night is not confirmed; the source folder covers Feb 7–10, 2024. Not attached to any TDIH entry.",
+      "image_size_px": [
+        1600,
+        1067
+      ],
+      "file_bytes": 167503
+    },
+    {
+      "file": "images/library/2025-spring-classic-logan-schuchart.jpg",
+      "driver": "Logan Schuchart",
+      "event": "Spring Classic",
+      "year": 2025,
+      "photographer": "Trent Gower",
+      "photo_credit": "Photo: Trent Gower / World of Outlaws",
+      "dropbox_path": "/World of Outlaws Sprint Cars/Photos/2025 Photos by Trent Gower/0411_0412_I-55/150A9265.jpg",
+      "contact_sheet_number": 18,
+      "sheet_label": "Apr 11, 2025 — Spring Classic Night 1 (listed TDIH winner was Carson Macedo)",
+      "notes": "Contact sheet labeled this as Apr 11, 2025 Night 1. Kevin identified the driver as Logan Schuchart, not Carson Macedo. Not attached to any TDIH entry.",
+      "image_size_px": [
+        1600,
+        1067
+      ],
+      "file_bytes": 184142
+    },
+    {
+      "file": "images/library/2025-spring-classic-carson-macedo.jpg",
+      "driver": "Carson Macedo",
+      "event": "Spring Classic",
+      "year": 2025,
+      "photographer": "Trent Gower",
+      "photo_credit": "Photo: Trent Gower / World of Outlaws",
+      "dropbox_path": "/World of Outlaws Sprint Cars/Photos/2025 Photos by Trent Gower/0411_0412_I-55/150A8362.jpg",
+      "contact_sheet_number": 19,
+      "sheet_label": "Apr 12, 2025 — Spring Classic Night 2 (listed TDIH winner was Logan Schuchart)",
+      "notes": "Contact sheet labeled this as Apr 12, 2025 Night 2. Kevin identified the driver as Carson Macedo, not Logan Schuchart. Not attached to any TDIH entry.",
+      "image_size_px": [
+        1600,
+        1067
+      ],
+      "file_bytes": 245143
+    }
+  ]
+}
