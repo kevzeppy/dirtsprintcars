@@ -995,9 +995,10 @@
     "category": "race-result",
     "verified_notes": "Date/track/winner from The Third Turn season log",
     "birthdays": [],
-    "verification": "single-source",
+    "verification": "dual-source",
     "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
+      "The Third Turn (event page + season log, same publisher)",
+      "Wheels of Speed Dec. 4 page"
     ]
   },
   {
@@ -13432,6 +13433,24 @@
       "The Third Turn event page and 2005 season standings",
       "Wheels of Speed Dec. 2 page (2nd-place typo flagged)",
       "Hoffman Racing contemporaneous Orlando report"
+    ]
+  },
+  {
+    "date": "2025-12-04",
+    "historical_year": 1960,
+    "headline": "1960 sprint car feature at Ascot Park",
+    "series": "Sprint Car (non-points special)",
+    "track": "Ascot Park (Gardena, CA)",
+    "result": "Jim Hurtubise wins over A.J. Foyt and Parnelli Jones. Period reports called it a USAC special event; it is not in the 1960 or 1961 USAC yearbooks.",
+    "source_url": "https://www.thethirdturn.com/wiki/1960_USAC_Ascot_Special_Event",
+    "source2": "http://www.ultimateracinghistory.com/race.php?raceid=5486",
+    "category": "race-result",
+    "verified_notes": "Date, Ascot Park (Gardena), 40-lap / 20-mile half-mile dirt feature, Hurtubise started 1st in No. 56 and won, Foyt 2nd, Jones 3rd from The Third Turn and Ultimate Racing History. URH flags local papers reported USAC sanction but the race is absent from the 1960 and 1961 USAC yearbooks; not a points-paying National Sprint race. Laps led, time, and speeds left out as single-source.",
+    "birthdays": [],
+    "verification": "dual-source",
+    "verification_sources": [
+      "The Third Turn event page",
+      "Ultimate Racing History (with yearbook caveat)"
     ]
   }
 ]
