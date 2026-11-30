@@ -209,6 +209,9 @@ footer .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-direction:co
 .tdih li{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
 .tdih li:last-child{border-bottom:0}
 .tdih .yr{font-size:22px;font-weight:800}
+.tdih-photo{margin:10px 0 2px;max-width:720px}
+.tdih-photo img{display:block;width:100%;height:auto}
+.tdih-photo figcaption{margin-top:6px;font-size:13px;color:var(--dim)}
 /* Nav dropdowns: same details/summary pattern as the legends "jump to a series" list */
 nav .has-menu{position:relative}
 nav .nav-drop{position:relative}
@@ -337,9 +340,10 @@ t.setAttribute('datetime',d.toISOString());t.textContent=d.toLocaleDateString('e
 <div class="grid3">
 <!-- NEWS FLOW: Latest holds the 10 most recent stories that are not the current top story (newest first, each with data-date). Do not also place the current top story here. When a story rotates off the top spot, add it at the top of this list. Overflow belongs in archive.html. Category lists (Wing/Midgets/Non-wing) are separate. -->
 <a href="briggs-danner-concord-american-2027.html" class="card" data-date="2026-11-30">
+<span class="ph"><img src="images/briggs-danner-hogue-racing-split.jpg" alt="Briggs Danner celebrating a USAC National Sprint Car win at Eldora Speedway (file photo)"></span>
 <span class="lbl red">Team news &middot; Concord American</span>
 <h3 class="disp">Briggs Danner to Drive Concord American Sprint Cars in 2027</h3>
-<p>In a Facebook post from the team&rsquo;s Sean Michael, the Allentown, Pa., driver is set to race winged and non-wing sprint cars in 2027, starting at Volusia with ASCS and then moving to Bubba with USAC. Sources: Sean Michael Facebook post; Hoseheads.com; USAC; ASCS; Volusia Speedway Park; Ocala Speedway; Chris Dyson Racing.</p>
+<p>In a Facebook post from the team&rsquo;s Sean Michael, the Allentown, Pa., driver is set to race winged and non-wing sprint cars in 2027, starting at Volusia with ASCS and then moving to Bubba with USAC. Sources: Sean Michael Facebook post; Hoseheads.com; USAC; ASCS; Volusia Speedway Park; Ocala Speedway; Chris Dyson Racing; photo: Brendon Bauman / USAC.</p>
 <span class="date">November 30, 2026</span>
 </a>
 <a href="clinton-county-fair-speedway-operations-end-2026.html" class="card" data-date="2026-11-30">
@@ -896,7 +900,9 @@ function dscVisible(dates,today,days,min){
       var more=document.getElementById('tdih-more');
       rows.forEach(function(e){
         var li=document.createElement('li');
-        li.innerHTML='<span class="lbl red">'+esc(e.historical_year)+' &middot; '+esc(e.series)+'</span><span class="disp" style="font-size:22px;font-weight:700">'+esc(e.headline)+'</span><span style="font-size:14px;color:var(--mute)">'+esc(e.track)+(e.result?' &middot; '+esc(e.result):'')+'</span>';
+        var html='<span class="lbl red">'+esc(e.historical_year)+' &middot; '+esc(e.series)+'</span><span class="disp" style="font-size:22px;font-weight:700">'+esc(e.headline)+'</span><span style="font-size:14px;color:var(--mute)">'+esc(e.track)+(e.result?' &middot; '+esc(e.result):'')+'</span>';
+        if(e.photo){html+='<figure class="tdih-photo"><img src="'+esc(e.photo)+'" alt="'+esc((e.historical_year||'')+' '+(e.headline||''))+'" loading="lazy" decoding="async">'+(e.photo_credit?'<figcaption>'+esc(e.photo_credit)+'</figcaption>':'')+'</figure>';}
+        li.innerHTML=html;
         list.insertBefore(li,more);
       });
       /* Keep today's list newest year on top, static stories and JSON entries together. */
