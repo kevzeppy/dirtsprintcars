@@ -932,13 +932,19 @@
     "headline": "83rd Turkey Night Grand Prix",
     "series": "USAC National Midget",
     "track": "Ventura Raceway, Ventura, CA",
-    "result": "Corey Day becomes youngest Turkey Night winner",
+    "result": "Corey Day becomes youngest Turkey Night winner; Daison Pursley clinches USAC National Midget title",
     "source_url": "https://www.usacracing.com/news/turkey-night-grand-prix-results-nov-30-2024",
-    "source2": null,
+    "source2": "https://www.racingjunk.com/news/corey-day-becomes-youngest-turkey-night-grand-prix-winner/",
     "category": "majors",
-    "verified_notes": "USAC recap + The Third Turn + NBC Sports",
+    "verified_notes": "USAC recap + RacingJunk + NBC Sports + Wikipedia winners list; youngest (19 yrs, 2 days) breaks Caleb Armstrong's 2011 mark",
     "birthdays": [],
-    "verification": "multi-source"
+    "verification": "multi-source",
+    "verification_sources": [
+      "USAC recap (Nov 30, 2024)",
+      "RacingJunk News",
+      "NBC Sports",
+      "Wikipedia Turkey Night winners list"
+    ]
   },
   {
     "date": "2025-11-30",
@@ -952,9 +958,10 @@
     "category": "race-result",
     "verified_notes": "Date/track/winner from The Third Turn season log",
     "birthdays": [],
-    "verification": "single-source",
+    "verification": "dual-source",
     "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
+      "The Third Turn (event page + season log, same publisher)",
+      "Wheels of Speed Nov 30"
     ]
   },
   {
