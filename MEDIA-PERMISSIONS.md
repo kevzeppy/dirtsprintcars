@@ -29,6 +29,17 @@
 - Not covered: Ads, merch, or other commercial products (needs separate approval)
 - Source quote: "That is not a problem at all."
 
+## WRT SpeedWerx (Pennsylvania)
+- Status: Approved for editorial news use, free of charge
+- Date: 2026-11-30 (Port Royal); extended same day to all tracks WRT shoots (Williams Grove, Lincoln, BAPS, etc.)
+- Contact: Jason Walls, info@wrtwebdesigns.com, wrtspeedwerx.com
+- Thread: Gmail subject "Photo use request — DirtSprintCars.com (editorial)" (tearoffweekly@gmail.com)
+- Galleries: https://wrtsportsphotos.zenfolio.com (organized by year, then photographer folder, then event night); staff list https://wrtspeedwerx.com/shooters.htm
+- Media download password: in Jason's 2026-11-30 email in that thread (not stored here)
+- Condition: Credit the WRT photographer who shot each photo, as named on the gallery folder: "Photo: [Photographer name] / WRT SpeedWerx", linked to wrtspeedwerx.com. If the photographer can't be identified, don't use the photo.
+- Not covered: Ads, merch, or other commercial use
+- Source quotes: "We will gladly provide you with access to our photos for your use free of charge." / "Absolutely!" (other tracks)
+
 ## Ames Visuals (Dakota)
 - Status: Request sent, no reply yet
 - Date sent: 2026-10-29
