@@ -1,0 +1,21 @@
+{
+  "slug": "example-driver-signs-2027",
+  "title": "Example Driver Signs With Example Racing for 2027",
+  "tag": "Driver news · World of Outlaws",
+  "category": "wing",
+  "date": "2026-12-02",
+  "dek": "One or two sentences that state the news and who said it. No hype, no questions.",
+  "paragraphs": [
+    "First paragraph: the news, who reported it, and when.",
+    "Second paragraph: a direct quote, in straight quotes. The tool converts them to house typography.",
+    "Third paragraph: verified background with attribution. Leave out anything sources disagree on."
+  ],
+  "sources": [
+    {"text": "Example Racing release (Dec. 2, 2026)"},
+    {"text": "World of Outlaws driver page", "url": "https://worldofoutlaws.com/sprintcars/drivers/"}
+  ],
+  "image": {"file": "images/example-driver-signs-2027.jpg", "alt": "Describe exactly what the photo shows", "credit": "Photographer / World of Outlaws"},
+  "card_summary": "Optional. Defaults to the dek.",
+  "card_sources": "Example Racing release; World of Outlaws; photo: Photographer / World of Outlaws",
+  "list_title": "Optional shorter title for the category list. Defaults to the title."
+}
