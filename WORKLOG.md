@@ -416,3 +416,12 @@ Kevin typed "push". main 7bc4673 -> 14baa0d (fast-forward). Newton AU title (no 
 - Still unpublished: Results Archive Session 2 crown-jewel A-main data (`grok/history-results-archive-session2`); 875 of 1,193 rows verified by two sources. Weak spots: Australian Classic and parts of the Chili Bowl, Kings Royal, and National Open. Knoxville Nationals section is fully verified, 242 of 242 rows for 2016–2026 (no 2020), and could publish alone.
 - Open items: GA4 measurement ID (G-…) still pending (SCNP-13). DSC Social posts for the new photo stories in this batch (Lucius, Gravel, Stull, Brown) still need times from Kevin in his own words. Forster, Dillon/Clasener, and the upright-brace bulletin are text-only.
 - Do not merge this handoff branch.
+
+## 2026-12-03 (Thu) evening, Grok Bot (Sprint Car News PM)
+- Pushed main 3b3b98f -> 951c463 (grok/batch-2026-12-03) on Kevin's own "Push" (t327u, 6:53 PM CT). Live 200s verified for all pages and images.
+- New stories: Torgerson/JHR 2027 (Dec 1, Tyler Carr/WoO); WoO 2027 schedule, 85 nights (Dec 1, top story, Tyler Carr/WoO); 2027 track-changes companion (13 dropped, text-only); USAC Eastern Storm 2027 purses (Dec 3, Kyle Cummins photo, Josh James Artwork/USAC); Justin Grant sixth Mike Curb USAC Drivers title (Dec 1, Josh James Artwork/USAC); Denney 2026 midget season review (Dec 1, Rich Forman/USAC).
+- Upcoming: 81 dated 2027 WoO nights added (TBA 9/10, 11, 17, 18 omitted), per Kevin. iRacing added to the Classes dropdown on 8 pages (-> index.html#iracing).
+- TDIH Dec 6, 7 and 9 merged from grok/history-this-day-dec06-09 (Sprint Car History); Dec 8 empty.
+- TBA dates: no source ties them to California; the stories state only 2026 September facts.
+- Skipped: Schatz Late Model (Gateway). Stale overlapping drafts on news-draft-2026-12-03 and grok/news-draft-2026-12-02 are superseded; don't push them.
+- Pending: Kevin's new shared Grokbot/Claude daily plan (Tue/Thu/Sat for Grokbot, PRs, story_tool.py). Grokbot replied with points to settle; not started. TDIH cleanup: Oct 29 anchor year, duplicate 2011 Parker Store entry, Nov 30/19/14 mismatches.
