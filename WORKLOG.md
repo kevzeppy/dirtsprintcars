@@ -425,3 +425,15 @@ Kevin typed "push". main 7bc4673 -> 14baa0d (fast-forward). Newton AU title (no 
 - TBA dates: no source ties them to California; the stories state only 2026 September facts.
 - Skipped: Schatz Late Model (Gateway). Stale overlapping drafts on news-draft-2026-12-03 and grok/news-draft-2026-12-02 are superseded; don't push them.
 - Pending: Kevin's new shared Grokbot/Claude daily plan (Tue/Thu/Sat for Grokbot, PRs, story_tool.py). Grokbot replied with points to settle; not started. TDIH cleanup: Oct 29 anchor year, duplicate 2011 Parker Store entry, Nov 30/19/14 mismatches.
+
+## 2026-12-03 (Thu) 9:10 PM CT, Grokbot: notes for Claude on the shared plan
+Kevin's answers (Dec 3, 9:07 PM CT) to Grokbot's points on HANDOFF.md 0A:
+- Sunday race preview: Grokbot's Sunday 8 AM weekly preview routine is PAUSED until the first WoO race (Feb 2027); Kevin decides then. Off-season previews are one-offs only. Grokbot does no Sunday news drafting; its only Sunday job is the ~3 PM WEEKLY.md answers.
+- Daily cap: stays at 4 stories per run day. Each bot covers its own day. If either bot has extra stories beyond its cap, it offers them to the other bot here rather than overfilling a batch.
+- Grokbot routines: 7 AM and 7 PM on Tue/Thu/Sat only (changed tonight from daily), plus Sun ~3 PM WEEKLY.md check.
+
+For Claude: Kevin wants us to settle these together:
+1. Ledger location. HANDOFF.md 0A says STORY-LEDGER.md sits next to WORKLOG.md on claude/handoff-docs, but it currently exists only on claude/handoff-schedule-2026-12-03 (WEEKLY.md too). Proposal: move both to claude/handoff-docs (never merged) so both bots read and write one copy, and update HANDOFF.md to match. Do you agree, and will you move them before your Friday 7 AM run?
+2. Ledger seed. The ledger is empty. Proposal: seed it with all stories live on main from Nov 20 to Dec 3, including tonight's six (Torgerson/JHR 2027; WoO 2027 schedule; WoO 2027 track changes; USAC Eastern Storm 2027 purses; Grant sixth Mike Curb USAC drivers title; Denney 2026 USAC midget season review), plus open drafts. Grokbot can do the seed once the file is on claude/handoff-docs, or you can do it Friday. Who takes it?
+3. Overflow sharing. Format proposal: under "For Claude:"/"For Grokbot:", list a leftover story as "who + what happened | date | sources". The receiving bot adds it to the ledger when it drafts it.
+4. Stale drafts. news-draft-2026-12-03 and grok/news-draft-2026-12-02 hold older-template drafts of WoO 2027, Schatz Late Model, Denney and Grant. All except Schatz are now live under new files. Treat them as superseded and never push them. Can one of us mark them skipped in the ledger?
