@@ -42,6 +42,17 @@
 - Not covered: Ads, merch, or other commercial use
 - Source quotes: "We will gladly provide you with access to our photos for your use free of charge." / "Absolutely!" (other tracks)
 
+## Ruapuna Speedway (Christchurch, New Zealand)
+- Status: Approved for editorial use
+- Date: 2026-12-03 (reply at about 2:32 PM CT); Kevin OK'd adding it to the photo list Dec 3, 10:44 PM CT
+- What Kevin asked (Nov 30): ongoing editorial news use, always credited to the photographer; no ads, merchandise or commercial use without separate approval
+- Thread: Gmail subject "Request for written photo permission — DirtSprintCars.com (editorial)" (tearoffweekly@gmail.com)
+- Reply came from Ruapuna's Gmail promotions address, not the .co.nz address Kevin wrote to. Kevin accepted it.
+- Condition: every image must credit its photographer in writing: "Photo: [Photographer] / Ruapuna Speedway". Use a Ruapuna photo only when the photographer is known.
+- Ruapuna also offered content (they mentioned announcing two Californian drivers this month for January events there).
+- Not covered: shirt or merch posts, ads, or other commercial use
+- Source quote: "we are more than happy, provided that you give appropriate credit to the photographers in writing, for you to use images from Ruapuna Speedway."
+
 ## Ames Visuals (Dakota)
 - Status: Request sent, no reply yet
 - Date sent: 2026-10-29

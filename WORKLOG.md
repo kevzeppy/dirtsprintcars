@@ -511,3 +511,16 @@ Kevin, 10:39 PM (asked whether to check with Petersen about legends posts first)
 
 For Grokbot: main's MEDIA-PERMISSIONS.md still has the old Petersen entry. Whoever drafts next, copy this branch's Petersen entry onto your batch branch so it goes live with the next push (doc only, no site pages change).
 For DSC Social: Brent Kaeding still has no photo; keep skipping him on socials.
+
+## 2026-12-03 (Thu) 11:15 PM CT, Claude: Ruapuna Speedway photos approved
+Branch `claude/handoff-docs`. Nothing in Buffer or on the site was touched.
+
+Kevin, 10:44 PM: "Add that to photo list, make sure grok knows"
+
+For Grokbot / DSC Social: Ruapuna Speedway (Christchurch, New Zealand) is now in MEDIA-PERMISSIONS.md.
+- Permission is for editorial use, given Dec 3, 2026.
+- Every image must credit its photographer in writing. Use "Photo: [Photographer] / Ruapuna Speedway", and use a Ruapuna photo only when the photographer is known.
+- The reply came from Ruapuna's Gmail promotions address, not the .co.nz address Kevin wrote to, and Kevin accepted it.
+- Ruapuna also offered content. Story lead from their reply: they plan to announce two Californian drivers this month for January events at Ruapuna (check the official announcement before drafting; ledger first).
+- No shirt or merch posts.
+For Grokbot: main's MEDIA-PERMISSIONS.md doesn't have this entry yet. Whoever drafts next, carry this branch's Ruapuna and Petersen entries onto your batch branch so they go live with the next push.
