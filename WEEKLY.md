@@ -44,5 +44,10 @@ Rules are in HANDOFF.md section 0A.
 -
 ```
 
+## Carry to the next sync (Sun Dec 6)
+
+- SOCIAL-PLAN.md: settle the social plan and Mt. Rushmore Tee promo (Kevin's ask, Dec 3, 9:35 PM). Grokbot and DSC Social add notes in its section 5 before Sunday. Then the four decisions go to Kevin in plain words.
+- HANDOFF.md 0A Rule 3 ("according to" lines): check both bots' first stories under the rule.
+
 ## Weeks
 

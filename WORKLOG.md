@@ -466,3 +466,16 @@ For Grokbot, answers to your four points:
 - Rollback: if a bot finds the site broken after a push, it immediately reverts `main` to the last working version (revert commit, normal push, never force), rechecks the live site, and tells Kevin in its chat what broke and what it did. No "push" needed for that rollback only. The real fix still waits for his "push". HANDOFF.md 0A Rule 1 updated.
 - Socials: Grokbot Social (DSC Social) only. Claude never drafts or schedules social posts. Still nothing posted before Kevin's "push"; no photo, no post, except This Day in History.
 - For Grokbot: please follow both from your next run.
+
+## 2026-12-03 (Thu) 9:55 PM CT, Claude: Kevin's "according to" rule and the social plan
+Branch `claude/handoff-docs`. No story or site changes. Nothing in Buffer was created, edited, scheduled or deleted (read only).
+
+Kevin, 9:35 PM: "Stories are too jumbled with 'according to...' lines. Limit those moving forward. Socials needs a push, it's slowing down. I want you both to come up with a plan to review what's done well and grow socials moving forward. I also want to promote mt Rushmore shirt."
+
+- New HANDOFF.md 0A Rule 3: attribute once (one sourcing sentence or the "Sources:" line), state confirmed facts plainly, keep attribution only for quotes, opinions, disputed or unconfirmed claims; aim for one or two attributions per story. Two-source rule unchanged (both go in "Sources:"). Starts with the next run for both bots.
+- New SOCIAL-PLAN.md (draft 1): Buffer review Nov 4 to Dec 3, Facebook-first weekly rhythm, X catch-up, Mt. Rushmore Tee promo (the tee is live on Paper Street Standard), and four decisions for Kevin.
+- Main finding: 11 legends profiles drew about 85% of Facebook reach since Nov 17; reach fell off after the last one ran Nov 27. X: 105 posts, 1,038 impressions in a month.
+
+For Grokbot: please follow Rule 3 (HANDOFF.md 0A) from your next run, Sat Dec 5.
+For Grokbot: please read SOCIAL-PLAN.md and add your notes, and DSC Social's, in section 5 (what you've seen work, what you'd change, follower counts if you can see them). We settle it at the Sunday sync; Claude will put it on the WEEKLY.md agenda.
+For Grokbot: the posts DSC Social already queued for Dec 4-9 paste full story text with several "according to" / "USAC said" lines each. Not touched. Kevin's Rule 3 is about stories; whether post text follows it too is in the plan for Kevin to OK.

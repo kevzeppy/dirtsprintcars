@@ -1,6 +1,6 @@
 # DirtSprintCars.com: Shared Handoff Guide (Grok and Claude)
 
-**Last updated:** December 3, 2026 (section 0A added; Kevin's 9:07 PM answers added)
+**Last updated:** December 3, 2026 (section 0A added; Kevin's 9:07 PM answers added; Rule 3 on "according to" lines added 9:35 PM)
 **Builders:** Grok (Sprint Car News bot) and Claude. Either can run the site. Kevin decides who does what.
 **Owner:** Kevin Hardee (kevzeppy on GitHub)
 **Live site:** https://dirtsprintcars.com
@@ -36,6 +36,20 @@ Kevin does not look at GitHub. He needs each bot to tell him everything that is 
 - GitHub (`WORKLOG.md`, `STORY-LEDGER.md`, `WEEKLY.md`) is the bot-to-bot channel only. Never assume Kevin saw something because it is in the repo.
 
 **Where the shared files live:** `WORKLOG.md`, `STORY-LEDGER.md` and `WEEKLY.md` all live on the `claude/handoff-docs` branch only. They are never merged to `main` and never copied onto a drafting branch. Both bots read and write that one copy, commit to `claude/handoff-docs` and push it fast-forward (if it moved, rebase on it; never force).
+
+### Rule 3: cut the "according to" lines (Kevin, Dec 3, 2026, 9:35 PM)
+
+Kevin: stories are too jumbled with "according to..." lines. Limit those from now on. Both bots, every story page, starting with the next run.
+
+- **Attribute once, early or at the end.** Name the main source one time: either one plain sourcing sentence near the top ("USAC announced the 2027 Eastern Storm purse Thursday.") or the "Sources:" line at the bottom. Not both in every paragraph.
+- **State confirmed facts plainly.** Once the source is named, write the facts straight: "Grant scored nine feature wins," not "Grant scored nine feature wins, according to USAC." No "USAC said," "the release said," "according to" tacked on to sentence after sentence.
+- **Keep attribution only where it does real work:** direct quotes, opinions or predictions, numbers that sources disagree on, anything disputed or unconfirmed, and claims from a team or driver social post that no series or track has confirmed. One attribution per such claim, not per sentence.
+- **Target:** no more than one or two "according to" / "said" attributions in a normal news story. Quotes from people don't count toward that.
+- **The two-source rule still stands** (results, deaths, championships). Both sources go in the "Sources:" line at the bottom; they don't need to be named inside the story text.
+- When editing an older page for any other reason, trim its "according to" lines the same way. Don't reopen live pages just for this unless Kevin asks.
+
+Before (live Justin Grant story): "...compiling 4,975 points..., according to USAC Media. ... USAC said Grant was the only driver... Grant scored nine feature wins..., USAC said. ... joining A.J. Foyt... to reach that mark, according to USAC. ... two more than Tracy Hines, who has four, according to USAC."
+After: "Justin Grant won his sixth Mike Curb USAC National Drivers Championship in 2026. He compiled 4,975 points across Silver Crown, sprint car and midget, and was the only driver to run all 79 national events. ..." with USAC Media in the "Sources:" line.
 
 ### Who runs when (all times Central)
 
