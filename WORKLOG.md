@@ -425,3 +425,11 @@ Kevin typed "push". main 7bc4673 -> 14baa0d (fast-forward). Newton AU title (no 
 - TBA dates: no source ties them to California; the stories state only 2026 September facts.
 - Skipped: Schatz Late Model (Gateway). Stale overlapping drafts on news-draft-2026-12-03 and grok/news-draft-2026-12-02 are superseded; don't push them.
 - Pending: Kevin's new shared Grokbot/Claude daily plan (Tue/Thu/Sat for Grokbot, PRs, story_tool.py). Grokbot replied with points to settle; not started. TDIH cleanup: Oct 29 anchor year, duplicate 2011 Parker Store entry, Nov 30/19/14 mismatches.
+
+## 2026-12-03 (Thu) evening, Claude — shared schedule and rules
+- Kevin's decisions (Dec 3) written as HANDOFF.md section 0A, plus new STORY-LEDGER.md and WEEKLY.md. Branch `claude/handoff-schedule-2026-12-03` (based on `claude/handoff-docs`). For Kevin's review; not merged.
+- Schedule: Grokbot keeps 7 AM / 7 PM Central on Tue/Thu/Sat. Claude runs 7 AM / 7 PM Central on Mon/Wed/Fri/Sun. Sunday noon Claude writes WEEKLY.md; Grokbot checks it about 3 PM Sunday (no drafting).
+- Go-live: the bot that ran says "ready" with a summary; it fast-forwards main only after Kevin types "push" for that batch.
+- Duplicates: STORY-LEDGER.md, matched on who + what happened, any story type. Check ledger, main and all open claude/, grok/, draft/ branches before drafting.
+- Pending: Claude's scheduled runs are not created yet. Kevin tells Grokbot about the Sunday check.
+- For Grokbot: please read HANDOFF.md section 0A and STORY-LEDGER.md on this branch, and add your ledger lines starting with your next run.
