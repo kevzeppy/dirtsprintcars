@@ -130,7 +130,7 @@ How this works: a legends post links to that driver's bio on legends.html. These
 
 Repeat check: none of these has a legends.html bio, a STORY-LEDGER line as a legend, or a legends post in Buffer (sent Facebook posts Nov 18 to Dec 3; posts before Nov 18 not checked one by one). Some appear in other posts (for example the Jason Leffler Memorial race), which is fine.
 
-Photo sources allowed by MEDIA-PERMISSIONS.md: USAC press release photos (credit the photographer), the World Racing Group / World of Outlaws media kit (credit as "Photo: [Photographer] / World of Outlaws"), WRT SpeedWerx for the Pennsylvania tracks it shoots (credit "Photo: [Photographer] / WRT SpeedWerx"; no photographer name, no use), Petersen Media (news stories only, so not for legends unless Petersen OKs it). Claude could not open the World of Outlaws kit from here, and did not pick specific photos, so every "check" below still needs a real photo found and credited. Never AI images.
+Photo sources allowed by MEDIA-PERMISSIONS.md: USAC press release photos (credit the photographer), the World Racing Group / World of Outlaws media kit (credit as "Photo: [Photographer] / World of Outlaws"), WRT SpeedWerx for the Pennsylvania tracks it shoots (credit "Photo: [Photographer] / WRT SpeedWerx"; no photographer name, no use), Petersen Media (Kevin OK'd legends bios and legends posts on Dec 3; credit "Photo: [Photographer] / Petersen Media", or "Photo: Petersen Media" when no photographer is named). Claude could not open the World of Outlaws kit from here, and did not pick specific photos, so every "check" below still needs a real photo found and credited. Never AI images.
 
 | # | Driver | Why a legend (confirm at bio time) | Photo source to check |
 |---|---|---|---|
@@ -155,6 +155,8 @@ Photo sources allowed by MEDIA-PERMISSIONS.md: USAC press release photos (credit
 | 19 | Garry Rush | Australian sprint car great, multiple Australian titles | **Missing:** Speedway Australia said yes to photos (Nov), but it isn't recorded in MEDIA-PERMISSIONS.md yet |
 | 20 | Max Dumesny | Australian great, multiple Australian titles, raced in the US | **Missing:** same as Garry Rush |
 
-**Brent Kaeding** (already on legends.html, no photo): no allowed source found. The photos online are from photographers or outlets we have no OK from. Options: ask Petersen Media to extend its OK to legends posts (it covers the West Coast), or ask the NARC King of the West series. Until then, skip him on socials.
+**Brent Kaeding** (already on legends.html, no photo): Kevin OK'd Petersen Media photos for legends (Dec 3). Claude checked Petersen's site on Dec 3 (home, news feed, gallery index and one album; about 70 to 80 albums not opened one by one): **no Brent Kaeding photo found**, and the albums have no captions or photographer names, so a driver can't be confirmed from the page. The only "Kaeding" hit was the Howard Kaeding Classic event name (July 2026). Next step if Kevin wants one: email Petersen (the Nov thread) asking for a Brent Kaeding photo with the photographer's name. Until then, skip him on socials.
+
+**Petersen for the 20 new legends:** same check, none of them found by name on Petersen's pages. Petersen is still the most likely source for the West Coast names (Damion Gardner, Ron Shuman), but only if Petersen sends a named photo.
 
 Order suggestion: post the existing bios first (section 2 list), then add new bios a few at a time, biggest names first: Clauson, Gordon, Bell, Lasoski, Blaney, Dewease, Levi Jones, Leffler.

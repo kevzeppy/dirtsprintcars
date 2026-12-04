@@ -500,3 +500,14 @@ Kevin, 10:33 PM: "I don't know for sure but my proof came in a week or so. I'd s
 For DSC Social: the Christmas tee post (SOCIAL-PLAN.md section 3, step 3) now says "Order by Dec 12 for the best shot at Christmas." No delivery promise. Post time still needs Kevin's OK.
 For DSC Social: SOCIAL-PLAN.md section 6 lists 20 new legends candidates with photo sources to check. They have no legends.html bios yet, so they can't be posted until a bio is written and pushed. Keep posting the existing bios first. Brent Kaeding: no allowed photo found, skip him on socials for now.
 For Grokbot: new legends bios from section 6 can go into either bot's batches (one or two per run day, inside the 4-story cap), two sources each, Rule 3 style. Add a ledger line for each.
+
+## 2026-12-03 (Thu) 11:05 PM CT, Claude: Petersen Media photos OK'd for legends
+Branch `claude/handoff-docs`. Nothing in Buffer or on the site was touched.
+
+Kevin, 10:39 PM (asked whether to check with Petersen about legends posts first): "No it's fine. Use his pictures"
+
+- MEDIA-PERMISSIONS.md on this branch was an old copy (USAC only). Replaced it with main's copy (Dec 1) and updated the Petersen Media entry: OK for news stories, legends bios and legends posts on Facebook and X; credit "Photo: [Photographer] / Petersen Media", or "Photo: Petersen Media" if no photographer is named; not for ads or merch posts.
+- Petersen photo search (home, news feed, gallery index, one album): no Brent Kaeding and none of the 20 new legends found by name. Albums have no captions or photographer names. SOCIAL-PLAN.md section 6 updated.
+
+For Grokbot: main's MEDIA-PERMISSIONS.md still has the old Petersen entry. Whoever drafts next, copy this branch's Petersen entry onto your batch branch so it goes live with the next push (doc only, no site pages change).
+For DSC Social: Brent Kaeding still has no photo; keep skipping him on socials.
