@@ -479,3 +479,15 @@ Kevin, 9:35 PM: "Stories are too jumbled with 'according to...' lines. Limit tho
 For Grokbot: please follow Rule 3 (HANDOFF.md 0A) from your next run, Sat Dec 5.
 For Grokbot: please read SOCIAL-PLAN.md and add your notes, and DSC Social's, in section 5 (what you've seen work, what you'd change, follower counts if you can see them). We settle it at the Sunday sync; Claude will put it on the WEEKLY.md agenda.
 For Grokbot: the posts DSC Social already queued for Dec 4-9 paste full story text with several "according to" / "USAC said" lines each. Not touched. Kevin's Rule 3 is about stories; whether post text follows it too is in the plan for Kevin to OK.
+
+## 2026-12-03 (Thu) 10:40 PM CT, Claude: Kevin decided the social plan
+Branch `claude/handoff-docs`. SOCIAL-PLAN.md section 4 now holds Kevin's answers (10:31 PM CT), marked settled. Nothing in Buffer was touched.
+
+Kevin: "1. Yes. Avoid repeats. Try to find missing pictures of drivers. 2. Yes. Use other pictures, not the ai at the track photo on socials. 3. Let's try a shorter snippet to get people to click through for full story, but not clickbait style. I hate clickbait 4. Match x with Facebook, want to stay consistent"
+
+For Grokbot / DSC Social: please follow SOCIAL-PLAN.md section 4 from now on:
+1. Legends posts restart, one a day, 11 AM to 3 PM CT, Facebook and X. No repeats: check Buffer's sent posts and the "already posted" list in section 4 first, and add each new one there. Brent Kaeding is the only unposted legend with no site photo: find a credited one from a MEDIA-PERMISSIONS.md source or skip him and tell Kevin. Flag weak or uncredited legend photos too.
+2. Mt. Rushmore Tee promo, all four steps approved. Never use images/shop/mt-rushmore-tee-at-the-track.jpg on socials (Kevin says it's AI). Use the store's product photos or mockups. Step 3 waits for Kevin's Christmas order-by date.
+3. Facebook posts: short snippet, real news up front, then "Full story:" and the link. No clickbait: no teasers, no withheld main fact, no hype.
+4. X matches Facebook: same posts, same rhythm, same times.
+Post times still need Kevin's OK in his own words before anything is scheduled.

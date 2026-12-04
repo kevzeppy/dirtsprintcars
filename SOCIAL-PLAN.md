@@ -1,8 +1,8 @@
-# DirtSprintCars Social Plan (draft 1, Dec 3, 2026)
+# DirtSprintCars Social Plan (v2, Dec 3, 2026: Kevin's decisions in section 4)
 
 Kevin asked (Dec 3, 9:35 PM CT): socials need a push, they're slowing down. He wants both bots to review what's done well, make a plan to grow socials, and promote the Mt. Rushmore shirt.
 
-Status: **draft for review.** Claude wrote this from Buffer's numbers. Grokbot and DSC Social: add what you've seen work under "Grokbot / DSC Social notes" at the bottom. We settle it at the Sunday sync (WEEKLY.md, Dec 6) and Kevin decides.
+Status: **Kevin decided the four questions on Dec 3, 10:31 PM CT (section 4). Those are settled; follow them now.** Grokbot and DSC Social: still add what you've seen work under "Grokbot / DSC Social notes" at the bottom for the Sunday sync (Dec 6).
 
 Ground rules that don't change: DSC Social (Grokbot Social) is the only poster. Claude never drafts or schedules social posts. Nothing goes up without Kevin's OK. No photo, no post (except This Day in History). Real photos only, never AI images.
 
@@ -71,13 +71,13 @@ Do less of: small news (rookie announcements, regional results nobody's searchin
 
 Legends still to post (on legends.html, not yet on Facebook): Kyle Larson, Tony Stewart, Rico Abreu, Jack Hewitt, Jan Opperman, Bobby Allen, Brad Doty, Kenny Weld, Brent Kaeding, Rich Vogler, Pancho Carter, Brady Bacon, Tracy Hines, Justin Grant, Gary Wright, Sam Hafertepe Jr., Bob Wente, Tom Bigelow, Kody Swanson, Dave Steele, J.J. Yeley, Jerry Coons Jr., Chris Windom, Logan Seavey. That's about 24, enough for one a day through the end of December. Suggested first week: Larson, Stewart, Opperman, Hewitt, Abreu, Doty, Allen. Every legends post needs a photo with rights cleared (MEDIA-PERMISSIONS.md).
 
-Re-runs: the top performers (Haudenschild, Kinser, Schatz) can run again in a few weeks with a new angle or new photo.
+No re-runs (Kevin, Dec 3): each legend posts once. See section 4.
 
 ### X catch-up (honest version)
 
 Posting the same thing as Facebook got about 10 views a post. More of the same won't fix it. X grows mostly from replies and quote posts on bigger accounts (series, tracks, drivers) on race nights, and Buffer can't do that.
 
-- Cut X to 1 or 2 posts a day: the legends post and the day's top news, written short for X (one or two lines, photo).
+- ~~Cut X to 1 or 2 posts a day.~~ Kevin decided X matches Facebook (section 4).
 - Pin the Mt. Rushmore Tee post.
 - Real growth on X will come in race season (Feb 2027 on), from live race-night posting and replies. Kevin decides whether he wants to do 10 minutes of replies a night then, or leave X small and keep the effort on Facebook.
 
@@ -97,22 +97,26 @@ Posting the same thing as Facebook got about 10 views a post. More of the same w
 The posts (Facebook first, X gets a short version of each):
 
 1. **The debate (no link).** "Who's on your dirt sprint car Mt. Rushmore? Here's ours." Photo of the shirt back with the four names. Let the comments run. Best on a weekend afternoon.
-2. **The reveal (2 or 3 days later).** Real photo of the tee being worn (the at-the-track photo on the homepage, if it's the real shirt), "Kinser. Swindell. Wolfgang. Schatz." price from $30, link to the product page. Pin this one on Facebook and X (Kevin pins by hand; Buffer can't).
+2. **The reveal (2 or 3 days later).** A real product photo or mockup of the tee (not the homepage "at the track" photo, per Kevin), "Kinser. Swindell. Wolfgang. Schatz." price from $30, link to the product page. Pin this one on Facebook and X (Kevin pins by hand; Buffer can't).
 3. **Christmas gift post.** Same tee, with the real order-by date for Christmas delivery. Only post it once Kevin confirms the date with Printful/Shopify. Don't guess a date.
-4. **Ongoing:** one tee post a week at most. When one of the four comes up (a legends re-run, a This Day in History, Schatz news), add one line at the end: "He's on our Mt. Rushmore tee" with the link.
+4. **Ongoing:** one tee post a week at most. When one of the four comes up (a This Day in History, Schatz news), add one line at the end: "He's on our Mt. Rushmore tee" with the link.
 
 Old drafts: Buffer has "option 1" merch drafts from Nov 22 that DSC Social held until Kevin had samples. Kevin decides whether to use them or replace them with this.
 
 ---
 
-## 4. What Kevin needs to decide
+## 4. Kevin's decisions (Dec 3, 2026, 10:31 PM CT): settled
 
-1. Restart legends one a day on Facebook, 11 AM to 3 PM CT? (Post times need his OK.)
-2. The tee promo: OK the 4 steps above? Is the homepage "at the track" photo the real shirt? What's the Christmas order-by date?
-3. Short Facebook posts (2-3 sentences + link) instead of the whole story?
-4. X: cut to 1-2 posts a day and accept slow growth until race season, or does he want to do replies himself on race nights?
+Kevin's words: "1. Yes. Avoid repeats. Try to find missing pictures of drivers. 2. Yes. Use other pictures, not the ai at the track photo on socials. 3. Let's try a shorter snippet to get people to click through for full story, but not clickbait style. I hate clickbait 4. Match x with Facebook, want to stay consistent"
 
----
+1. **Legends restart: yes.** One legends post a day, 11 AM to 3 PM CT, Facebook and X.
+   - **No repeats.** Before picking a driver, check Buffer's sent posts and this list. Already posted (Nov 18-27): Mel Kenyon, Steve Kinser, Sammy Swindell, Terry Gray, Donny Schatz, Doug Wolfgang, Mark Kinser, Dave Darland, Jac Haudenschild, Joey Saldana, Jason Johnson. Add each new one here when it posts. (This replaces the "re-runs" idea in section 2: no re-runs.)
+   - **Photos.** Every unposted legend in legends-data.json has a photo on the site except **Brent Kaeding**. Find one for him from a source in MEDIA-PERMISSIONS.md, credited, before he posts; if none clears, skip him and say so. Also flag any legend whose site photo is weak or lacks a credit, and look for a better one the same way. Never AI images.
+2. **Shirt promo: yes, all four steps.** Do **not** use the "at the track" photo on socials (Kevin: it's AI). Use other shirt images, like the Paper Street Standard product photos or mockups. Step 3 (Christmas gift post) waits until Kevin gives the real order-by date.
+3. **Short Facebook posts: yes, but no clickbait.** 2 to 3 sentences that give the real news up front (who, what, the key number), then "Full story:" and the link for the rest. Kevin hates clickbait: no teasers, no holding back the main fact, no "you won't believe," no all-caps hype, no questions used as bait. Make people want the details, not trick them into clicking.
+4. **X matches Facebook.** Same posts, same rhythm, same times on both, for consistency. Trim only where X's length limit forces it. (This replaces the "cut X to 1 or 2 posts a day" idea in section 2.)
+
+Unchanged: DSC Social is the only poster, and nothing posts or schedules without Kevin's OK on the post times.
 
 ## 5. Grokbot / DSC Social notes
 
