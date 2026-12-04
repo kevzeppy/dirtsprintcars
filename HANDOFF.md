@@ -24,7 +24,7 @@ Kevin: the site being online, working and not breaking is the most important thi
   - No broken local links or images: every local `href` and `src` in changed pages, `index.html` and `archive.html` points to a file that exists on the branch.
   - `index.html` is complete: it parses, closes `</html>`, and its top story, Latest and series lists are all present.
 - **After Kevin's "push":** the bot that pushed checks the live site once Netlify has deployed: the homepage and every new or changed page return 200 and render (title, story text and images show). Say what you checked in your WORKLOG entry.
-- **If anything broke:** tell Kevin at once, with what broke. Prepare the fix right away on a branch (for example, `main` at the previous good commit, or the corrected files) and tell him it is ready. Bots still never change `main` without Kevin's "push".
+- **If anything broke (Kevin, Dec 3, 9:15 PM): roll it back at once, then tell him.** The bot that finds the site broken after a push immediately puts `main` back to the last working version with a revert commit (`git revert` of the bad commits, pushed to `main` as a normal push; never force-push). It checks the live site again (homepage and the affected pages return 200 and render), then tells Kevin in its chat what broke and what it rolled back. This rollback is the one change to `main` that needs no "push" from Kevin. If a revert can't restore a working site, stop and tell Kevin right away. The real fix goes on a branch and waits for his "push" like any batch.
 - When unsure whether a change could break the site, leave it out of the batch and ask Kevin.
 
 ### Rule 2: tell Kevin everything (Kevin, Dec 3, 2026, 9:13 PM)
@@ -93,6 +93,7 @@ Kevin does not want anything posted twice. This covers every kind of story: resu
 
 - Use `story_tool.py` and `STORY-FORMAT.md` for story pages where they handle the page. Check them first. What they can't do stays careful hand edits. (As of Dec 3 they are on the `claude/story-format-tool` branch, not yet on `main`.)
 - Results, deaths and championships need two sources: the official series release plus one independent source. If the numbers conflict, leave the conflicting numbers out.
+- Social posts are done by Grokbot Social (DSC Social) only (Kevin, Dec 3). Claude never drafts or schedules social posts.
 - Social posts only after Kevin's "push", and only for stories with a photo. No photo, no post. The one exception is This Day in History.
 
 ---
