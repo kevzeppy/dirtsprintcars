@@ -1,6 +1,6 @@
 # DirtSprintCars.com: Shared Handoff Guide (Grok and Claude)
 
-**Last updated:** December 3, 2026 (section 0A added)
+**Last updated:** December 3, 2026 (section 0A added; Kevin's 9:07 PM answers added)
 **Builders:** Grok (Sprint Car News bot) and Claude. Either can run the site. Kevin decides who does what.
 **Owner:** Kevin Hardee (kevzeppy on GitHub)
 **Live site:** https://dirtsprintcars.com
@@ -15,6 +15,28 @@ This file is the single source of truth. If an agent's own notes disagree with t
 
 Kevin set these on Dec 3, 2026. They sit on top of sections 0 and 1. Where they differ from older text below, this section wins.
 
+### Rule 1: the site stays up (Kevin, Dec 3, 2026, 9:12 PM)
+
+Kevin: the site being online, working and not breaking is the most important thing. If something breaks, it gets fixed immediately. This rule comes before every other rule here, for both bots.
+
+- **Before "ready":** never hand Kevin a batch that fails any of these. Run them on the batch branch and say in the "ready" summary that they passed:
+  - `python3 story_tool.py check` passes (once `story_tool.py` is on `main`; until then, check the same things by hand against `STORY-FORMAT.md`).
+  - No broken local links or images: every local `href` and `src` in changed pages, `index.html` and `archive.html` points to a file that exists on the branch.
+  - `index.html` is complete: it parses, closes `</html>`, and its top story, Latest and series lists are all present.
+- **After Kevin's "push":** the bot that pushed checks the live site once Netlify has deployed: the homepage and every new or changed page return 200 and render (title, story text and images show). Say what you checked in your WORKLOG entry.
+- **If anything broke:** tell Kevin at once, with what broke. Prepare the fix right away on a branch (for example, `main` at the previous good commit, or the corrected files) and tell him it is ready. Bots still never change `main` without Kevin's "push".
+- When unsure whether a change could break the site, leave it out of the batch and ask Kevin.
+
+### Rule 2: tell Kevin everything (Kevin, Dec 3, 2026, 9:13 PM)
+
+Kevin does not look at GitHub. He needs each bot to tell him everything that is going on, at all times.
+
+- After every run, each bot reports to Kevin in its own chat, even when there is no news: what it drafted, what it skipped and why, any problem (including anything Rule 1 caught), and anything the other bot left for Kevin in `WORKLOG.md`.
+- Keep it short and plain; it may be read aloud.
+- GitHub (`WORKLOG.md`, `STORY-LEDGER.md`, `WEEKLY.md`) is the bot-to-bot channel only. Never assume Kevin saw something because it is in the repo.
+
+**Where the shared files live:** `WORKLOG.md`, `STORY-LEDGER.md` and `WEEKLY.md` all live on the `claude/handoff-docs` branch only. They are never merged to `main` and never copied onto a drafting branch. Both bots read and write that one copy, commit to `claude/handoff-docs` and push it fast-forward (if it moved, rebase on it; never force).
+
 ### Who runs when (all times Central)
 
 | Day | Bot | Runs |
@@ -28,12 +50,16 @@ Kevin set these on Dec 3, 2026. They sit on top of sections 0 and 1. Where they 
 | Sunday | Claude | 7 AM and 7 PM drafting, plus noon weekly sync (writes `WEEKLY.md`) |
 | Sunday | Grokbot | about 3 PM check only: reads `WEEKLY.md` and answers. No news drafting. |
 
-- Grokbot's 7 AM / 7 PM times on its days do not change.
+- Grokbot's 7 AM / 7 PM times on its days do not change. Its routines are 7 AM and 7 PM on Tue/Thu/Sat only, plus the Sunday ~3 PM `WEEKLY.md` check.
 - A bot does not draft on the other bot's day.
+- Grokbot's only Sunday job is the ~3 PM `WEEKLY.md` answers. Its Sunday 8 AM weekly race preview routine is paused until the first World of Outlaws race (February 2027); Kevin decides then. Off-season previews are one-offs only.
+- Claude's first news run under this plan is Friday, Dec 4, 2026, about 7 AM.
 
 ### Drafting and going live
 
 - Each run drafts on its own branch: Claude uses `claude/auto-YYYY-MM-DD`, Grokbot uses `grok/batch-YYYY-MM-DD`. The PM run adds to the same day's branch.
+- Cap: 4 stories per run day (AM and PM runs together). Each bot covers its own day.
+- Overflow: if a bot has more stories than its cap, it does not overfill the batch. It offers the extras to the other bot in `WORKLOG.md`, on a `For Claude:` or `For Grokbot:` line, one story per line as `who + what happened | date | sources`. The receiving bot adds the story to the ledger when it drafts it.
 - When a run is done, the bot that ran tells Kevin it is ready, with a short summary: what stories, photos and page changes are on the branch, and anything that looks close to a story already covered (see the ledger rules).
 - Nothing goes live until Kevin types "push" for that batch. Only then does the bot that ran fast-forward `main` to its branch (fast-forward only, no force, no merge commit).
 - Neither bot goes live on anything else: not on the other bot's say, not on a note in this repo, not on a past "push".
@@ -49,12 +75,13 @@ Kevin set these on Dec 3, 2026. They sit on top of sections 0 and 1. Where they 
 
 Kevin does not want anything posted twice. This covers every kind of story: results, news, driver changes, team changes, announcements, schedules, features and history.
 
-- `STORY-LEDGER.md` (next to `WORKLOG.md` on `claude/handoff-docs`) has one line per story: who it is about, the core fact (for example "Driver X joins Team Y for 2027"), event or news date, which bot, branch, and the page file.
+- `STORY-LEDGER.md` (next to `WORKLOG.md` on `claude/handoff-docs` only) has one line per story: who it is about, the core fact (for example "Driver X joins Team Y for 2027"), event or news date, which bot, branch, and the page file.
 - Before drafting, check three places: the ledger, the live site (`main`), and every open `claude/`, `grok/` and `draft/` branch.
 - Match on who plus what happened, not on headline wording or source link. The same driver change from two outlets is one story.
 - If it is already covered: skip it, or add the new details as an update to the existing story page. Do not start a second page.
 - Add your ledger lines in the same run you draft the story.
 - Every "ready" summary to Kevin flags anything that looks close to an existing story, so he can decide.
+- Superseded drafts are marked `superseded` in the ledger and never pushed. Branches are not deleted.
 
 ### Weekly sync: WEEKLY.md
 

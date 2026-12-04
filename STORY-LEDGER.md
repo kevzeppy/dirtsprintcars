@@ -17,10 +17,98 @@ Purpose: never post the same story twice. Covers every story type: results, news
 - **Date:** the news or event date, not the drafting date.
 - **Who:** driver, team, track or series the story is about.
 - **Core fact:** one short line, for example "Driver X joins Team Y for 2027" or "Driver X wins Night 2 of the Trophy Cup".
-- **Bot:** Claude or Grokbot.
+- **Bot:** Claude or Grokbot (`pre-plan` for stories from before this plan started Dec 4, 2026).
 - **Branch:** the branch it was drafted on.
 - **Page file:** the .html file (or "update to <file>" when new details were added to an existing page).
-- **Status:** drafted, live (after Kevin's push), or skipped (with a few words why).
+- **Status:** drafted, live (after Kevin's push), skipped (with a few words why), or superseded (an older draft of a story that is live under another file or branch; never push it).
 
 ## Ledger
 
+### Seed, Dec 3, 2026 (Claude): live on main
+
+Every story in `archive.html` on `main` (as of 951c463) with a news date from Nov 20 to Dec 3, 2026, plus older-dated stories first posted in that window. Who = series or track label; core fact = headline. 56 lines.
+
+2026-11-14 | Australian sprintcars | Luke Dillon Wins King of Wings at Perth Motorplex; Tony Clasener Takes Latrobe Opener (posted Dec 1) | pre-plan | main | luke-dillon-king-of-wings-perth-2026.html | live
+2026-11-16 | World of Outlaws Pro Series | Aiden Stull Wins World of Outlaws iRacing Pro Series Sprint Car Opener at Volusia (posted Dec 1) | pre-plan | main | aiden-stull-woo-iracing-volusia-2026.html | live
+2026-11-20 | High Limit | High Limit Adopts Controlled Open Tire Rule for 2027 | pre-plan | main | high-limit-controlled-open-tire-rule-2027.html | live
+2026-11-20 | USCS | Terry Gray to Make Final Starts at USCS Flip Flop 50 at Riverside | pre-plan | main | terry-gray-final-race-uscs-riverside-2026.html | live
+2026-11-20 | World of Outlaws | David Gravel Reflects on Third Straight World of Outlaws Title With Growing Family | pre-plan | main | gravel-championship-family-perspective-2026.html | live
+2026-11-21 | 410 Sprintcars | James McFadden Wins Australian Sprintcar Championship Night 1 at Toowoomba | pre-plan | main | james-mcfadden-toowoomba-australian-sprintcar-night-1-2026.html | live
+2026-11-21 | 410 Sprintcars | Ryan Newton Wins Australian Sprintcar Championship at Toowoomba | pre-plan | main | ryan-newton-australian-sprintcar-championship-toowoomba-2026.html | live
+2026-11-21 | ASCS | ASCS Crowns Six 2026 Region Champions | pre-plan | main | ascs-region-champions-2026.html | live
+2026-11-21 | New Zealand Sprint Cars | Joel Myers Jr. Wins Sprint Car Feature at Ruapuna Speedway | pre-plan | main | joel-myers-jr-ruapuna-canterbury-championships-2026.html | live
+2026-11-21 | USAC Southwest Sprint Cars | Elijah Gile Wins USAC Southwest Sprint Car Feature at Central Arizona Raceway | pre-plan | main | elijah-gile-usac-southwest-central-arizona-2026-11-20.html | live
+2026-11-22 | 360 Winged Sprints | D.J. Netto Wins 360 Winged Feature at Central Arizona Raceway | pre-plan | main | dj-netto-central-arizona-360-winged-2026-11-21.html | live
+2026-11-22 | 360 Winged Sprints | Daison Pursley Wins Winged 360 Feature at Merced Chase Johnson Classic | pre-plan | main | daison-pursley-merced-chase-johnson-classic-360-2026.html | live
+2026-11-22 | USAC Midgets | Buddy Kofoid Wins Chase Johnson Classic USAC Midget Feature at Merced | pre-plan | main | buddy-kofoid-merced-chase-johnson-classic-2026.html | live
+2026-11-22 | USAC Southwest Sprint Cars | Elijah Gile Sweeps Dennis Matousek Memorial as R.J. Johnson Wins Sixth USAC Southwest Title | pre-plan | main | elijah-gile-central-arizona-sweep-rj-johnson-usac-southwest-title-2026.html | live
+2026-11-22 | USCS | Derek Hagar and Howard Moore Win USCS Flip Flop 50 Features as Terry Gray Clinches 17th Title | pre-plan | main | hagar-moore-uscs-flip-flop-50-riverside-2026.html | live
+2026-11-22 | Ultimate Sprint Car Series | Ryan Bernal Wins Non-Wing Feature at Merced Chase Johnson Classic | pre-plan | main | ryan-bernal-merced-chase-johnson-classic-2026.html | live
+2026-11-22 | Weekly preview | This week: Corey Day chases third straight Turkey Night win as USAC midgets close 2026 | pre-plan | main | weekly-preview-2026-11-22.html | live
+2026-11-23 | High Limit | High Limit Racing Posts Record 69-Night 2027 Schedule | pre-plan | main | high-limit-2027-schedule.html | live
+2026-11-23 | Jackson Motorplex | Jackson Motorplex Sets Nine-Race 2027 Schedule Led by World of Outlaws Jackson Nationals | pre-plan | main | jackson-motorplex-2027-schedule.html | live
+2026-11-23 | Knoxville Raceway | Ryan Timms Honored as Knoxville 410 Champion as 2027 Title Prize Doubles to $40,000 | pre-plan | main | ryan-timms-knoxville-410-champion-2026.html | live
+2026-11-23 | POWRi 305 SprintSaver | POWRi Sets Inaugural SprintSaver Nationals for April 2-3, 2027, at Lucas Oil Speedway | pre-plan | main | powri-sprintsavor-nationals-lucas-oil-2027.html | live
+2026-11-23 | POWRi Southwest Ecotec Midgets | Travis DeGaton Wins 2026 POWRi Southwest Ecotec Midget Championship | pre-plan | main | travis-degaton-powri-southwest-ecotec-midget-title-2026.html | live
+2026-11-23 | USAC National Midgets | Buddy Kofoid Returns as Defending Champion for $12,500-to-Win Jason Leffler Memorial at Bakersfield | pre-plan | main | buddy-kofoid-leffler-memorial-bakersfield-2026.html | live
+2026-11-23 | USAC National Midgets | Jett Yantis Wins Good Earth Farms Special USAC Midget Feature at Plaza Park | pre-plan | main | jett-yantis-plaza-park-usac-midget-2026.html | live
+2026-11-23 | World of Outlaws Pro Series | JD Brown Wins World of Outlaws iRacing Pro Series Round at Huset’s; Aiden Stull Keeps Points Lead | pre-plan | main | jd-brown-woo-iracing-husets-2026.html | live
+2026-11-24 | USAC National Midgets | Daison Pursley Wins $12,500 Jason Leffler Memorial USAC Midget Feature at Bakersfield | pre-plan | main | daison-pursley-leffler-memorial-bakersfield-2026.html | live
+2026-11-24 | World of Outlaws | World of Outlaws Sets 2027 Front Upright Brace Specification for Sprint Car Chassis | pre-plan | main | woo-front-upright-brace-rules-2027.html | live
+2026-11-25 | New Zealand Sprint Cars | Defending NZ Champion Daniel Thomas Makes Season Debut at Baypark Saturday | pre-plan | main | daniel-thomas-baypark-season-debut-2026.html | live
+2026-11-25 | USAC National Midgets | Jacob Denney Clinches First USAC National Midget Championship at Bakersfield | pre-plan | main | jacob-denney-usac-midget-champion-2026.html | live
+2026-11-25 | World of Outlaws | 2026 World of Outlaws Sprint Car Year in Review | pre-plan | main | woo-sprint-car-year-in-review-2026.html | live
+2026-11-26 | USAC Silver Crown | C.J. Leary Wins 2026 USAC Silver Crown Title With Three Wins and a Record Top-Five Streak | pre-plan | main | feature-cj-leary-usac-silver-crown-champion-2026-11-26.html | live
+2026-11-27 | 410 Sprintcars | Jock Goodyer Leads Every Lap to Win Adelaide NAPA Sprintcar Invitational Feature | pre-plan | main | jock-goodyer-adelaide-napa-sprintcar-invitational-2026.html | live
+2026-11-27 | 410 Sprintcars | Matthew Dumesny and Lachlan McHugh Win Adelaide NAPA Sprintcar Invitational Preliminary Features | pre-plan | main | matthew-dumesny-lachlan-mchugh-adelaide-napa-sprintcar-prelims-2026.html | live
+2026-11-27 | New Zealand Sprintcars | Zack Sokol Wins 2025/26 North Island Sprintcar Championship (postponed from March 2026) at Waikaraka, Jonathan Allard Second | pre-plan | main | zack-sokol-north-island-sprintcar-championship-waikaraka-2026.html | live
+2026-11-27 | PA Posse 410 Sprint Cars | Chase Dietz Wins Inaugural J&S Classics PA Posse 410 Sprint Car Championship | pre-plan | main | chase-dietz-pa-posse-champion-2026.html | live
+2026-11-27 | USAC National Midgets | Corey Day Chases Third Straight Turkey Night Win as 85th Grand Prix Hits Ventura Saturday | pre-plan | main | corey-day-turkey-night-grand-prix-preview-2026.html | live
+2026-11-28 | USAC Midwest Thunder Midgets | Bryce Massingill Wins Five of Last Eight to Extend USAC Midwest Thunder Midget Win Record to 23 | pre-plan | main | feature-bryce-massingill-usac-midwest-thunder-record-2026-11-28.html | live
+2026-11-28 | World of Outlaws | Brian Carter Says World of Outlaws Will Add About $400,000 Midseason Points Fund in 2027 | pre-plan | main | brian-carter-woo-2027-midseason-points-fund.html | live
+2026-11-29 | USAC National Midgets | Jacob Denney Wins Turkey Night Grand Prix in Keith Kunz Motorsports’ Final Race | pre-plan | main | jacob-denney-turkey-night-grand-prix-2026.html | live
+2026-11-29 | Weekly preview | This week: Australian Sprintcar Masters at Murray Bridge, John Day Classic in Perth and Florida’s Don Rehm Classic | pre-plan | main | weekly-preview-2026-11-29.html | live
+2026-11-30 | Clinton County Speedway | Clinton County Fair Will No Longer Operate Clinton County Speedway | pre-plan | main | clinton-county-fair-speedway-operations-end-2026.html | live
+2026-11-30 | Concord American | Briggs Danner to Drive Concord American Sprint Cars in 2027 | pre-plan | main | briggs-danner-concord-american-2027.html | live
+2026-11-30 | High Limit | Brenham Crouch Says CJB Will Downsize and Sell Its High Limit Charter for 2027 | pre-plan | main | brenham-crouch-cjb-high-limit-charter-2027.html | live
+2026-11-30 | USCS | USCS Releases Final 2026 Standings: 17 Winners in 30th Anniversary Season | pre-plan | main | uscs-final-standings-30th-anniversary-season-2026.html | live
+2026-11-30 | World of Outlaws Pro Series | Aiden Forster Wins World of Outlaws iRacing Pro Series Round at Williams Grove, Takes Points Lead | pre-plan | main | aiden-forster-woo-iracing-williams-grove-2026.html | live
+2026-12-01 | Australia / New Zealand | Australia and New Zealand Sprintcar Season Gears Up With Masters, High Limit International and Grand Annual Classic | pre-plan | main | australia-new-zealand-sprintcar-calendar-2026-27.html | live
+2026-12-01 | Calistoga Speedway | Calistoga Speedway Picks Brad and Rachel Sweet’s Company as Proposed Operator; Council Vote Expected Dec. 8 | pre-plan | main | calistoga-speedway-sweet-rentals-operator-2026.html | live
+2026-12-01 | Heidbreder Motorsports | Landon Crawley to Drive Heidbreder Motorsports No. 19 in 2027 | pre-plan | main | landon-crawley-heidbreder-motorsports-2027.html | live
+2026-12-01 | Johnny Herrera Racing | Ashton Torgerson Returns to Johnny Herrera Racing for 2027 | pre-plan | main | ashton-torgerson-johnny-herrera-racing-2027.html | live
+2026-12-01 | NARC King of the West | Justin Sanders Ties NARC Single-Season Win Record and Claims Second King of the West Title | pre-plan | main | feature-justin-sanders-narc-title-2026-12-01.html | live
+2026-12-01 | Running Boxer Farm 101 | Bryce Lucius to Drive Running Boxer Farm 101 in 2027 | pre-plan | main | bryce-lucius-running-boxer-farm-101-2027.html | live
+2026-12-01 | USAC National Midgets | Jacob Denney Led USAC National Midgets in Wins, Laps and Top Fives in 2026 | pre-plan | main | jacob-denney-usac-midget-season-review-2026.html | live
+2026-12-01 | USAC | Justin Grant Wins Sixth Mike Curb USAC National Drivers Championship | pre-plan | main | justin-grant-mike-curb-usac-drivers-championship-2026.html | live
+2026-12-01 | World of Outlaws | World of Outlaws 2027 Schedule Drops 13 Tracks From 2026, With Four September Dates TBA | pre-plan | main | woo-2027-schedule-track-changes.html | live
+2026-12-01 | World of Outlaws | World of Outlaws Releases 85-Night 2027 Sprint Car Schedule | pre-plan | main | woo-2027-schedule.html | live
+2026-12-03 | USAC Eastern Storm | USAC Eastern Storm Raises 2027 Purses to $7,500 to Win After Kyle Cummins’ 2026 Title | pre-plan | main | usac-eastern-storm-2027-purse-dates.html | live
+
+### Seed, Dec 3, 2026 (Claude): open drafts on claude/, grok/, draft/ and news-draft- branches (Nov 20 to Dec 3)
+
+Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an older draft of a live story. Branches older than Nov 20 are not listed. No branch was deleted. Draft dates are the news date where the page gives it, otherwise the branch date. 23 lines.
+
+2026-11-20 | 410 Sprintcars | James McFadden wins Australian Sprintcar Championship Night 1 at Toowoomba | pre-plan | news-draft-2026-11-20 | james-mcfadden-toowoomba-australian-sprintcar-night1-2026.html | superseded (live as james-mcfadden-toowoomba-australian-sprintcar-night-1-2026.html)
+2026-11-20 | 410 Sprintcars | James McFadden wins Australian Sprintcar Championship Night 1 at Toowoomba | pre-plan | grok/draft-news-2026-11-21 | mcfadden-australian-sprintcar-night1-toowoomba-2026.html | superseded (live as james-mcfadden-toowoomba-australian-sprintcar-night-1-2026.html)
+2026-11-21 | World of Outlaws | David Gravel honored at 2026 WoO awards banquet | pre-plan | grok/draft-news-2026-11-21-update | gravel-awards-banquet-2026.html | superseded (live as woo-awards-banquet-2026.html)
+2026-11-21 | USAC National Midgets | USAC midgets race at Merced with Denney leading points | pre-plan | grok/draft-news-2026-11-21-update | usac-merced-midgets-denney-points-2026.html | superseded (Merced covered live: buddy-kofoid-merced-chase-johnson-classic-2026.html, usac-merced-midgets-friday-rained-out-2026.html)
+2026-11-21 | USAC Midgets | Buddy Kofoid wins Chase Johnson Classic USAC midget feature at Merced | pre-plan | grok/news-batch-2026-11-22 | buddy-kofoid-merced-usac-midget-2026-11-21.html | superseded (live as buddy-kofoid-merced-chase-johnson-classic-2026.html)
+2026-11-21 | Ultimate Sprint Car Series | Ryan Bernal wins non-wing feature at Merced Chase Johnson Classic | pre-plan | grok/news-batch-2026-11-22 | ryan-bernal-merced-nonwing-sprint-2026-11-21.html | superseded (live as ryan-bernal-merced-chase-johnson-classic-2026.html)
+2026-11-26 | World of Outlaws | Rees Moran enters WoO 2027 rookie chase | pre-plan | draft-news-2026-11-26 | rees-moran-woo-rookie-chase-2027.html | superseded (live as rees-moran-greg-wheeler-motorsports-2027.html)
+2026-11-26 | 410 Sprintcars | Matthew Dumesny wins Adelaide NAPA Sprintcar Night 1 prelim | pre-plan | grok/news-update-2026-11-26 | matt-dumesny-adelaide-sprintcar-night-1-2026.html | superseded (live as matthew-dumesny-lachlan-mchugh-adelaide-napa-sprintcar-prelims-2026.html)
+2026-11-28 | USAC National Midgets | Jacob Denney tops Turkey Night practice at Ventura | pre-plan | draft-news-2026-11-28 | jacob-denney-turkey-night-practice-2026.html | superseded (race report live: jacob-denney-turkey-night-grand-prix-2026.html)
+2026-11-28 | ASCS | 2026 American Sprint Car Series year in review | pre-plan | draft/news-update-2026-11-28 | ascs-sprint-car-year-in-review-2026.html | drafted (not live; Hafertepe title and region champions already live)
+2026-11-28 | Ultimate Sprint Car Series | Broedy Graham wins Ultimate Sprint Car feature at Ventura Turkey Night | pre-plan | news-draft-2026-11-29 | broedy-graham-ultimate-sprint-ventura-2026.html | drafted (not live)
+2026-11-28 | USAC National Midgets | Jacob Denney wins Turkey Night Grand Prix, KKM's final race | pre-plan | news-draft-2026-11-29 | jacob-denney-turkey-night-win-2026.html | superseded (live as jacob-denney-turkey-night-grand-prix-2026.html)
+2026-11-28 | USAC National Midgets | Jacob Denney wins Turkey Night Grand Prix, KKM's final race | pre-plan | grok/news-update-2026-11-29 | update to jacob-denney-turkey-night-grand-prix-2026.html | superseded (live)
+2026-12-04 | USAC | USAC sets competition meetings for Dec 4 | pre-plan | draft-news-2026-11-26 and draft/news-update-2026-11-30 | usac-competition-meetings-dec-4-2026.html | drafted (not live; two copies; event is Dec 4, stale after)
+2026-12-01 | World of Outlaws | WoO 2027 schedule (older template) | pre-plan | grok/news-woo-2027-schedule-2026-12-01 | woo-2027-schedule.html | superseded (live)
+2026-12-01 | World of Outlaws | WoO 2027 schedule (older template) | pre-plan | grok/news-draft-2026-12-02 | woo-2027-schedule.html | superseded (live)
+2026-12-01 | World of Outlaws | WoO 2027 schedule (older template) | pre-plan | news-draft-2026-12-03 | woo-2027-schedule.html | superseded (live)
+2026-12-01 | USAC National Midgets | Jacob Denney 2026 USAC midget season review (older template) | pre-plan | grok/news-draft-2026-12-02 | jacob-denney-usac-midget-championship-review-2026.html | superseded (live as jacob-denney-usac-midget-season-review-2026.html)
+2026-12-01 | USAC National Midgets | Jacob Denney 2026 USAC midget season review (older template) | pre-plan | news-draft-2026-12-03 | jacob-denney-usac-midget-season-review-2026.html | superseded (live)
+2026-12-01 | USAC | Justin Grant wins sixth Mike Curb USAC drivers title (older template) | pre-plan | news-draft-2026-12-03 | justin-grant-usac-drivers-championship-2026.html | superseded (live as justin-grant-mike-curb-usac-drivers-championship-2026.html)
+2026-12-02 | Gateway Dirt Nationals | Donny Schatz to drive Hunt the Front late model at Gateway | pre-plan | grok/news-draft-2026-12-02, news-draft-2026-12-03, draft/news-update-2026-12-03 | donny-schatz-gateway-dirt-nationals-2026.html | skipped (late model, not sprint car news) unless Kevin says otherwise
+2026-12-03 | USAC Eastern Storm | USAC raises 2027 Eastern Storm purse, sets dates | pre-plan | draft/news-update-2026-12-03 | usac-eastern-storm-purse-2027.html | superseded (live as usac-eastern-storm-2027-purse-dates.html)
+2026-12-03 | USAC National Midgets | Colton Robinson named USAC National Midget top rookie for 2026 | pre-plan | draft/news-update-2026-12-03 | colton-robinson-usac-midget-rookie-2026.html | drafted (not live)
