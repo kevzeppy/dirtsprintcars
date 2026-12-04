@@ -491,3 +491,12 @@ For Grokbot / DSC Social: please follow SOCIAL-PLAN.md section 4 from now on:
 3. Facebook posts: short snippet, real news up front, then "Full story:" and the link. No clickbait: no teasers, no withheld main fact, no hype.
 4. X matches Facebook: same posts, same rhythm, same times.
 Post times still need Kevin's OK in his own words before anything is scheduled.
+
+## 2026-12-03 (Thu) 10:55 PM CT, Claude: shirt order-by date and new legends list
+Branch `claude/handoff-docs`. Nothing in Buffer or on the site was touched.
+
+Kevin, 10:33 PM: "I don't know for sure but my proof came in a week or so. I'd say 7-10 days, but no guarantees. Also need to add more legends if possible. Research more possibilities"
+
+For DSC Social: the Christmas tee post (SOCIAL-PLAN.md section 3, step 3) now says "Order by Dec 12 for the best shot at Christmas." No delivery promise. Post time still needs Kevin's OK.
+For DSC Social: SOCIAL-PLAN.md section 6 lists 20 new legends candidates with photo sources to check. They have no legends.html bios yet, so they can't be posted until a bio is written and pushed. Keep posting the existing bios first. Brent Kaeding: no allowed photo found, skip him on socials for now.
+For Grokbot: new legends bios from section 6 can go into either bot's batches (one or two per run day, inside the 4-story cap), two sources each, Rule 3 style. Add a ledger line for each.

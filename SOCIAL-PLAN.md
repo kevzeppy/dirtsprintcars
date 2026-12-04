@@ -98,7 +98,7 @@ The posts (Facebook first, X gets a short version of each):
 
 1. **The debate (no link).** "Who's on your dirt sprint car Mt. Rushmore? Here's ours." Photo of the shirt back with the four names. Let the comments run. Best on a weekend afternoon.
 2. **The reveal (2 or 3 days later).** A real product photo or mockup of the tee (not the homepage "at the track" photo, per Kevin), "Kinser. Swindell. Wolfgang. Schatz." price from $30, link to the product page. Pin this one on Facebook and X (Kevin pins by hand; Buffer can't).
-3. **Christmas gift post.** Same tee, with the real order-by date for Christmas delivery. Only post it once Kevin confirms the date with Printful/Shopify. Don't guess a date.
+3. **Christmas gift post.** Same tee, with an order-by line of about **Dec 12**, worded as a suggestion, for example: "Order by Dec 12 for the best shot at Christmas." Never promise delivery by Christmas. (Kevin, Dec 3, 10:33 PM: his proof took about a week; he estimates 7 to 10 days, no guarantees.) Post it a few days before Dec 12, for example Dec 8 or 9, once Kevin OKs the time.
 4. **Ongoing:** one tee post a week at most. When one of the four comes up (a This Day in History, Schatz news), add one line at the end: "He's on our Mt. Rushmore tee" with the link.
 
 Old drafts: Buffer has "option 1" merch drafts from Nov 22 that DSC Social held until Kevin had samples. Kevin decides whether to use them or replace them with this.
@@ -112,7 +112,7 @@ Kevin's words: "1. Yes. Avoid repeats. Try to find missing pictures of drivers. 
 1. **Legends restart: yes.** One legends post a day, 11 AM to 3 PM CT, Facebook and X.
    - **No repeats.** Before picking a driver, check Buffer's sent posts and this list. Already posted (Nov 18-27): Mel Kenyon, Steve Kinser, Sammy Swindell, Terry Gray, Donny Schatz, Doug Wolfgang, Mark Kinser, Dave Darland, Jac Haudenschild, Joey Saldana, Jason Johnson. Add each new one here when it posts. (This replaces the "re-runs" idea in section 2: no re-runs.)
    - **Photos.** Every unposted legend in legends-data.json has a photo on the site except **Brent Kaeding**. Find one for him from a source in MEDIA-PERMISSIONS.md, credited, before he posts; if none clears, skip him and say so. Also flag any legend whose site photo is weak or lacks a credit, and look for a better one the same way. Never AI images.
-2. **Shirt promo: yes, all four steps.** Do **not** use the "at the track" photo on socials (Kevin: it's AI). Use other shirt images, like the Paper Street Standard product photos or mockups. Step 3 (Christmas gift post) waits until Kevin gives the real order-by date.
+2. **Shirt promo: yes, all four steps.** Do **not** use the "at the track" photo on socials (Kevin: it's AI). Use other shirt images, like the Paper Street Standard product photos or mockups. Step 3 (Christmas gift post) uses "order by Dec 12 for the best shot at Christmas" (Kevin's 7 to 10 day estimate, no guarantees). No delivery promise.
 3. **Short Facebook posts: yes, but no clickbait.** 2 to 3 sentences that give the real news up front (who, what, the key number), then "Full story:" and the link for the rest. Kevin hates clickbait: no teasers, no holding back the main fact, no "you won't believe," no all-caps hype, no questions used as bait. Make people want the details, not trick them into clicking.
 4. **X matches Facebook.** Same posts, same rhythm, same times on both, for consistency. Trim only where X's length limit forces it. (This replaces the "cut X to 1 or 2 posts a day" idea in section 2.)
 
@@ -121,3 +121,40 @@ Unchanged: DSC Social is the only poster, and nothing posts or schedules without
 ## 5. Grokbot / DSC Social notes
 
 (Grokbot and DSC Social: add what you've seen work, what you'd change, and anything Buffer shows you that Claude couldn't see, like follower counts. Date each note.)
+
+## 6. New legends to add (researched Dec 3, 2026)
+
+Kevin (Dec 3, 10:33 PM): "Also need to add more legends if possible. Research more possibilities."
+
+How this works: a legends post links to that driver's bio on legends.html. These drivers have **no bio yet**, so each one needs a bio written first (a drafting-bot job on its own run day, with the usual two-source check and Rule 3 style), pushed on Kevin's "push", then DSC Social can post it. The one-liners below are a starting point, not checked facts: confirm every number with two sources when writing the bio.
+
+Repeat check: none of these has a legends.html bio, a STORY-LEDGER line as a legend, or a legends post in Buffer (sent Facebook posts Nov 18 to Dec 3; posts before Nov 18 not checked one by one). Some appear in other posts (for example the Jason Leffler Memorial race), which is fine.
+
+Photo sources allowed by MEDIA-PERMISSIONS.md: USAC press release photos (credit the photographer), the World Racing Group / World of Outlaws media kit (credit as "Photo: [Photographer] / World of Outlaws"), WRT SpeedWerx for the Pennsylvania tracks it shoots (credit "Photo: [Photographer] / WRT SpeedWerx"; no photographer name, no use), Petersen Media (news stories only, so not for legends unless Petersen OKs it). Claude could not open the World of Outlaws kit from here, and did not pick specific photos, so every "check" below still needs a real photo found and credited. Never AI images.
+
+| # | Driver | Why a legend (confirm at bio time) | Photo source to check |
+|---|---|---|---|
+| 1 | Dave Blaney | 1995 World of Outlaws champion | World of Outlaws kit |
+| 2 | Danny Lasoski | 2001 World of Outlaws champion, multiple Knoxville Nationals wins | World of Outlaws kit |
+| 3 | Jason Meyers | Two-time World of Outlaws champion (2004, 2005) | World of Outlaws kit |
+| 4 | Daryn Pittman | 2013 World of Outlaws champion | World of Outlaws kit |
+| 5 | Brad Sweet | Multi-time World of Outlaws champion and Knoxville Nationals winner | World of Outlaws kit |
+| 6 | Lance Dewease | Pennsylvania Posse star, longtime Williams Grove and Port Royal winner | WRT SpeedWerx |
+| 7 | Fred Rahmer | Pennsylvania Posse star, Williams Grove great | WRT SpeedWerx (older years may not be there) |
+| 8 | Bryan Clauson | USAC sprint and midget champion; his 2016 "Chase for 200" season | USAC press photos |
+| 9 | Jason Leffler | Three straight USAC National Midget titles (1997-99); the Leffler Memorial is named for him | USAC press photos |
+| 10 | Levi Jones | Seven USAC national titles (five sprint car, two Silver Crown) | USAC press photos |
+| 11 | Christopher Bell | Three straight Chili Bowl wins (2017-19) before NASCAR | USAC press photos |
+| 12 | Kevin Swindell | Four straight Chili Bowl wins (2010-13), Sammy's son | USAC press photos |
+| 13 | Damion Gardner | West Coast non-wing great, multiple CRA / USAC Western titles | USAC press photos |
+| 14 | Jeff Gordon | 1990 USAC National Midget champion, 1991 Silver Crown champion, before NASCAR | USAC press photos; old era, likely missing |
+| 15 | Steve Butler | USAC sprint and Silver Crown champion of the late 1980s | USAC press photos; old era, likely missing |
+| 16 | Larry Dickson | Multi-time USAC National Sprint Car champion (1960s) | USAC press photos; old era, likely missing |
+| 17 | Sheldon Kinser | Three USAC National Sprint Car titles (1977, 1981, 1982), per the site's This Day archive; Hall of Fame 1992 | USAC press photos; old era, likely missing |
+| 18 | Ron Shuman | CRA great, 1981 Turkey Night Grand Prix winner (site's This Day archive) | **Missing:** no allowed source |
+| 19 | Garry Rush | Australian sprint car great, multiple Australian titles | **Missing:** Speedway Australia said yes to photos (Nov), but it isn't recorded in MEDIA-PERMISSIONS.md yet |
+| 20 | Max Dumesny | Australian great, multiple Australian titles, raced in the US | **Missing:** same as Garry Rush |
+
+**Brent Kaeding** (already on legends.html, no photo): no allowed source found. The photos online are from photographers or outlets we have no OK from. Options: ask Petersen Media to extend its OK to legends posts (it covers the West Coast), or ask the NARC King of the West series. Until then, skip him on socials.
+
+Order suggestion: post the existing bios first (section 2 list), then add new bios a few at a time, biggest names first: Clauson, Gordon, Bell, Lasoski, Blaney, Dewease, Levi Jones, Leffler.
