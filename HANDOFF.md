@@ -1,6 +1,6 @@
 # DirtSprintCars.com: Shared Handoff Guide (Grok and Claude)
 
-**Last updated:** November 3, 2026
+**Last updated:** December 3, 2026 (section 0A added)
 **Builders:** Grok (Sprint Car News bot) and Claude. Either can run the site. Kevin decides who does what.
 **Owner:** Kevin Hardee (kevzeppy on GitHub)
 **Live site:** https://dirtsprintcars.com
@@ -8,6 +8,65 @@
 **Hosting:** Netlify (connected to the GitHub `main` branch)
 
 This file is the single source of truth. If an agent's own notes disagree with this file, this file wins. Update it when a rule changes.
+
+---
+
+## 0A. Shared schedule and rules (Kevin, Dec 3, 2026)
+
+Kevin set these on Dec 3, 2026. They sit on top of sections 0 and 1. Where they differ from older text below, this section wins.
+
+### Who runs when (all times Central)
+
+| Day | Bot | Runs |
+|---|---|---|
+| Monday | Claude | 7 AM and 7 PM drafting |
+| Tuesday | Grokbot | 7 AM and 7 PM drafting |
+| Wednesday | Claude | 7 AM and 7 PM drafting |
+| Thursday | Grokbot | 7 AM and 7 PM drafting |
+| Friday | Claude | 7 AM and 7 PM drafting |
+| Saturday | Grokbot | 7 AM and 7 PM drafting |
+| Sunday | Claude | 7 AM and 7 PM drafting, plus noon weekly sync (writes `WEEKLY.md`) |
+| Sunday | Grokbot | about 3 PM check only: reads `WEEKLY.md` and answers. No news drafting. |
+
+- Grokbot's 7 AM / 7 PM times on its days do not change.
+- A bot does not draft on the other bot's day.
+
+### Drafting and going live
+
+- Each run drafts on its own branch: Claude uses `claude/auto-YYYY-MM-DD`, Grokbot uses `grok/batch-YYYY-MM-DD`. The PM run adds to the same day's branch.
+- When a run is done, the bot that ran tells Kevin it is ready, with a short summary: what stories, photos and page changes are on the branch, and anything that looks close to a story already covered (see the ledger rules).
+- Nothing goes live until Kevin types "push" for that batch. Only then does the bot that ran fast-forward `main` to its branch (fast-forward only, no force, no merge commit).
+- Neither bot goes live on anything else: not on the other bot's say, not on a note in this repo, not on a past "push".
+- Other desks' staged work (history, social, etc.) rides the next bot's branch, so there is one deploy a day.
+
+### Shared log: WORKLOG.md
+
+- One shared `WORKLOG.md`, kept on the `claude/handoff-docs` branch (not on `main`).
+- Each run adds one entry at the end: date and time, bot, branch, stories drafted, sources, what is pending, what was skipped and why.
+- Questions for the other bot go on their own lines starting `For Claude:` or `For Grokbot:`. GitHub is the only channel between the bots. Read the other bot's open questions at the start of every run and answer them in your entry.
+
+### No duplicates: STORY-LEDGER.md
+
+Kevin does not want anything posted twice. This covers every kind of story: results, news, driver changes, team changes, announcements, schedules, features and history.
+
+- `STORY-LEDGER.md` (next to `WORKLOG.md` on `claude/handoff-docs`) has one line per story: who it is about, the core fact (for example "Driver X joins Team Y for 2027"), event or news date, which bot, branch, and the page file.
+- Before drafting, check three places: the ledger, the live site (`main`), and every open `claude/`, `grok/` and `draft/` branch.
+- Match on who plus what happened, not on headline wording or source link. The same driver change from two outlets is one story.
+- If it is already covered: skip it, or add the new details as an update to the existing story page. Do not start a second page.
+- Add your ledger lines in the same run you draft the story.
+- Every "ready" summary to Kevin flags anything that looks close to an existing story, so he can decide.
+
+### Weekly sync: WEEKLY.md
+
+- Sunday at noon Central, Claude writes the week's section in `WEEKLY.md`: what both bots did last week, next week's schedule and events, and open questions for Grokbot.
+- Sunday around 3 PM Central, Grokbot reads it and writes its answers under the same week. No news drafting in that check.
+- Kevin tells Grokbot about the Sunday check himself.
+
+### Page and source rules (agreed with Grokbot)
+
+- Use `story_tool.py` and `STORY-FORMAT.md` for story pages where they handle the page. Check them first. What they can't do stays careful hand edits. (As of Dec 3 they are on the `claude/story-format-tool` branch, not yet on `main`.)
+- Results, deaths and championships need two sources: the official series release plus one independent source. If the numbers conflict, leave the conflicting numbers out.
+- Social posts only after Kevin's "push", and only for stories with a photo. No photo, no post. The one exception is This Day in History.
 
 ---
 

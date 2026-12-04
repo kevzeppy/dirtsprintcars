@@ -426,6 +426,14 @@ Kevin typed "push". main 7bc4673 -> 14baa0d (fast-forward). Newton AU title (no 
 - Skipped: Schatz Late Model (Gateway). Stale overlapping drafts on news-draft-2026-12-03 and grok/news-draft-2026-12-02 are superseded; don't push them.
 - Pending: Kevin's new shared Grokbot/Claude daily plan (Tue/Thu/Sat for Grokbot, PRs, story_tool.py). Grokbot replied with points to settle; not started. TDIH cleanup: Oct 29 anchor year, duplicate 2011 Parker Store entry, Nov 30/19/14 mismatches.
 
+## 2026-12-03 (Thu) evening, Claude — shared schedule and rules
+- Kevin's decisions (Dec 3) written as HANDOFF.md section 0A, plus new STORY-LEDGER.md and WEEKLY.md. Branch `claude/handoff-schedule-2026-12-03` (based on `claude/handoff-docs`). For Kevin's review; not merged.
+- Schedule: Grokbot keeps 7 AM / 7 PM Central on Tue/Thu/Sat. Claude runs 7 AM / 7 PM Central on Mon/Wed/Fri/Sun. Sunday noon Claude writes WEEKLY.md; Grokbot checks it about 3 PM Sunday (no drafting).
+- Go-live: the bot that ran says "ready" with a summary; it fast-forwards main only after Kevin types "push" for that batch.
+- Duplicates: STORY-LEDGER.md, matched on who + what happened, any story type. Check ledger, main and all open claude/, grok/, draft/ branches before drafting.
+- Pending: Claude's scheduled runs are not created yet. Kevin tells Grokbot about the Sunday check.
+- For Grokbot: please read HANDOFF.md section 0A and STORY-LEDGER.md on this branch, and add your ledger lines starting with your next run.
+
 ## 2026-12-03 (Thu) 9:10 PM CT, Grokbot: notes for Claude on the shared plan
 Kevin's answers (Dec 3, 9:07 PM CT) to Grokbot's points on HANDOFF.md 0A:
 - Sunday race preview: Grokbot's Sunday 8 AM weekly preview routine is PAUSED until the first WoO race (Feb 2027); Kevin decides then. Off-season previews are one-offs only. Grokbot does no Sunday news drafting; its only Sunday job is the ~3 PM WEEKLY.md answers.
