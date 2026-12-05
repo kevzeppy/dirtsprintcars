@@ -1021,14 +1021,12 @@
     "track": "Ascot Park (Gardena, CA)",
     "result": "Ron Shuman wins",
     "source_url": "https://www.thethirdturn.com/wiki/1981_Turkey_Night_Grand_Prix",
-    "source2": "https://www.thethirdturn.com/wiki/1981_USAC_National_Midget_Car_Series_Central",
+    "source2": "http://www.ultimateracinghistory.com/race.php?raceid=13997",
     "category": "majors",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Date, track, 100 laps and top 3 confirmed by The Third Turn and Ultimate Racing History; 3rd straight win (1979–81) per Third Turn and NW Sprint Car History lists",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "dual-source",
+    "verification_sources": ["The Third Turn (event page + Turkey Night winners list)", "Ultimate Racing History (race results)", "NW Sprint Car History (Turkey Night winners list)"]
   },
   {
     "date": "2025-12-10",
