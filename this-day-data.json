@@ -1036,13 +1036,15 @@
     "track": "Allstate Arena (Rosemont, IL)",
     "result": "Kevin Olson wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1989-02",
-    "source2": "https://www.thethirdturn.com/wiki/1989_USAC_Jolly_Rancher_Candies_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/dec_10.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Date (Dec. 10, 1988), venue and Kevin Olson win confirmed by The Third Turn event page (USAC National Midget:1989-02, race 2 of 36 of the 1989 season), Wheels of Speed Dec. 10 page and the USAC Media indoor feature winners list (FloRacing, March 3, 2020). Top five Olson-Ron Glidden-Mel Kenyon-Russ Gamester-Jerry Russell agreed by The Third Turn and Wheels of Speed; not added to the public result. Venue naming: The Third Turn event page, Wheels of Speed and USAC Media all call the building the Rosemont Horizon (USAC and Wheels of Speed say 'Chicago, IL'; TTT says 'Rosemont, IL'); this entry keeps the later name 'Allstate Arena (Rosemont, IL)'. Same building, renamed; not a fact conflict, left unchanged.",
     "birthdays": [],
-    "verification": "single-source",
+    "verification": "multi-source",
     "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
+      "The Third Turn (event page USAC National Midget:1989-02 + 1989 season log, same publisher)",
+      "Wheels of Speed Dec. 10 page",
+      "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)"
     ]
   },
   {
@@ -13652,6 +13654,25 @@
       "Wheels of Speed Dec. 9 page",
       "The Third Turn CRA:1990-53",
       "SCRAFAN CRA champions list"
+    ]
+  },
+  {
+    "date": "2025-12-08",
+    "historical_year": 1968,
+    "headline": "1968 CRA Sprint Car feature at Ascot Park",
+    "series": "CRA Sprint",
+    "track": "Ascot Park (Gardena, CA)",
+    "result": "Jimmy Oskie wins",
+    "source_url": "https://www.wheelsofspeed.com/history/dec_8.html",
+    "source2": "http://www.scrafan.com/cra/1968.html",
+    "category": "race-result",
+    "verified_notes": "Dec. 8, 1968 date, Ascot Park in Gardena, Calif., California Racing Association sprint car feature and Jimmy Oskie win confirmed by Wheels of Speed Dec. 8 page, SCRAFAN 1968 CRA season log and The Third Turn (December 8 list and 1968 CRA Central, race 35 of 35). TTT and SCRAFAN both list it as the last 1968 CRA race. Left out as single-source: top five Oskie-Jerry McClung-Herb Crawford-Ned Spath-Billy Wilkerson (Wheels of Speed only); 30 laps and No. 91 J-Ram Chevy (SCRAFAN only). Oskie context (not on card): National Sprint Car Hall of Fame 2000, five-time CRA champion (1969, 1974, 1976, 1977, 1979) per Rust Magazine; Rust says he won three CRA main events in 1968 while SCRAFAN lists four Oskie wins in 1968 (June 1, Aug. 24, Sept. 14, Dec. 8), so no 1968 win count used. Photo: text-only; the Rust Magazine image of Oskie at Ascot in 1968 is not tied to the Dec. 8 race and is not a permitted source.",
+    "birthdays": [],
+    "verification": "multi-source",
+    "verification_sources": [
+      "Wheels of Speed Dec. 8 page",
+      "SCRAFAN 1968 CRA season log",
+      "The Third Turn December 8 list and 1968 California Racing Association Central (same publisher)"
     ]
   }
 ]
