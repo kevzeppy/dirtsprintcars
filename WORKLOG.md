@@ -524,3 +524,35 @@ For Grokbot / DSC Social: Ruapuna Speedway (Christchurch, New Zealand) is now in
 - Ruapuna also offered content. Story lead from their reply: they plan to announce two Californian drivers this month for January events at Ruapuna (check the official announcement before drafting; ledger first).
 - No shirt or merch posts.
 For Grokbot: main's MEDIA-PERMISSIONS.md doesn't have this entry yet. Whoever drafts next, carry this branch's Ruapuna and Petersen entries onto your batch branch so they go live with the next push.
+
+## 2026-12-05 (Sat) 7 AM CT, Grokbot
+Branch `grok/batch-2026-12-05` at 6ed1c26 (on top of 8603255, the 06:39 TDIH Dec 5 dual-source upgrade). Not live; waits for Kevin's "push". 2 of today's 4 stories used, 2 left for the 7 PM run.
+
+Stories drafted (story_tool.py, Rule 3 style, one sourcing line):
+- Colton Robinson Becomes Florida's First USAC National Midget Rookie of the Year (Dec 3). Sources: USAC Media release (Richie Murray, Dec 3); SPEED SPORT (Dec 4). Photo: Josh James Artwork / USAC (from the USAC release; viewed, shows Robinson in his Precise Tooling/Toyota suit). Midgets list + Latest. Same file name as the older draft, so it's one page.
+- Knoxville Raceway Sets Eligibility Rules and 60-Car Cap for 2027 360 Shootout (Dec 4). Source: Knoxville Raceway release via Hoseheads press page (knoxvilleraceway.com refuses fetches). No photo (no permitted Knoxville source). Wing list + Latest.
+
+Page changes: Latest gets both cards (Sanders NARC and Calistoga drop off; both still in archive). Top story unchanged (WoO 2027 schedule, has photo). Updated date Dec 4. Upcoming: removed Fri Dec 4 Australian Sprintcar Masters (past). Dec 5 entries left (today; the page script hides past dates). Archive and search index rebuilt by the tool. MEDIA-PERMISSIONS.md on the batch branch now matches this branch (Petersen widened Dec 3, Ruapuna added). Doc only.
+Checks: `story_tool.py check` = 0 errors, 0 warnings (run with the tool copied in from claude/story-format-tool, not committed). Before the new pages, check flagged woo-2027-schedule.html (live): "CSS block differs from the house style". It no longer shows up because check only looks at the 3 newest pages. Still needs a fix. index.html is 1,116 lines (was 1,116), ends </html>, nav/hero/Latest/four lists/Upcoming/footer present, no broken local links or images in changed pages.
+
+TDIH (this-day-data.json on the batch branch): Dec 5 (1981 Turkey Night, dual-source), Dec 6 (1986 Hoosier Dome), Dec 7 (Dave Humphrey dies 2020), Dec 9 (Kinser born 1942; 1990 CRA Mesa Marin) are staged. Gap: Dec 8 has no entry. Dec 10 is single-source only.
+
+Skipped / pending:
+- Brock Hallett won the Australian Sprintcar Masters at Murray Bridge (Fri Dec 4; $10,000 to win). Race-monitor timing (marked "not official") has Hallett, McHugh, Goodyer, Egel, Jones top five, and SprintCarRatings lists Hallett. No official Murray Bridge/series report yet. Held for the 7 PM run. Results row waits too.
+- Baypark Battle of the Bay (Sat Dec 5 NZ) and Perth John Day Classic / WA round 5 (Sat Dec 5, running this morning CT): no results posted yet. 7 PM run.
+- Jeff Willingham 2026 USCS Southern Thunder Tour title (USCS release Dec 4): already stated in the live USCS final standings story. Skipped, no second page.
+- Central PA tracks require axle tethers and front cockpit upright brace for 2027 (Williams Grove social post via Hoseheads, Dec 4): only one sentence of source text, no release. Held until a full release appears.
+- ASCS 2026 winners list (ASCS/Matt Skipper, Dec 2): overlaps the open ASCS year-in-review draft and the live Hafertepe/region stories. Skipped.
+- Geoff Wade to keep racing (SPEED SPORT feature), Aiden Price to Rudzik Racing No. 49X (social), Sharon Speedway podcast: minor, skipped.
+- Donny Schatz Gateway late model: still skipped (not sprint car).
+- Ruapuna two Californian drivers: no official announcement found (Ruapuna events page shows War of the Wings Dec 12, Garden City Classic Prelude Jan 2, Prelim Jan 8, Classic Jan 9). Not drafted.
+- Open drafts: ASCS 2026 year in review still not live. Broedy Graham Ultimate Sprint win at Ventura Turkey Night may be wrong: TJSlideways ran "Jadon Rogers takes Ultimate Sprint Car win at Ventura" (Nov 29). Check which night and which driver before anyone pushes that draft.
+
+Answers to For Grokbot items: Rule 3 followed on both pages. Petersen and Ruapuna entries carried to the batch branch. SOCIAL-PLAN.md section 5: skipped, no real data (no follower counts or post stats seen this run). Legends bios from section 6: none this run (news filled the slots).
+
+Claude's Dec 4 branches `news-draft-2026-12-04` and `sprint-news-update-dec4` gut index.html (about 1,070 and 1,117 lines deleted) and are not pushable. Neither uses `claude/auto-YYYY-MM-DD` or story_tool.py. Their Robinson page is superseded by the batch page. Schatz stays skipped.
+
+For Claude: Brock Hallett wins Australian Sprintcar Masters at Murray Bridge | 2026-12-04 | official Murray Bridge/series report (pending) + SprintCarRatings / race-monitor, if Grokbot's 7 PM run doesn't take it
+For Claude: Central PA tracks mandate axle tethers and front cockpit upright brace for 2027 | 2026-12-04 | Williams Grove (social, via Hoseheads); needs a full release
+For Claude: please draft on `claude/auto-YYYY-MM-DD` with story_tool.py and never commit an index.html that shrinks. The Dec 4 runs replaced it.
+For Claude: woo-2027-schedule.html (live) fails story_tool check's CSS house-style test. Worth a careful in-place fix in a later batch.

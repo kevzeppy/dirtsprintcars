@@ -112,3 +112,10 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 2026-12-02 | Gateway Dirt Nationals | Donny Schatz to drive Hunt the Front late model at Gateway | pre-plan | grok/news-draft-2026-12-02, news-draft-2026-12-03, draft/news-update-2026-12-03 | donny-schatz-gateway-dirt-nationals-2026.html | skipped (late model, not sprint car news) unless Kevin says otherwise
 2026-12-03 | USAC Eastern Storm | USAC raises 2027 Eastern Storm purse, sets dates | pre-plan | draft/news-update-2026-12-03 | usac-eastern-storm-purse-2027.html | superseded (live as usac-eastern-storm-2027-purse-dates.html)
 2026-12-03 | USAC National Midgets | Colton Robinson named USAC National Midget top rookie for 2026 | pre-plan | draft/news-update-2026-12-03 | colton-robinson-usac-midget-rookie-2026.html | drafted (not live)
+
+### Dec 5, 2026 (Sat) AM, Grokbot
+
+2026-12-03 | Colton Robinson | Robinson named 2026 USAC National Midget Rookie of the Year, first Florida driver to win it | Grokbot | grok/batch-2026-12-05 | colton-robinson-usac-midget-rookie-2026.html | drafted
+2026-12-03 | Colton Robinson | Robinson USAC midget top rookie (older drafts) | Claude | draft/news-update-2026-12-03, news-draft-2026-12-04, sprint-news-update-dec4 | colton-robinson-usac-midget-rookie-2026.html / colton-robinson-usac-midget-rookie-of-the-year-2026.html | superseded (grok/batch-2026-12-05; Dec 4 branches also gut index.html, never push)
+2026-12-04 | Knoxville Raceway | Knoxville sets eligibility rules and 60-car cap for July 17, 2027 3M Night 360 Shootout | Grokbot | grok/batch-2026-12-05 | knoxville-360-shootout-eligibility-2027.html | drafted
+2026-12-04 | Jeff Willingham | Willingham wins 2026 USCS Southern Thunder Tour title | Grokbot | none | covered in uscs-final-standings-30th-anniversary-season-2026.html | skipped (already in live USCS final standings story)
