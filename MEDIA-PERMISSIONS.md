@@ -20,14 +20,16 @@
 - Kevin reply: Thanks (2026-10-30)
 
 ## Petersen Media
-- Status: Approved for editorial use in news stories
-- Date: 2026-11-20
+- Status: Approved, with credit on every image
+- Date: 2026-11-20 (Petersen reply); scope widened by Kevin 2026-12-03
 - Contact: sales@petersenmediainc.com
 - Thread: Gmail subject "Re: Editorial photo use inquiry — DirtSprintCars.com" (tearoffweekly@gmail.com)
-- Scope: Editorial use of Petersen Media photos in news stories only
-- Condition: Credit the photographer and Petersen Media (format: "Photo: [Photographer name] / Petersen Media" if a photographer is named, otherwise "Photo: Petersen Media")
-- Not covered: Ads, merch, or other commercial products (needs separate approval)
-- Source quote: "That is not a problem at all."
+- Site: https://www.petersenmediainc.com (galleries at /motorsports-photos/, "PHOTO BLAST!" albums from April 2025 on; no captions or photographer names on the pages checked Dec 3)
+- What Kevin asked Petersen (Nov 13): editorial use on DirtSprintCars.com with photographer and Petersen credit, in news stories only, never for advertising. Petersen replied: "That is not a problem at all." No photos were sent.
+- Kevin, Dec 3, 2026, 10:39 PM CT: "No it's fine. Use his pictures." (asked whether to check with Petersen first about legends posts). So Petersen photos may be used in news stories, legends bios on the site, and the legends posts on Facebook and X.
+- Credit, every image: "Photo: [Photographer name] / Petersen Media" if a photographer is named, otherwise "Photo: Petersen Media"
+- Not covered: Ads, merch (including Mt. Rushmore Tee posts), or other commercial products (needs separate approval)
+- Only use a photo when it clearly shows the driver named (caption, page text or a readable car number and name). Petersen album pages have no captions, so confirm who is in the shot before using it.
 
 ## WRT SpeedWerx (Pennsylvania)
 - Status: Approved for editorial news use, free of charge
@@ -39,6 +41,17 @@
 - Condition: Credit the WRT photographer who shot each photo, as named on the gallery folder: "Photo: [Photographer name] / WRT SpeedWerx", linked to wrtspeedwerx.com. If the photographer can't be identified, don't use the photo.
 - Not covered: Ads, merch, or other commercial use
 - Source quotes: "We will gladly provide you with access to our photos for your use free of charge." / "Absolutely!" (other tracks)
+
+## Ruapuna Speedway (Christchurch, New Zealand)
+- Status: Approved for editorial use
+- Date: 2026-12-03 (reply at about 2:32 PM CT); Kevin OK'd adding it to the photo list Dec 3, 10:44 PM CT
+- What Kevin asked (Nov 30): ongoing editorial news use, always credited to the photographer; no ads, merchandise or commercial use without separate approval
+- Thread: Gmail subject "Request for written photo permission — DirtSprintCars.com (editorial)" (tearoffweekly@gmail.com)
+- Reply came from Ruapuna's Gmail promotions address, not the .co.nz address Kevin wrote to. Kevin accepted it.
+- Condition: every image must credit its photographer in writing: "Photo: [Photographer] / Ruapuna Speedway". Use a Ruapuna photo only when the photographer is known.
+- Ruapuna also offered content (they mentioned announcing two Californian drivers this month for January events there).
+- Not covered: shirt or merch posts, ads, or other commercial use
+- Source quote: "we are more than happy, provided that you give appropriate credit to the photographers in writing, for you to use images from Ruapuna Speedway."
 
 ## Ames Visuals (Dakota)
 - Status: Request sent, no reply yet
