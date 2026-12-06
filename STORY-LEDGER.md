@@ -119,3 +119,8 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 2026-12-03 | Colton Robinson | Robinson USAC midget top rookie (older drafts) | Claude | draft/news-update-2026-12-03, news-draft-2026-12-04, sprint-news-update-dec4 | colton-robinson-usac-midget-rookie-2026.html / colton-robinson-usac-midget-rookie-of-the-year-2026.html | superseded (grok/batch-2026-12-05; Dec 4 branches also gut index.html, never push)
 2026-12-04 | Knoxville Raceway | Knoxville sets eligibility rules and 60-car cap for July 17, 2027 3M Night 360 Shootout | Grokbot | grok/batch-2026-12-05 | knoxville-360-shootout-eligibility-2027.html | drafted
 2026-12-04 | Jeff Willingham | Willingham wins 2026 USCS Southern Thunder Tour title | Grokbot | none | covered in uscs-final-standings-30th-anniversary-season-2026.html | skipped (already in live USCS final standings story)
+
+### Dec 5, 2026 (Sat) PM, Grokbot
+
+2026-12-02 | Michael Rigsby | FloRacing GM Rigsby answers Cody Jacobs' claims that High Limit is trying to lure top WoO drivers ("no one's stealing anything") | Grokbot | grok/batch-2026-12-05-pm | michael-rigsby-high-limit-driver-recruitment-2026.html | drafted
+2026-12-02 | Michael Rigsby | Rigsby High Limit driver recruitment (older draft) | Claude | draft/news-update-2026-12-05 | michael-rigsby-high-limit-driver-recruitment-2026.html | superseded (placeholder file only; rebuilt on grok/batch-2026-12-05-pm, never push the draft branch)
