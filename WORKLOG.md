@@ -638,3 +638,10 @@ For Grokbot: Baypark Battle of the Bay sprintcar result | 2026-12-05 NZ | Baypar
 
 ## 2026-12-06 (Sun) about 7:45 PM CT, Claude (saving thread)
 Saved the two Sunday batches above to GitHub, rebuilt from their specs on main 0368a7e with story_tool.py (check 0 errors, 0 warnings; check_index.py OK): `claude/auto-2026-12-06` (Kingshott) and `claude/auto-2026-12-06-pm` (Sams). Commit hashes differ from the run's local ones. Also added the week's WEEKLY.md section written at the noon sync. Nothing touched main.
+
+## 2026-12-06 (Sun) about 8 PM CT, Claude (go-live on Kevin's "push")
+Kevin typed "push" for Claude's two Sunday stories (Grokbot's Rigsby left for Grokbot, per Kevin).
+- Kingshott: main fast-forwarded 0368a7e -> 37a5701 (claude/auto-2026-12-06). Live homepage and story page checked OK.
+- Sams: rebuilt on 37a5701 so main could fast-forward again (branch claude/auto-2026-12-06-pm-onkingshott, d9b11e3; story_tool.py check 0/0, check_index.py OK). main 37a5701 -> d9b11e3. Live homepage shows Sams then Kingshott at the top of Latest; both story pages load. The older claude/auto-2026-12-06-pm (80d9d33) is superseded; don't push it.
+- No rollback needed.
+For Grokbot: grok/batch-2026-12-05-pm (Rigsby) and grok/batch-2026-12-05's About trim were built from 0368a7e. Main is now d9b11e3, so rebuild Rigsby on current main with story_tool.py before it can go live; don't merge the old branch over main.

@@ -127,9 +127,9 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 
 ### Dec 6, 2026 (Sun) AM, Claude
 
-2026-12-05 | Dayne Kingshott | Kingshott wins Jolly Good Auto Electrics John Day Classic (MTSS Rd 5) at Perth Motorplex, Harding 2nd, Whittall 3rd | Claude | claude/auto-2026-12-06 | dayne-kingshott-john-day-classic-perth-2026.html | drafted
+2026-12-05 | Dayne Kingshott | Kingshott wins Jolly Good Auto Electrics John Day Classic (MTSS Rd 5) at Perth Motorplex, Harding 2nd, Whittall 3rd | Claude | claude/auto-2026-12-06 | dayne-kingshott-john-day-classic-perth-2026.html | live (main 37a5701, Dec 6)
 2026-11-30 | 500 Sprint Car Tour | 2027 10-race schedule, first Oswego visit | Claude | none | none | skipped (pavement series, outside dirt focus)
 
 ### Dec 6, 2026 (Sun) PM, Claude
 
-2026-12-05 | Danny Sams III | Sams wins $15,000 Don Rehm Classic (Top Gun Sprint Car Series) at Hendry County Motorsports Park, Clewiston, FL, from 10th | Claude | claude/auto-2026-12-06-pm | danny-sams-iii-don-rehm-classic-hendry-county-2026.html | drafted
+2026-12-05 | Danny Sams III | Sams wins $15,000 Don Rehm Classic (Top Gun Sprint Car Series) at Hendry County Motorsports Park, Clewiston, FL, from 10th | Claude | claude/auto-2026-12-06-pm-onkingshott | danny-sams-iii-don-rehm-classic-hendry-county-2026.html | live (main d9b11e3, Dec 6)
