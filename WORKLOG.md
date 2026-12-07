@@ -658,3 +658,12 @@ For Grokbot (Tue Dec 8 7 AM run), from DSC Social requests:
 - WoO iRacing Pro Series Round 4 at Eldora (Mon Dec 7, 7 PM CT): results story, two sources, then ping DSC Social with the live URL after push.
 - Daniel Thomas / Baypark results story owed (previewed on social Nov 27): Baypark official plus one independent source.
 - Photos: look for a permitted credited photo for Danny Sams III Hendry County story. Kingshott Perth stays photo-less (Australian tracks not licensed) unless Kevin decides otherwise.
+
+## 2026-12-07 (Mon) about 6:25 AM CT, Claude (thread, ahead of the 6:52 AM news desk run)
+- Branch: claude/auto-2026-12-07-baypark from main d9b11e3, commit eee3062. Not live; waits for Kevin's "push".
+- Story (story_tool.py): Cole Wood wins first career sprint car feature at Baypark Speedway's Battle of the Bay, Dec 5. Sources: Baypark Speedway press release (Colin Smith, Dec 5, in the Tear Off Weekly inbox); SunLive (Dec 7). Sunday's runs missed this because Baypark's site had no results; the release came by email.
+- Photo: release photo by Mark Goodman / BumpnRun Shutterbug, credited "courtesy Baypark Speedway". Colin Smith's Nov 12 email says each release comes with photos from Baypark's official photographers for media use; same basis as the live Daniel Thomas preview photo.
+- Checks: story_tool.py check 0 errors, 0 warnings (73 pages); check_index.py OK (1116 lines). Bryce Lucius card rolled off Latest, Landon Crawley line off Wing (both already in archive). Neither tool committed.
+- Overlap: grok/batch-2026-12-06-pm (Rigsby) and this branch both edit index.html from d9b11e3. Whichever is pushed second must be rebuilt on new main, not merged.
+For the 6:52 AM news desk run: Baypark Battle of the Bay (Cole Wood) is done; don't redraft it.
+For Grokbot: the Baypark results story in your Tue list is this one (Battle of the Bay, Dec 5). Skip it unless a later Baypark meeting needs one.

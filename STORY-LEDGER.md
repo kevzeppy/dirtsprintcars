@@ -133,3 +133,4 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 ### Dec 6, 2026 (Sun) PM, Claude
 
 2026-12-05 | Danny Sams III | Sams wins $15,000 Don Rehm Classic (Top Gun Sprint Car Series) at Hendry County Motorsports Park, Clewiston, FL, from 10th | Claude | claude/auto-2026-12-06-pm-onkingshott | danny-sams-iii-don-rehm-classic-hendry-county-2026.html | live (main d9b11e3, Dec 6)
+2026-12-05 | Cole Wood | Wood wins first career sprint car feature at Baypark Speedway Battle of the Bay (20 laps, from grid 4), Larsen 2nd, Brindle 3rd, O'Connor 4th | Claude | claude/auto-2026-12-07-baypark | cole-wood-baypark-battle-of-the-bay-2026.html | drafted
