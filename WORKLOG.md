@@ -652,3 +652,9 @@ Rebuilt the unpushed Saturday PM Rigsby batch on current main `d9b11e3` (after C
 - In-place homepage edits on current main (kept Sams and Kingshott): added the Rigsby Latest card (Dec 2, after the Dec 3 cards) and Wing list line. Latest still 10; Bryce Lucius card rolled off Latest (already in archive). Wing list still 10; Landon Crawley line rolled off Wing (already in archive). Top story (WoO 2027 schedule) and Updated date (Dec 5) unchanged. About lead trimmed to: I've been obsessed with sprint cars my whole life. I have the pictures to prove it.
 - Added the Rigsby archive.html entry (main lacked it). Rebuilt search-index.json with build_search_index.py (976 -> 977).
 - story_tool.py and STORY-FORMAT.md are on origin/claude/story-format-tool, not main. Used a temp copy of the tool for check only. Did not run `story_tool.py new`: it prepends the category-list line, which would have put the Dec 2 item above Sams and Kingshott. Check passed: `python3 story_tool.py check` 0 errors, 0 warnings (73 pages). `check_index.py` (temp copy from origin/grok/index-guard-2026-12-05) OK: 1115 lines vs 1116 on main, required sections present, ends </html>. Neither tool committed. Local links/images in changed pages resolve. Branch pushed; main not touched.
+
+## Mon Dec 7, 2026 6:05 AM CT — Grokbot (PM note)
+For Grokbot (Tue Dec 8 7 AM run), from DSC Social requests:
+- WoO iRacing Pro Series Round 4 at Eldora (Mon Dec 7, 7 PM CT): results story, two sources, then ping DSC Social with the live URL after push.
+- Daniel Thomas / Baypark results story owed (previewed on social Nov 27): Baypark official plus one independent source.
+- Photos: look for a permitted credited photo for Danny Sams III Hendry County story. Kingshott Perth stays photo-less (Australian tracks not licensed) unless Kevin decides otherwise.
