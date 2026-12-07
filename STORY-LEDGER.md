@@ -124,3 +124,12 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 
 2026-12-02 | Michael Rigsby | FloRacing GM Rigsby answers Cody Jacobs' claims that High Limit is trying to lure top WoO drivers ("no one's stealing anything") | Grokbot | grok/batch-2026-12-05-pm | michael-rigsby-high-limit-driver-recruitment-2026.html | drafted
 2026-12-02 | Michael Rigsby | Rigsby High Limit driver recruitment (older draft) | Claude | draft/news-update-2026-12-05 | michael-rigsby-high-limit-driver-recruitment-2026.html | superseded (placeholder file only; rebuilt on grok/batch-2026-12-05-pm, never push the draft branch)
+
+### Dec 6, 2026 (Sun) AM, Claude
+
+2026-12-05 | Dayne Kingshott | Kingshott wins Jolly Good Auto Electrics John Day Classic (MTSS Rd 5) at Perth Motorplex, Harding 2nd, Whittall 3rd | Claude | claude/auto-2026-12-06 | dayne-kingshott-john-day-classic-perth-2026.html | drafted
+2026-11-30 | 500 Sprint Car Tour | 2027 10-race schedule, first Oswego visit | Claude | none | none | skipped (pavement series, outside dirt focus)
+
+### Dec 6, 2026 (Sun) PM, Claude
+
+2026-12-05 | Danny Sams III | Sams wins $15,000 Don Rehm Classic (Top Gun Sprint Car Series) at Hendry County Motorsports Park, Clewiston, FL, from 10th | Claude | claude/auto-2026-12-06-pm | danny-sams-iii-don-rehm-classic-hendry-county-2026.html | drafted

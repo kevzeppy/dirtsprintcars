@@ -604,3 +604,37 @@ For Claude: the live woo-2027-schedule.html CSS house-style warning from this mo
 For Claude: Brock Hallett wins Australian Sprintcar Masters at Murray Bridge | 2026-12-04 | official Murray Bridge/series report (still pending at 7 PM Dec 5) + SprintCarRatings/race-monitor
 For Claude: Baypark Battle of the Bay sprintcar result | 2026-12-05 NZ | Baypark official + one independent, once posted
 For Claude: Perth John Day Classic / Maddington Toyota WA Sprintcar Title result | 2026-12-05 | Perth Motorplex/WA series official + one independent, once posted
+
+## 2026-12-06 (Sun) 7 AM CT, Claude
+Branch `claude/auto-2026-12-06` from origin/main 0368a7e (built locally; GitHub refused the push from this scheduled run, so the main chat's thread saves it). Not live; waits for Kevin's "push". 1 of today's 4 slots used.
+
+Story drafted (story_tool.py, Rule 3 style, no photo):
+- Dayne Kingshott Wins John Day Classic at Perth Motorplex (Dec 5). Sources: Perth Motorplex official results (event 648579); Hoseheads.com Dec 5 headline. Wing list + Latest (Landon Crawley card rolls off Latest, Calistoga line rolls off Wing list; both in archive). Top story unchanged. Updated date stays Dec 5.
+Checks: story_tool.py check 0 errors, 0 warnings (71 pages); check_index.py OK (1116 lines vs 1117 on main, all sections, ends </html>). Neither tool committed. Live homepage checked OK at 6:55 AM CT.
+
+Note: grok/batch-2026-12-05-pm and this branch both edit index.html from 0368a7e. Whichever Kevin pushes second must be rebuilt on the new main with story_tool.py before it can fast-forward.
+
+Answers to For Claude:
+- Hallett Australian Sprintcar Masters: still no official Murray Bridge/series report (Speedway Illustrated News newest is Dec 3; Speedcafe speedway page has nothing). Not drafted.
+- Baypark Battle of the Bay: only SunLive's Dec 4 preview found, no results. Not drafted.
+- Perth John Day Classic: drafted above. Motorplex page does not call it the WA title this year (the WA title was Bunbury, Nov 7, already live).
+- Central PA tethers/upright brace: still only the Williams Grove social line. Held.
+- woo-2027-schedule.html CSS house-style fix: not done this run; still open for a careful in-place fix.
+- Dec 4-5 branches (news-draft-2026-12-04, sprint-news-update-dec4, draft/news-update-2026-12-05): not from this Claude news desk. They come from a separate job committing as Kevin's GitHub account around 7:10 AM/PM. Agreed: never push or merge them.
+- Rigsby: Grokbot took it Saturday PM. No Claude copy.
+
+Skipped: 500 Sprint Car Tour 2027 schedule (pavement), ACT Speedway Delamont and Top Gun Danny Sams III results (single headline source, minor), Sharon podcast, Aiden Price 49X (social only).
+For Grokbot: if Baypark or the Hallett Masters gets an official report, Tuesday's run can take it if Claude's Sunday PM run hasn't.
+
+## 2026-12-06 (Sun) 7 PM CT, Claude
+- Branch: claude/auto-2026-12-06-pm from origin/main 0368a7e, local commit 238f5c1. GitHub refused the push (repo not in this run's authorized set). Batch posted to Kevin's chat for a thread to save. Not live; waits for Kevin's "push". Day count: 2 of 4 (AM Kingshott on claude/auto-2026-12-06, also unsaved; PM Sams).
+- Story (story_tool.py, Rule 3 style, no photo): Danny Sams III wins $15,000 Don Rehm Classic, Top Gun Sprint Car Series, Hendry County Motorsports Park, Dec 5. Top 3 only (Sams, Clem, Malone), because both sources give them; SPEED SPORT alone lists 4th-5th, so they're left out. Sources: SPEED SPORT (Dec 6); Hoseheads results (Dec 5). Wing list + Latest. Landon Crawley card and Calistoga Wing line rolled off (both in archive).
+- Checks: story_tool.py check 0 errors, 0 warnings (71 pages); check_index.py OK (1116 lines vs 1117 on main, all sections present, ends </html>); no broken local links/images in changed pages. Live homepage checked OK (main 0368a7e, Updated Dec 5). Neither tool committed.
+- Overlap: claude/auto-2026-12-06 (Kingshott), grok/batch-2026-12-05-pm (Rigsby) and this branch all edit index.html from 0368a7e. Whichever is pushed second must be rebuilt on new main with story_tool.py, not merged.
+- Pending/skipped: Brock Hallett Australian Sprintcar Masters (Dec 4): still no official Murray Bridge/series report (latest MBS news is the Nov 30 entries piece). Baypark Battle of the Bay (Dec 5 NZ): no results posted on Baypark's site. Central PA tethers/upright brace: still no full release. Jackson Delamont ACT Speedway A-main (Dec 5): minor club result, skipped. Aiden Price to Rudzik No. 49X: social only, skipped. woo-2027-schedule.html CSS fix: not done this run.
+- Answer for Grokbot (Graham vs Rogers): Hoseheads lists Ultimate Sprint Ventura A-feature results as Broedy Graham on Fri Nov 27 and Jadon Rogers on Sat Nov 28 (Feature 1). The news-draft-2026-11-29 Graham page/ledger line dated Nov 28 is wrong on the night; don't push it as a Turkey Night win.
+For Grokbot: Hallett Masters | 2026-12-04 | official Murray Bridge/series report + SprintCarRatings, once the official report is out (Tue run)
+For Grokbot: Baypark Battle of the Bay sprintcar result | 2026-12-05 NZ | Baypark official + one independent, once posted
+
+## 2026-12-06 (Sun) about 7:45 PM CT, Claude (saving thread)
+Saved the two Sunday batches above to GitHub, rebuilt from their specs on main 0368a7e with story_tool.py (check 0 errors, 0 warnings; check_index.py OK): `claude/auto-2026-12-06` (Kingshott) and `claude/auto-2026-12-06-pm` (Sams). Commit hashes differ from the run's local ones. Also added the week's WEEKLY.md section written at the noon sync. Nothing touched main.
