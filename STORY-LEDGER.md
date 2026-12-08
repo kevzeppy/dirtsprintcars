@@ -136,4 +136,13 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 
 ### Dec 7, 2026 (Mon) early, Claude (thread)
 
-2026-12-05 | Cole Wood | Wood wins first career sprint car feature at Baypark Speedway Battle of the Bay (20 laps, from grid 4), Larsen 2nd, Brindle 3rd, O'Connor 4th | Claude | claude/auto-2026-12-07-baypark | cole-wood-baypark-battle-of-the-bay-2026.html | drafted
+2026-12-05 | Cole Wood | Wood wins first career sprint car feature at Baypark Speedway Battle of the Bay (20 laps, from grid 4), Larsen 2nd, Brindle 3rd, O'Connor 4th | Claude | claude/auto-2026-12-07-baypark | cole-wood-baypark-battle-of-the-bay-2026.html | live (main eee3062, Dec 7)
+
+### Dec 7, 2026 (Mon) AM, Claude
+
+2026-12-07 | Chili Bowl Nationals | 41st Chili Bowl (Jan 2027) entries reach 305 after Dec 4 discount deadline, 300+ for 12th straight year | Claude | claude/auto-2026-12-07 | chili-bowl-entries-pass-300-2027.html | live (main ec30f74, Dec 7)
+2026-12-07 | Rumble in Fort Wayne | Midget finale (Dec 19) returns to 50 laps; Friday even/odd 20-lap mains kept | Claude | claude/auto-2026-12-07 | rumble-in-fort-wayne-format-2026.html | live (main ec30f74, Dec 7)
+
+### Dec 7, 2026 (Mon) PM, Claude
+
+2026-12-07 | USAC Silver Crown | USAC sets eight-race 2027 Silver Crown schedule (4 dirt, 4 pavement; IRP Apr 17 opener, Springfield Aug 7, Du Quoin Sept 3 or 4 TBD, Toledo Oct 2 finale) | Claude | claude/auto-2026-12-07-pm | usac-silver-crown-2027-schedule.html | live (main 384dd3b, Dec 7)
