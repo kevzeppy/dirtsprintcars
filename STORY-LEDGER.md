@@ -146,3 +146,10 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 ### Dec 7, 2026 (Mon) PM, Claude
 
 2026-12-07 | USAC Silver Crown | USAC sets eight-race 2027 Silver Crown schedule (4 dirt, 4 pavement; IRP Apr 17 opener, Springfield Aug 7, Du Quoin Sept 3 or 4 TBD, Toledo Oct 2 finale) | Claude | claude/auto-2026-12-07-pm | usac-silver-crown-2027-schedule.html | live (main 384dd3b, Dec 7)
+
+### Dec 8, 2026 (Tue) AM, Grokbot
+
+2026-12-07 | Justin Grant | Grant becomes first three-time USAC National Parallax Group Passing Master champion (162 positions, 10 ahead of Hayden Reinbold) | Grokbot | grok/batch-2026-12-08 | justin-grant-usac-passing-master-2026.html | drafted
+2026-12-07 | POWRi National Midget League | POWRi sets 17-night 2027 National Midget schedule (nine tracks, four states; Port City opener Mar 19-20; Meents Memorial at I-44 Oct 22-23; Knepper 55 non-points Dec 18, 2027) | Grokbot | grok/batch-2026-12-08 | powri-national-midget-league-2027-schedule.html | drafted
+2026-12-02 | Michael Rigsby | Rigsby High Limit driver recruitment (rebuilt again on main 384dd3b) | Grokbot | grok/batch-2026-12-08 | michael-rigsby-high-limit-driver-recruitment-2026.html | drafted (grok/batch-2026-12-06-pm and grok/batch-2026-12-05-pm superseded, never push)
+2026-12-07 | Trent Moss / Jackson Wellman | USCS regional Rookie of the Year awards (Mid-South Thunder Tour etc.) | Grokbot | none | none | skipped (minor regional award, USCS site only)
