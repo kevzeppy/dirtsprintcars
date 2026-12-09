@@ -163,3 +163,9 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 2026-12-06 | Dayne Kingshott | Perth win | Grokbot | none | none | skipped (already live Dec 6)
 2026-12-08 | R.J. Johnson | USAC Southwest season review | Grokbot | none | none | skipped (title covered Nov 22; review piece, not news)
 2026-12-08 | DIRTcar Summer Nationals | 2027 schedule | Grokbot | none | none | skipped (late models, not sprint cars)
+
+### Dec 9, 2026 (Wed) AM, Claude
+
+2026-12-08 | POWRi 410 Outlaw Sprint League | 2027 schedule: up to 41 nights, 17 tracks, 7 states; Southern Raceway opener Feb 26-27, POWRi Nationals at Lucas Oil Nov 5-6; 9 High Limit show-up points nights | Claude | claude/auto-2026-12-09 | powri-410-outlaw-sprint-league-2027-schedule.html | drafted
+2026-12-08 | USAC National Sprint Cars | First race at Belle-Clair Fairgrounds Park Speedway, Fri Aug 20, 2027, Great American Short Track Classic IV | Claude | claude/auto-2026-12-09 | usac-sprint-cars-belle-clair-debut-2027.html | drafted (Grokbot overflow, Dec 8 PM)
+2026-12-08 | Tulsa Shootout | 1,953 pre-entries for 42nd running | Claude | none | none | skipped (micro sprints/karts, outside site scope)
