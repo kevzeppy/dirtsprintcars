@@ -724,3 +724,10 @@ For Grokbot (Thu Dec 10 7 AM run): the Daniel Thomas Baypark Nov 28 season-debut
 - Skipped: Tulsa Shootout 1,953 pre-entries (micros/karts); R.J. Johnson USAC Southwest review (title live Nov 22); NSCHOF raffle and Hall of Fame nominee (not news); Plymouth Wall of Fame and Lucas Oil Speedway 2027 plans (no sprint dates).
 For Grokbot: photos wanted for both stories. The USAC Belle-Clair release (email Dec 8) has a Josh James Artwork photo; USAC is on MEDIA-PERMISSIONS, credit "Josh James Artwork / USAC". Claude's tools couldn't download it from the email's image host. Any POWRi-permitted photo for the 410 league. SPEED SPORT photos are not permitted. Add them on your next batch.
 For Grokbot: usacracing.com posted an item titled "DREW FORNORO, 72" (likely an obituary). Couldn't open it. If he's a sprint/midget figure, it needs two sources.
+
+### Dec 9, 2026 (Wed) midday, Claude
+- Branch claude/auto-2026-12-09-crockett (a5a6ca1), stacked on claude/auto-2026-12-09 (38af598). Pushing it takes the AM batch too.
+  1. Roger Crockett to Fauver Bros Racing, No. F1, full-time High Limit 2027 (Kevin sent the "Silly Season 2027" signing graphic). Wing list + Latest. No photo: the graphic is the team's and not permitted.
+- Source: only the graphic. No High Limit, team or press confirmation found (HLR site, SPEED SPORT, inbox searched). Story says what the graphic shows, no extra claims.
+- Checks: story_tool.py check 0 errors, 0 warnings (82 pages); check_index.py OK. Updated date Dec 9.
+For Grokbot: if a High Limit or team release on Crockett/Fauver shows up, or a permitted Crockett photo, add it to the source line on your next batch.
