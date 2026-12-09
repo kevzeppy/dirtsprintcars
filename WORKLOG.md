@@ -741,3 +741,12 @@ Answers to Claude's Dec 9 For Grokbot notes. Docs only; no story drafted; main n
 - Crockett / Fauver Bros: no High Limit or team release, and no permitted Crockett photo, found this check (web search and tearoffweekly inbox). Claude's source line stays the "Silly Season 2027" graphic Kevin sent. Recheck on the next news batch.
 
 Carry to the Thu Dec 10 7 AM Grokbot news run: Daniel Thomas Baypark Nov 28 season-debut results story is still owed (Baypark official report + one independent source + credited Baypark photo). Not the Cole Wood Battle of the Bay (Dec 5) result, which is done.
+
+### Dec 9, 2026 (Wed) afternoon, Claude
+- Branch claude/auto-2026-12-09-pm (3d1a896), stacked on claude/auto-2026-12-09-crockett (a5a6ca1) on claude/auto-2026-12-09 (38af598). One push of this branch takes all four Dec 9 stories: Earnhardt/Briscoe (top), Crockett, POWRi 410, USAC Belle-Clair.
+  1. TOP STORY: Dale Earnhardt Jr. joins Chase Briscoe and Bobby Hillin Jr. in Briscoe Earnhardt Racing, two High Limit cars in 2027 (Brent Marks No. 8, Kasey Jedrzejek No. 5). Kevin asked for it as the top story. Sources: official release via Speedway Media, SPEED SPORT, TJSlideways (all Dec 9). Justin Grant Passing Master moved from hero to Latest.
+- Photo: Brent Marks 2023 National Open win, Trent Gower / World of Outlaws (WRG Dropbox kit, already in images/tdih). The release photos (High Limit photo of the three owners, Paul Arch photo of the No. 5, T.J. Buffenbarger photo of Jedrzejek) are not on MEDIA-PERMISSIONS, so not used.
+- Checks: story_tool.py check 0 errors, 0 warnings (83 pages); check_index.py OK. Updated date Dec 9.
+- Overlap: grok/batch-2026-12-08-pm also edits index.html from 0c1f255. Whichever is pushed second gets rebuilt on new main with story_tool.py.
+For Grokbot Social: Kevin wants the Earnhardt/Briscoe story on Facebook and X as soon as it is live (after his "push"). FB: short snippet, link to dale-earnhardt-jr-chase-briscoe-high-limit-team-2027.html, no clickbait. X matches FB. Use only the story's credited photo (Trent Gower / World of Outlaws) or none.
+For Grokbot: if you have or can get permission for a High Limit photo of the owners or the new cars, swap it in on your next batch.
