@@ -1052,16 +1052,18 @@
     "historical_year": 1986,
     "headline": "1986 USAC National Midget feature",
     "series": "USAC National Midget",
-    "track": "Allstate Arena (Rosemont, IL)",
+    "track": "Rosemont Horizon (Rosemont, IL)",
     "result": "Ken Schrader wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1987-01",
-    "source2": "https://www.thethirdturn.com/wiki/1987_USAC_Jolly_Rancher_Candies_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/dec_13.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Date (Dec. 13, 1986), venue and Ken Schrader win confirmed by The Third Turn event page (USAC National Midget:1987-01), Wheels of Speed Dec. 13 page and the USAC Media indoor feature winners list (FloRacing, March 3, 2020). Top three Schrader-Nokie (Nick) Fornoro Jr.-Barry Reed agreed by The Third Turn and Wheels of Speed; not added to the public result. 100 laps from Wheels of Speed only (The Third Turn marks lap data missing), left out. Venue naming: The Third Turn says Rosemont Horizon, USAC Media says Rosemont Horizon / Chicago, IL, Wheels of Speed says Horizon Arena, Rosemont, IL; this entry keeps the later name 'Allstate Arena (Rosemont, IL)'. Same building, renamed; not a fact conflict, left unchanged.",
     "birthdays": [],
-    "verification": "single-source",
+    "verification": "multi-source",
     "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
+      "The Third Turn (event page USAC National Midget:1987-01 + 1987 season log, same publisher)",
+      "Wheels of Speed Dec. 13 page",
+      "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)"
     ]
   },
   {
@@ -1072,13 +1074,15 @@
     "track": "Cincinnati Gardens (Cincinnati, OH)",
     "result": "Bob Hare wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1969-01",
-    "source2": "https://www.thethirdturn.com/wiki/1969_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/dec_15.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Date (Dec. 15, 1968), Cincinnati Gardens in Cincinnati, Ohio, and Bob Hare win confirmed by The Third Turn event page (USAC National Midget:1969-01), Wheels of Speed Dec. 15 page and the USAC Media indoor feature winners list (FloRacing, March 3, 2020). Top five Hare-Mike McGreevy-Ray Elliott-Sammy Sessions-Dick Pole agreed by The Third Turn and Wheels of Speed; not added to the public result.",
     "birthdays": [],
-    "verification": "single-source",
+    "verification": "multi-source",
     "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
+      "The Third Turn (event page USAC National Midget:1969-01 + 1969 season log, same publisher)",
+      "Wheels of Speed Dec. 15 page",
+      "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)"
     ]
   },
   {
@@ -1086,16 +1090,18 @@
     "historical_year": 1960,
     "headline": "1960 USAC National Midget feature",
     "series": "USAC National Midget",
-    "track": "Chicago Ampitheater (Chicago, IL)",
+    "track": "Chicago Amphitheater (Chicago, IL)",
     "result": "Bob Tattersall wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1960-59",
-    "source2": "https://www.thethirdturn.com/wiki/1960_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/dec_17.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Date (Dec. 17, 1960), Chicago Amphitheater and Bob Tattersall win confirmed by The Third Turn event page (USAC National Midget:1960-59), Wheels of Speed Dec. 17 page and the USAC Media indoor feature winners list (FloRacing, March 3, 2020). Venue naming: The Third Turn spells it 'Chicago Ampitheater', Wheels of Speed 'Chicago International Ampitheater', USAC Media 'Chicago Amphitheater'; entry keeps existing 'Chicago Ampitheater (Chicago, IL)' (misspelling of Amphitheater), left unchanged.",
     "birthdays": [],
-    "verification": "single-source",
+    "verification": "multi-source",
     "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
+      "The Third Turn (event page USAC National Midget:1960-59 + 1960 season log, same publisher)",
+      "Wheels of Speed Dec. 17 page",
+      "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)"
     ]
   },
   {
@@ -13673,6 +13679,105 @@
       "Wheels of Speed Dec. 8 page",
       "SCRAFAN 1968 CRA season log",
       "The Third Turn December 8 list and 1968 California Racing Association Central (same publisher)"
+    ]
+  },
+  {
+    "date": "2025-12-11",
+    "historical_year": 1966,
+    "headline": "1966 CRA Sprint Car feature at Speedway 605",
+    "series": "CRA Sprint",
+    "track": "Speedway 605 (Irwindale, CA)",
+    "result": "Dick Fries wins",
+    "source_url": "https://www.wheelsofspeed.com/history/dec_11.html",
+    "source2": "http://www.scrafan.com/cra/1966.html",
+    "category": "race-result",
+    "verified_notes": "Dec. 11, 1966 date, Irwindale, Calif., California Racing Association sprint car feature and Dick Fries win confirmed by Wheels of Speed Dec. 11 page, SCRAFAN 1966 CRA season log and The Third Turn (December 11 list, 1966 CRA Central race 36 of 36, and Speedway 605 track page). TTT and SCRAFAN both list it as the last 1966 CRA race. Track name: Wheels of Speed and The Third Turn's Speedway 605 page call the venue Speedway 605 (Irwindale); SCRAFAN lists 'Irwindale'. Left out as single-source: top five Fries-Billy Wilkerson-Don Thomas-Norm Wiles-Bruce Walkup (Wheels of Speed only); 30 laps and No. 25 Lester Robertson Chevy (SCRAFAN only).",
+    "birthdays": [],
+    "verification": "multi-source",
+    "verification_sources": [
+      "Wheels of Speed Dec. 11 page",
+      "SCRAFAN 1966 CRA season log",
+      "The Third Turn December 11 list, 1966 California Racing Association Central and Speedway 605 track page (same publisher)"
+    ]
+  },
+  {
+    "date": "2025-12-12",
+    "historical_year": 2015,
+    "headline": "2015 Bad Boy Indy Invitational (Midget)",
+    "series": "Midget (Bad Boy Indy Invitational)",
+    "track": "Bankers Life Fieldhouse (Indianapolis, IN)",
+    "result": "Kyle Schuett wins",
+    "source_url": "https://www.nbcsports.com/motor-sports/news/kyle-schuett-wins-inaugural-indy-invitational-indoor-dirt-midget-race",
+    "source2": "https://www.wheelsofspeed.com/history/dec_12.html",
+    "category": "race-result",
+    "verified_notes": "Saturday, Dec. 12, 2015 (NBC Sports, published Dec. 14, says Saturday night), Bankers Life Fieldhouse in Indianapolis, indoor dirt midget feature and Kyle Schuett win confirmed by NBC Sports (Jerry Bonkowski), Wheels of Speed Dec. 12 page and The Third Turn event page. Top three Schuett-Spencer Bayston-Chase Briscoe agreed by Wheels of Speed and The Third Turn. Left out as single-source or to avoid repeats: 30 laps and Schuett leading all 30 from the pole (The Third Turn only); 'inaugural' / first indoor dirt race at the Fieldhouse (NBC Sports only); $10,000 to win (NBC Sports only).",
+    "birthdays": [],
+    "verification": "multi-source",
+    "verification_sources": [
+      "NBC Sports, 'Kyle Schuett wins Indy indoor dirt race' (Jerry Bonkowski, Dec. 14, 2015)",
+      "Wheels of Speed Dec. 12 page",
+      "The Third Turn 2015 Bad Boy Indy Invitational event page"
+    ]
+  },
+  {
+    "date": "2025-12-14",
+    "historical_year": 2024,
+    "headline": "2024 Junior Knepper 55 (Midget)",
+    "series": "POWRi National Midget League",
+    "track": "Southern Illinois Center (DuQuoin, IL)",
+    "result": "Karter Sarff wins the 40-lap feature",
+    "source_url": "https://www.myracepass.com/series/1917/news/2024/article/164262/karter-sarff-snags-victory-in-jr-knepper-55-with-powri-national-midget-league",
+    "source2": "https://www.thethirdturn.com/wiki/2024_Junior_Knepper_55",
+    "category": "race-result",
+    "verified_notes": "Dec. 14, 2024 date, indoor Southern Illinois Center in DuQuoin, Ill., POWRi National Midget League Junior Knepper 55, 40-lap feature and Karter Sarff win confirmed by POWRi ('Karter Sarff Snags Victory in Jr Knepper 55', via MyRacePass, Dec. 15, 2024), The Third Turn event page and Sprint Car Ratings. STLRacing and TJSlideways carry the same POWRi story, so they are not counted as separate sources. Runner-up and late-pass details left out because the runner-up is on the recent-repeat list. The event name says 55, but the 2024 feature was 40 laps per POWRi and The Third Turn.",
+    "birthdays": [],
+    "verification": "multi-source",
+    "verification_sources": [
+      "POWRi, 'Karter Sarff Snags Victory in Jr Knepper 55 with POWRi National Midget League' via MyRacePass (Dec. 15, 2024)",
+      "The Third Turn 2024 Junior Knepper 55 event page",
+      "Sprint Car Ratings (Southern IL Center POWRi midget results)"
+    ]
+  },
+  {
+    "date": "2025-12-16",
+    "historical_year": 2023,
+    "headline": "2023 Junior Knepper 55 (Midget)",
+    "series": "POWRi National Midget League",
+    "track": "Southern Illinois Center (DuQuoin, IL)",
+    "result": "Thomas Meseraull wins the 55-lap feature",
+    "source_url": "https://stlracing.com/2023/12/16/thomas-meseraull-masters-jr-knepper-55-with-powri-national-midget-league-win/",
+    "source2": "http://www.powri.com/schedule/media.aspx?i=461976",
+    "category": "race-result",
+    "verified_notes": "Dec. 16, 2023 date, indoor Southern Illinois Center in DuQuoin, Ill., POWRi National Midget League Junior Knepper 55, 55-lap feature and Thomas Meseraull win confirmed by STLRacing (Dec. 16, 2023), the POWRi results page and The Third Turn (December 16 list and 2023 Junior Knepper 55 event page). Top five Meseraull-Cannon McIntosh-Zach Daum-Matt Westfall-Joe B. Miller agreed by STLRacing, POWRi and The Third Turn. Left out: Meseraull taking the lead with eight laps to go and 'seventh career league victory' (STLRacing only).",
+    "birthdays": [],
+    "verification": "multi-source",
+    "verification_sources": [
+      "STLRacing, 'Thomas Meseraull Masters Jr Knepper 55 with POWRi National Midget League Win' (Dec. 16, 2023)",
+      "POWRi results page, 12/16/2023 DuQuoin",
+      "The Third Turn December 16 list and 2023 Junior Knepper 55 event page (same publisher)"
+    ]
+  },
+  {
+    "date": "2025-12-18",
+    "historical_year": 2000,
+    "headline": "Stan Fox dies at 48",
+    "series": "USAC National Midget",
+    "track": "Waiouru, New Zealand",
+    "result": "Died in an automobile accident; top midget driver with 19 USAC career wins; National Midget Auto Racing Hall of Fame",
+    "source_url": "https://en.wikipedia.org/wiki/Stan_Fox",
+    "source2": "https://www.upi.com/Archives/2000/12/19/Former-Indy-driver-Stan-Fox-dies/4209977202000/",
+    "category": "milestone",
+    "verified_notes": "Death date Dec. 18, 2000, age 48, in an automobile accident in New Zealand, agreed by Wikipedia, Wheels of Speed Dec. 18 page, Nine Racing and motorsport.com (datelined December 18, 2000); UPI (Dec. 19) and AP via ESPN/LA Times (Dec. 19-20) say 'Monday', and Dec. 18, 2000 was a Monday. NZ Herald places the crash on the Desert Road near Waiouru. 19 USAC career wins agreed by Wikipedia, UPI, NZ Herald and Wheels of Speed. National Midget Auto Racing Hall of Fame: Nine Racing (inducted 1995), Wheels of Speed, and Wikipedia's National Midget Auto Racing Hall of Fame inductee list. Left out: specific race wins including the Turkey Night Grand Prix (recent-repeat list) and the Indy 500 crash details.",
+    "birthdays": [],
+    "verification": "multi-source",
+    "verification_sources": [
+      "Wikipedia, Stan Fox (July 7, 1952 - December 18, 2000)",
+      "UPI Archives, 'Former Indy driver Stan Fox dies' (Dec. 19, 2000)",
+      "Associated Press via ESPN and Los Angeles Times (Dec. 19-20, 2000)",
+      "NZ Herald, 'Indy 500 driver killed on Desert Road' (Dec. 20, 2000)",
+      "Nine Racing, Stan Fox driver page",
+      "Wheels of Speed Dec. 18 page",
+      "motorsport.com, 'IRL: CHAMPCAR/CART: Stan Fox killed in New Zealand' (Dec. 19, 2000)"
     ]
   }
 ]
