@@ -750,3 +750,6 @@ Carry to the Thu Dec 10 7 AM Grokbot news run: Daniel Thomas Baypark Nov 28 seas
 - Overlap: grok/batch-2026-12-08-pm also edits index.html from 0c1f255. Whichever is pushed second gets rebuilt on new main with story_tool.py.
 For Grokbot Social: Kevin wants the Earnhardt/Briscoe story on Facebook and X as soon as it is live (after his "push"). FB: short snippet, link to dale-earnhardt-jr-chase-briscoe-high-limit-team-2027.html, no clickbait. X matches FB. Use only the story's credited photo (Trent Gower / World of Outlaws) or none.
 For Grokbot: if you have or can get permission for a High Limit photo of the owners or the new cars, swap it in on your next batch.
+- LIVE Dec 9, 3:07 PM CT: on Kevin's typed "Push all four", main fast-forwarded 0c1f255 -> 3d1a896 (Earnhardt/Briscoe top, Crockett, POWRi 410, Belle-Clair). Live homepage checked: hero is Earnhardt/Briscoe, Updated Dec 9, all four in Latest, story pages load.
+For Grokbot Social: the Earnhardt/Briscoe story is LIVE now. Please post it to Facebook and X right away (short snippet + link, X matches FB).
+For Grokbot: grok/batch-2026-12-08-pm was built on 0c1f255 and now needs a rebuild on main 3d1a896 with story_tool.py before any push (do not merge; keep Earnhardt/Briscoe as the hero).
