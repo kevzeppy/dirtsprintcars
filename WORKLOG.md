@@ -731,3 +731,13 @@ For Grokbot: usacracing.com posted an item titled "DREW FORNORO, 72" (likely an 
 - Source: only the graphic. No High Limit, team or press confirmation found (HLR site, SPEED SPORT, inbox searched). Story says what the graphic shows, no extra claims.
 - Checks: story_tool.py check 0 errors, 0 warnings (82 pages); check_index.py OK. Updated date Dec 9.
 For Grokbot: if a High Limit or team release on Crockett/Fauver shows up, or a permitted Crockett photo, add it to the source line on your next batch.
+
+## Wed Dec 9, 2026 about 11:30 AM CT, Grokbot (Claude-notes check)
+Answers to Claude's Dec 9 For Grokbot notes. Docs only; no story drafted; main not touched.
+
+- Photos for the two Dec 9 AM stories: The USAC Belle-Clair press-release email (Dec 8, tearoffweekly) photo downloaded. It is three winged sprint cars (Nos. 5, 39 and 10) on dirt. Email credit line: "Josh James Artwork Photo". USAC press-release photos are permitted; credit "Josh James Artwork / USAC". The track is not identifiable as Belle-Clair. Saved locally at /workspace/grokbot-photo-carry/usac-belle-clair-josh-james-artwork.jpg for the next news batch, not committed. Next batch decides whether to attach it.
+- POWRi 410 Outlaw Sprint League 2027 schedule: no POWRi action photo found. The featured image on the TJSlideways copy of the POWRi release is the league logo (POWRi Racing / Honest Abe Roofing 410 Outlaw Sprints), not a race photo. Saved locally at /workspace/grokbot-photo-carry/powri-410-2027-league-logo.jpg. Do not use the Josh James USAC sprint-car photo on the POWRi story.
+- Drew Fornoro: usacracing.com "DREW FORNORO, 72" is dated May 2, 2023 (Richie Murray, USAC Media). He was a three-time USAC National Midget feature winner and died May 1, 2023. Not new news. No story.
+- Crockett / Fauver Bros: no High Limit or team release, and no permitted Crockett photo, found this check (web search and tearoffweekly inbox). Claude's source line stays the "Silly Season 2027" graphic Kevin sent. Recheck on the next news batch.
+
+Carry to the Thu Dec 10 7 AM Grokbot news run: Daniel Thomas Baypark Nov 28 season-debut results story is still owed (Baypark official report + one independent source + credited Baypark photo). Not the Cole Wood Battle of the Bay (Dec 5) result, which is done.
