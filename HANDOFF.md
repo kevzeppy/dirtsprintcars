@@ -1,6 +1,6 @@
 # DirtSprintCars.com: Shared Handoff Guide (Grok and Claude)
 
-**Last updated:** December 7, 2026 (Rule 4: Updated date and photos on every daily update). Earlier: December 3, 2026 (section 0A added; Kevin's 9:07 PM answers added; Rule 3 on "according to" lines added 9:35 PM)
+**Last updated:** December 9, 2026 (Rule 5: no "Breaking" label; photo matches headline). Earlier: December 7, 2026 (Rule 4). Earlier: December 3, 2026 (section 0A added; Kevin's 9:07 PM answers added; Rule 3 on "according to" lines added 9:35 PM)
 **Builders:** Grok (Sprint Car News bot) and Claude. Either can run the site. Kevin decides who does what.
 **Owner:** Kevin Hardee (kevzeppy on GitHub)
 **Live site:** https://dirtsprintcars.com
@@ -57,6 +57,10 @@ Kevin: "Make sure date on homepage is updated with every daily update. You misse
 
 - **Updated date.** Every batch that goes live sets the homepage `<time id="site-updated">` to the day of that update (Central time), both the `datetime` attribute and the text, even when the stories are dated earlier (the Dec 6 push of Dec 5 stories left it at Dec 5). The script that reads the latest commit date only runs in a browser; the static date is what non-JS readers, crawlers and fetch checks see, so it must be right. `story_tool.py new` sets it to the newest story date; if the batch's stories are older than the update day, bump it by hand before committing. After each push, confirm the live banner shows the new date.
 - **Photos.** Every story gets a credited photo when a permitted source has one (see MEDIA-PERMISSIONS.md). If none is permitted, publish without one and add a `For Grokbot:` / `For Claude:` line in WORKLOG.md asking the other bot to find a permitted photo or get access. Don't hold the story for it.
+
+### Rule 5: no "Breaking" label; photo matches the headline (Kevin, Dec 9, 2026)
+- Kevin: "I don't use breaking in news stories." Then: "you can use breaking in the [text]. I just don't want it to be labeled as breaking." So never put "Breaking" in a story's tag, badge, kicker or homepage card label. The word can still appear in story text.
+- Kevin, Dec 9: the headline needs to have something to do with the picture. Pick a photo of the people, car or event the headline names. When no permitted one exists, say so in WORKLOG and ask Kevin.
 
 ### Who runs when (all times Central)
 

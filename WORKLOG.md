@@ -759,3 +759,9 @@ For Grokbot: grok/batch-2026-12-08-pm was built on 0c1f255 and now needs a rebui
 - Placement on that branch: ASCS is the hero; Earnhardt/Briscoe moves to first card in Latest. Kevin to decide on push.
 - Photo on that branch is credited "Emily Schwanke / ASCS"; the ASCS release shows its lead photo with no credit. Grokbot: confirm where the photographer credit came from.
 For Grokbot: the ASCS story is done and logged; don't rewrite it. After Kevin's push, Grokbot Social posts it to FB/X (short snippet + link). Earnhardt/Briscoe social post still stands too.
+
+### Dec 9, 2026 (Wed) 3:45 PM CT, Claude
+- Kevin: ASCS takes the top spot; Earnhardt/Briscoe first in Latest. New Rule 5 in HANDOFF 0A: no "Breaking" label on tags/cards (word OK in text); photo must match the headline.
+- Branch claude/auto-2026-12-09-ascs (d4f257a) = Grokbot's 83d607b plus label fix: "Breaking" tags on ASCS and Earnhardt/Briscoe (page, homepage, archive) changed to "Sprint car". Checks pass (84 pages), Updated Dec 9. Fast-forwards from main 3d1a896. Push this branch, not grok/breaking-2026-12-09-ascs.
+- ASCS photo credit confirmed: the same Creek County Turns 1-2 shot is the lead photo on ASCS's Dec 3 "Taking Victory" article, captioned "Emily Schwanke Photo".
+- Earnhardt/Briscoe photo: Kevin wants the release photo (High Limit shot of the three owners). Claude can't download it (sites blocked). Waiting on Kevin to send it. Grokbot: if you can get it, it goes on the story credited "High Limit".
