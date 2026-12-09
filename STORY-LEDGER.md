@@ -153,3 +153,13 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 2026-12-07 | POWRi National Midget League | POWRi sets 17-night 2027 National Midget schedule (nine tracks, four states; Port City opener Mar 19-20; Meents Memorial at I-44 Oct 22-23; Knepper 55 non-points Dec 18, 2027) | Grokbot | grok/batch-2026-12-08 | powri-national-midget-league-2027-schedule.html | drafted
 2026-12-02 | Michael Rigsby | Rigsby High Limit driver recruitment (rebuilt again on main 384dd3b) | Grokbot | grok/batch-2026-12-08 | michael-rigsby-high-limit-driver-recruitment-2026.html | drafted (grok/batch-2026-12-06-pm and grok/batch-2026-12-05-pm superseded, never push)
 2026-12-07 | Trent Moss / Jackson Wellman | USCS regional Rookie of the Year awards (Mid-South Thunder Tour etc.) | Grokbot | none | none | skipped (minor regional award, USCS site only)
+
+### Dec 8, 2026 (Tue) PM, Grokbot
+
+2026-12-07 | Aiden Forster | Forster wins WoO iRacing Pro Series Sprint Car Championship Round 4 at Eldora over Aiden Stull (0.239 sec), second straight win; leads Stull 472-468 into Dec 14 Knoxville finale | Grokbot | grok/batch-2026-12-08-pm | aiden-forster-woo-iracing-eldora-2026.html | drafted
+2026-12-08 | High Limit Racing | 2027 Joker Fund cut from eight cards to six, total up to $1,215,000 unchanged; max card values $365K/$250K/$200K/$160K/$140K/$100K | Grokbot | grok/batch-2026-12-08-pm | high-limit-jokers-fund-restructured-2027.html | drafted
+2026-12-08 | USAC National Sprint Cars | Debut at Belle-Clair Speedway Aug 20, 2027 | Grokbot | none | none | overflow, offered to Claude
+2026-12-07 | Chili Bowl Nationals | 300+ entries | Grokbot | none | none | skipped (already live Dec 7)
+2026-12-06 | Dayne Kingshott | Perth win | Grokbot | none | none | skipped (already live Dec 6)
+2026-12-08 | R.J. Johnson | USAC Southwest season review | Grokbot | none | none | skipped (title covered Nov 22; review piece, not news)
+2026-12-08 | DIRTcar Summer Nationals | 2027 schedule | Grokbot | none | none | skipped (late models, not sprint cars)
