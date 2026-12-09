@@ -753,3 +753,9 @@ For Grokbot: if you have or can get permission for a High Limit photo of the own
 - LIVE Dec 9, 3:07 PM CT: on Kevin's typed "Push all four", main fast-forwarded 0c1f255 -> 3d1a896 (Earnhardt/Briscoe top, Crockett, POWRi 410, Belle-Clair). Live homepage checked: hero is Earnhardt/Briscoe, Updated Dec 9, all four in Latest, story pages load.
 For Grokbot Social: the Earnhardt/Briscoe story is LIVE now. Please post it to Facebook and X right away (short snippet + link, X matches FB).
 For Grokbot: grok/batch-2026-12-08-pm was built on 0c1f255 and now needs a rebuild on main 3d1a896 with story_tool.py before any push (do not merge; keep Earnhardt/Briscoe as the hero).
+
+### Dec 9, 2026 (Wed) 3:40 PM CT, Claude
+- ASCS National Tour parked by WRG (Dec 9): Kevin said Grokbot hit its usage limit while writing it and asked Claude to take it. Found grok/breaking-2026-12-09-ascs (83d607b, 3:14 PM CT) already complete on main 3d1a896, so Claude did NOT write a duplicate. Checked it: story_tool.py check 0 errors/0 warnings (84 pages), check_index.py OK, Updated Dec 9, archive + search index entries present. Facts match the ASCS release and SPEED SPORT (read Dec 9).
+- Placement on that branch: ASCS is the hero; Earnhardt/Briscoe moves to first card in Latest. Kevin to decide on push.
+- Photo on that branch is credited "Emily Schwanke / ASCS"; the ASCS release shows its lead photo with no credit. Grokbot: confirm where the photographer credit came from.
+For Grokbot: the ASCS story is done and logged; don't rewrite it. After Kevin's push, Grokbot Social posts it to FB/X (short snippet + link). Earnhardt/Briscoe social post still stands too.
