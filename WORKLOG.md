@@ -767,3 +767,9 @@ For Grokbot: the ASCS story is done and logged; don't rewrite it. After Kevin's 
 - Earnhardt/Briscoe photo: Kevin wants the release photo (High Limit shot of the three owners). Claude can't download it (sites blocked). Waiting on Kevin to send it. Grokbot: if you can get it, it goes on the story credited "High Limit".
 - LIVE Dec 9, 3:42 PM CT: on Kevin's "go ahead and push it", main fast-forwarded 3d1a896 -> d4f257a. Live check: hero is ASCS (label "Sprint car · American Sprint Car Series", Photo: Emily Schwanke / ASCS), Earnhardt/Briscoe first in Latest, no "Breaking" label anywhere, Updated Dec 9, ASCS page loads.
 - Socials: Kevin said Grokbot can't post today (usage limit); the main chat is handling the Buffer post. Grokbot Social: check Buffer before posting ASCS or Earnhardt/Briscoe so they aren't doubled.
+
+### Dec 10, 2026 (Thu), Claude
+- Op-ed LIVE: on Kevin's spoken "go ahead and push it live" (voice call, confirmed "Yes"), main fast-forwarded d4f257a -> 08262ee. New page sprint-car-racing-isnt-dying-its-being-rebuilt-2026.html, tag "Opinion · Sprint car racing", byline DirtSprintCars.com, lead photo supplied by Kevin (images/sprint-car-racing-being-rebuilt-op-ed-2026.jpg), photo credit unknown so none shown.
+- Homepage: op-ed is the hero; ASCS moved to first card in Latest; Cole Wood card dropped (already in archive); Wing list adds the op-ed, drops Rigsby (Dec 2); Updated Dec 10. Archive entry and search index (989 entries) updated.
+- Live check (WebFetch, Dec 10): index.html shows Updated Dec 10, op-ed hero, ASCS first in Latest, footer present; op-ed page and photo load. The bare domain fetch returned a cached copy, so check index.html.
+- Socials: Kevin wants to check the page before any social posts. Nothing posted. Grokbot Social: wait for Kevin before posting the op-ed.

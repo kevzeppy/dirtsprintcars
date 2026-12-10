@@ -172,3 +172,7 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 2026-12-09 | High Limit Racing | Roger Crockett (Broken Arrow, Okla.) signs with Fauver Bros Racing, No. F1, full-time High Limit 2027; replaces J.J. Hickle | Claude | claude/auto-2026-12-09-crockett | roger-crockett-fauver-bros-high-limit-2027.html | live Dec 9 (main 3d1a896) (from Kevin's graphic; no second source found)
 2026-12-09 | High Limit Racing | Dale Earnhardt Jr. joins Chase Briscoe and Bobby Hillin Jr. as owner of Briscoe Earnhardt Racing; 2 cars 2027: Brent Marks No. 8, Kasey Jedrzejek No. 5 (Columbia Bank); CJB "5 Card" bought | Claude | claude/auto-2026-12-09-pm | dale-earnhardt-jr-chase-briscoe-high-limit-team-2027.html | live Dec 9 (main 3d1a896) (TOP STORY)
 2026-12-09 | ASCS / World Racing Group | WRG parks the ASCS National Tour (crowded market, rising costs); regional series continue | Grokbot (finished branch), checked by Claude | claude/auto-2026-12-09-ascs (on grok/breaking-2026-12-09-ascs) | ascs-national-tour-parked-wrg-2026.html | live Dec 9 (main d4f257a, top story)
+
+### Dec 10, 2026 (Thu), Claude
+
+2026-12-10 | Op-ed (Kevin) | "Sprint Car Racing Isn't Dying. It's Being Rebuilt." Kevin's opinion piece on 2027: High Limit/WoO growth, ASCS National Tour parked, All Stars cut to 8, Knoxville 360 Shootout, regional ladder; footnote lists the 4 High Limit franchise sales | Claude | claude/project-thread-mln7a7 | sprint-car-racing-isnt-dying-its-being-rebuilt-2026.html | live Dec 10 (main 08262ee, TOP STORY)
