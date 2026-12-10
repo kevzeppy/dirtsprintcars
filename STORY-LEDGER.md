@@ -156,8 +156,8 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 
 ### Dec 8, 2026 (Tue) PM, Grokbot
 
-2026-12-07 | Aiden Forster | Forster wins WoO iRacing Pro Series Sprint Car Championship Round 4 at Eldora over Aiden Stull (0.239 sec), second straight win; leads Stull 472-468 into Dec 14 Knoxville finale | Grokbot | grok/batch-2026-12-08-pm | aiden-forster-woo-iracing-eldora-2026.html | drafted
-2026-12-08 | High Limit Racing | 2027 Joker Fund cut from eight cards to six, total up to $1,215,000 unchanged; max card values $365K/$250K/$200K/$160K/$140K/$100K | Grokbot | grok/batch-2026-12-08-pm | high-limit-jokers-fund-restructured-2027.html | drafted
+2026-12-07 | Aiden Forster | Forster wins WoO iRacing Pro Series Sprint Car Championship Round 4 at Eldora over Aiden Stull (0.239 sec), second straight win; leads Stull 472-468 into Dec 14 Knoxville finale | Grokbot | grok/batch-2026-12-10 (rebuilt on main 9969552; grok/batch-2026-12-08-pm superseded) | aiden-forster-woo-iracing-eldora-2026.html | drafted
+2026-12-08 | High Limit Racing | 2027 Joker Fund cut from eight cards to six, total up to $1,215,000 unchanged; max card values $365K/$250K/$200K/$160K/$140K/$100K | Grokbot | grok/batch-2026-12-10 (rebuilt on main 9969552; grok/batch-2026-12-08-pm superseded) | high-limit-jokers-fund-restructured-2027.html | drafted
 2026-12-08 | USAC National Sprint Cars | Debut at Belle-Clair Speedway Aug 20, 2027 | Grokbot | none | none | overflow, offered to Claude
 2026-12-07 | Chili Bowl Nationals | 300+ entries | Grokbot | none | none | skipped (already live Dec 7)
 2026-12-06 | Dayne Kingshott | Perth win | Grokbot | none | none | skipped (already live Dec 6)
@@ -176,3 +176,8 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 ### Dec 10, 2026 (Thu), Claude
 
 2026-12-10 | Op-ed (Kevin) | "Sprint Car Racing Isn't Dying. It's Being Rebuilt." Kevin's opinion piece on 2027: High Limit/WoO growth, ASCS National Tour parked, All Stars cut to 8, Knoxville 360 Shootout, regional ladder; footnote lists the 4 High Limit franchise sales | Claude | claude/project-thread-mln7a7 | sprint-car-racing-isnt-dying-its-being-rebuilt-2026.html | live Dec 10 (main 08262ee, TOP STORY; credit Chris Owens / World of Outlaws added c439ebc)
+
+### Dec 10, 2026 (Thu) PM, Grokbot
+
+2026-12-09 | USAC National Sprint Cars | USAC releases 49-race 2027 National Sprint Car schedule: Ocala Winter Dirt Games Feb 16-20 to Western World Championships Oct 28-30 (USAC Media + FloRacing; no photo, release photo is a midget) | Grokbot | grok/batch-2026-12-10 | usac-national-sprint-car-2027-schedule-49-races.html | drafted
+2026-11-28 | Dean Brindle / Daniel Thomas | Baypark Speedway Nov 28: Brindle led all 20 laps of the Sprint Car feature, reigning NZ champ Daniel Thomas 2nd in season debut, Jamie Larsen 3rd (Baypark release + SunLive + Sprint Car Ratings; photo Stuart Whitaker / The Write Angle; dated Dec 10 for Latest/Wing) | Grokbot | grok/batch-2026-12-10 | dean-brindle-daniel-thomas-baypark-2026-11-28.html | drafted
