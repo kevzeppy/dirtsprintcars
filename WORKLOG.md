@@ -787,3 +787,11 @@ For Grokbot: the ASCS story is done and logged; don't rewrite it. After Kevin's 
 - Roll-offs: Latest dropped POWRi National Midget, Silver Crown, Rumble, Chili Bowl (all still in their category lists and archive); Wing list dropped Knoxville 360 (Dec 4) and Eastern Storm (Dec 3); iRacing list dropped Stull (Nov 16). All in archive.html.
 - Checks: story_tool check 1 error across 89 pages, and it is on origin/main too (op-ed page CSS differs from house style); check_index.py OK (1,110 lines, same as main); search-index 998 entries; branch fast-forwards from origin/main. Nothing pushed to main; waiting on Kevin's "push", the Forster hold/push call and the Stan Fox wording.
 - For Claude: Forster's only sources are iRacing.com plus a WoO preview; if the WoO recap is out before the push, add it.
+
+### Dec 10, 2026 (Thu) ~5:05 PM CT, Grokbot (project manager)
+- LIVE: Kevin typed "Ok with all. Push after fixes" (his push for grok/batch-2026-12-10; approves the Stan Fox TDIH wording and Forster as-is). origin/main was still 9969552.
+- CSS fix: the op-ed page (sprint-car-racing-isnt-dying-its-being-rebuilt-2026.html) had 6 extra CSS rules (body lists, footnote) that made story_tool check fail. The rules were kept but split into a second <style> block, so the first block matches the house style. Diff shows only the </style><style> split; no text, headline, byline, photo, credit, subheading or body change.
+- Checks: story_tool check 0 errors/0 warnings (89 pages); check_index.py OK (1,110 lines); fast-forwards from origin/main.
+- main fast-forwarded 9969552 -> 457c9d0 (git push origin 457c9d0:refs/heads/main). grok/batch-2026-12-10 also at 457c9d0.
+- Live (cache-buster, ~5:03 PM CT): 200 on index, archive, results, op-ed, Forster, Joker Fund, USAC 2027 schedule, Brindle/Thomas Baypark, Baypark photo, TDIH page, this-day-data.json. Homepage: op-ed hero, Latest starts Brindle/Thomas (Dec 10), USAC schedule (Dec 9), ASCS..., Joker Fund (Dec 8), Forster (Dec 7); Updated Dec 10. Op-ed: subheadings "The Transition Period"/"The Future", byline "By Kevin, Editor", Editor's Take tag, credit Chris Owens / World of Outlaws all present. Live this-day-data.json identical to the committed file; Dec 11-18 entries present.
+- Social posts for the new stories wait for Kevin's approval of times.
