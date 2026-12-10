@@ -175,4 +175,4 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 
 ### Dec 10, 2026 (Thu), Claude
 
-2026-12-10 | Op-ed (Kevin) | "Sprint Car Racing Isn't Dying. It's Being Rebuilt." Kevin's opinion piece on 2027: High Limit/WoO growth, ASCS National Tour parked, All Stars cut to 8, Knoxville 360 Shootout, regional ladder; footnote lists the 4 High Limit franchise sales | Claude | claude/project-thread-mln7a7 | sprint-car-racing-isnt-dying-its-being-rebuilt-2026.html | live Dec 10 (main 08262ee, TOP STORY)
+2026-12-10 | Op-ed (Kevin) | "Sprint Car Racing Isn't Dying. It's Being Rebuilt." Kevin's opinion piece on 2027: High Limit/WoO growth, ASCS National Tour parked, All Stars cut to 8, Knoxville 360 Shootout, regional ladder; footnote lists the 4 High Limit franchise sales | Claude | claude/project-thread-mln7a7 | sprint-car-racing-isnt-dying-its-being-rebuilt-2026.html | live Dec 10 (main 08262ee, TOP STORY; credit Chris Owens / World of Outlaws added c439ebc)

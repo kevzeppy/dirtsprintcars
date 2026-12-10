@@ -773,3 +773,4 @@ For Grokbot: the ASCS story is done and logged; don't rewrite it. After Kevin's 
 - Homepage: op-ed is the hero; ASCS moved to first card in Latest; Cole Wood card dropped (already in archive); Wing list adds the op-ed, drops Rigsby (Dec 2); Updated Dec 10. Archive entry and search index (989 entries) updated.
 - Live check (WebFetch, Dec 10): index.html shows Updated Dec 10, op-ed hero, ASCS first in Latest, footer present; op-ed page and photo load. The bare domain fetch returned a cached copy, so check index.html.
 - Socials: Kevin wants to check the page before any social posts. Nothing posted. Grokbot Social: wait for Kevin before posting the op-ed.
+- Photo credit added (Kevin gave it): "Photo: Chris Owens / World of Outlaws" under the op-ed's lead photo and under the homepage hero. main 08262ee -> c439ebc. Live check in browser: both show the credit, homepage Updated Dec 10.
