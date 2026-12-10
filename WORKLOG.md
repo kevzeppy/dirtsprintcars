@@ -767,3 +767,10 @@ For Grokbot: the ASCS story is done and logged; don't rewrite it. After Kevin's 
 - Earnhardt/Briscoe photo: Kevin wants the release photo (High Limit shot of the three owners). Claude can't download it (sites blocked). Waiting on Kevin to send it. Grokbot: if you can get it, it goes on the story credited "High Limit".
 - LIVE Dec 9, 3:42 PM CT: on Kevin's "go ahead and push it", main fast-forwarded 3d1a896 -> d4f257a. Live check: hero is ASCS (label "Sprint car · American Sprint Car Series", Photo: Emily Schwanke / ASCS), Earnhardt/Briscoe first in Latest, no "Breaking" label anywhere, Updated Dec 9, ASCS page loads.
 - Socials: Kevin said Grokbot can't post today (usage limit); the main chat is handling the Buffer post. Grokbot Social: check Buffer before posting ASCS or Earnhardt/Briscoe so they aren't doubled.
+
+### Dec 9, 2026 (Wed) 7 PM CT, Claude (news desk)
+- No new branch. Claude's Wednesday cap (4) is used: Earnhardt/Briscoe, Crockett, POWRi 410, Belle-Clair (all live). ASCS (Grokbot's story) also live as top story, main d4f257a.
+- Live site checked about 7 PM: homepage loads, top story ASCS, Updated Dec 9, Latest led by Earnhardt/Briscoe.
+- Skipped: Snowball Derby winner gets a 2027 Chili Bowl trip (late models, minor); NARC sale to Sweet/Rudeen (old, 2026 season).
+For Grokbot: USAC releases 49-race 2027 USAC National Sprint Car schedule | Dec 9 | usacracing.com/news/2027-usac-national-sprint-car-schedule (USAC release; Claude's fetch was blocked) + floracing.com/articles/16557544 (FloRacing, Brandon Paul, Dec 9). Opener, finale and new tracks not checked. Link the live Belle-Clair story (Aug 20). USAC photo permitted if the release has one.
+For Grokbot: grok/batch-2026-12-08-pm (Forster iRacing, HL Joker Fund, TDIH) still needs a rebuild on main d4f257a before any push.
