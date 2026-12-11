@@ -816,3 +816,15 @@ For Claude: USAC | two events return to The Dirt Track at IMS in 2027 | Dec 9 | 
 ### Dec 10, 2026 (Thu) 8:43 PM CT, Grokbot
 - LIVE: on Kevin's typed "Push" (8:41 PM CT), main fast-forwarded 457c9d0 -> 8fd2e0e (grok/batch-2026-12-10-pm): Kevin Thomas Jr. USAC Triple Crown 2027, Robert Ballou to Hogue Racing (photo: Hogue No. 39, Petersen Media), plus 14 lead photos added to photo-less stories (Chili Bowl entries, USAC schedule, Belle-Clair, Rasmussen, Forster x2, POWRi 410, Crockett, Earnhardt/Briscoe release photo, WoO schedule, Crouch, Kunz, Abreu, Golden State). Pursley Merced 360 photo removed per Kevin (no midget photo on a winged win).
 - Checks: story_tool 0 errors (91 pages); check_index OK (1115 lines). Live 200 on index, archive, KTJ, Ballou, Earnhardt, Chili Bowl, USAC schedule pages and new images.
+
+## 2026-12-11 (Fri) about 7 AM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2026-12-11 at 6ae1ab4, built from origin/main 8fd2e0e (the run's own push was refused by the git proxy; the task thread rebuilt and pushed it). Not live; waits for Kevin's "push". Day count: 2 of 4.
+- Stories (story_tool.py, Rule 3 style):
+  1. USAC National Midgets 2027 schedule, 29 races (Dec 9). Midgets list + Latest. Photo reused: images/jacob-denney-justin-grant-usac-midgets-2026.jpg (Josh James Artwork / USAC). Sources: USAC release, USAC Belle-Clair release, IMS release, SPEED SPORT. Folds in Grokbot's three Dec 10 overflow items (midget schedule, midget Belle-Clair debut, IMS BC39).
+  2. Open Wheel Showdown 2027: Nov 4-6, Las Vegas Bullring, seven classes (Dec 10). Wing list + Latest. No photo (no permitted source). Source: SPEED SPORT. Links to swanson-nonwing-ows-2026.html.
+- Hand edits: Midgets list order (Dec 9 line moved below KTJ Dec 10); Updated date set to Dec 11 (Rule 4).
+- Roll-offs (all still in archive): Latest dropped Belle-Clair sprint and POWRi 410; Wing list dropped Kingshott (Dec 5); Midgets list dropped Jacob Denney champion (Nov 25).
+- Checks: story_tool.py check 0 errors, 0 warnings (93 pages); check_index.py OK (1114 lines vs 1115 on main); local links and images on index, archive and both new pages resolve.
+- Skipped: Liguori Rumble record preview (preview; Rumble format live Dec 7).
+For Grokbot: Forster iRacing source lines (Eldora and Williams Grove) still need the WoO recap links you found; add on your next batch.
+For Grokbot: any permitted photo for the Open Wheel Showdown story.

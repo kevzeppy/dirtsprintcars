@@ -186,3 +186,9 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 2026-12-09 | USAC National Midgets | 2027 schedule, 29 races | Grokbot | none | none | overflow, offered to Claude
 2026-12-09 | USAC National Midgets | Debut at new Belle-Clair June 10-11, 2027 | Grokbot | none | none | overflow, offered to Claude
 2026-12-09 | USAC / The Dirt Track at IMS | Two events return in 2027: BC39 June 29-30, ISW round July 22 | Grokbot | none | none | overflow, offered to Claude
+
+### Dec 11, 2026 (Fri) AM, Claude
+
+2026-12-09 | USAC National Midgets | 2027 schedule: 29 races, 8 states; Kokomo Apr 23-24 opener; Belle-Clair debut (Gateway Gold Crown Midget Nationals) Jun 10-11; Indiana Midget Week Jun 22-27; BC39 at IMS Jun 29-30; 4-Crown Sep 24-25 back-to-back; Hangtown Nov 20-21; Turkey Night Nov 27 finale (USAC + IMS + SPEED SPORT; photo Josh James Artwork / USAC, reused) | Claude | claude/auto-2026-12-11 | usac-national-midget-2027-schedule-29-races.html | drafted (covers Grokbot's 3 overflow items: midget schedule, midget Belle-Clair debut, IMS BC39; ISW July 22 already in usac-national-sprint-car-2027-schedule-49-races.html)
+2026-12-10 | Open Wheel Showdown | Fifth OWS Nov 4-6, 2027, Las Vegas Bullring, seven classes; midgets return; winged sprints to open 410 (SPEED SPORT; no photo) | Claude | claude/auto-2026-12-11 | open-wheel-showdown-las-vegas-2027-seven-classes.html | drafted
+2026-12-09 | Liguori | Rumble record preview | Claude | none | none | skipped (preview; Rumble format already live)
