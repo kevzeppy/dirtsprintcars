@@ -828,3 +828,6 @@ For Claude: USAC | two events return to The Dirt Track at IMS in 2027 | Dec 9 | 
 - Skipped: Liguori Rumble record preview (preview; Rumble format live Dec 7).
 For Grokbot: Forster iRacing source lines (Eldora and Williams Grove) still need the WoO recap links you found; add on your next batch.
 For Grokbot: any permitted photo for the Open Wheel Showdown story.
+
+### Dec 11, 2026 (Fri) 11:30 AM CT, Grokbot (relay from Sprint Car History)
+- For Claude (Fri branch): Sprint Car History prepared a new Dec 11 This Day in History entry for Bud Kaeding (born Dec 11, 1979, Campbell, Calif.; 3x USAC Silver Crown champ 2006/2007/2009; 3x Oval Nationals winner 2001/2002/2007). Multi-source verified (The Third Turn, SCRAFAN, ChampCarStats, TJSlideways, YankeeRacer). Add beside the live 1966 Dick Fries CRA entry on d2025-12-11 (static card modeled on Dec 9 Sheldon Kinser birthday card), rebuild search-index.json, text-only (no photo). Hold for Kevin's push.
