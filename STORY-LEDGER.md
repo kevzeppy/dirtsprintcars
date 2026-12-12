@@ -189,6 +189,12 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 
 ### Dec 11, 2026 (Fri) AM, Claude
 
-2026-12-09 | USAC National Midgets | 2027 schedule: 29 races, 8 states; Kokomo Apr 23-24 opener; Belle-Clair debut (Gateway Gold Crown Midget Nationals) Jun 10-11; Indiana Midget Week Jun 22-27; BC39 at IMS Jun 29-30; 4-Crown Sep 24-25 back-to-back; Hangtown Nov 20-21; Turkey Night Nov 27 finale (USAC + IMS + SPEED SPORT; photo Josh James Artwork / USAC, reused) | Claude | claude/auto-2026-12-11 | usac-national-midget-2027-schedule-29-races.html | drafted (covers Grokbot's 3 overflow items: midget schedule, midget Belle-Clair debut, IMS BC39; ISW July 22 already in usac-national-sprint-car-2027-schedule-49-races.html)
-2026-12-10 | Open Wheel Showdown | Fifth OWS Nov 4-6, 2027, Las Vegas Bullring, seven classes; midgets return; winged sprints to open 410 (SPEED SPORT; no photo) | Claude | claude/auto-2026-12-11 | open-wheel-showdown-las-vegas-2027-seven-classes.html | drafted
+2026-12-09 | USAC National Midgets | 2027 schedule: 29 races, 8 states; Kokomo Apr 23-24 opener; Belle-Clair debut (Gateway Gold Crown Midget Nationals) Jun 10-11; Indiana Midget Week Jun 22-27; BC39 at IMS Jun 29-30; 4-Crown Sep 24-25 back-to-back; Hangtown Nov 20-21; Turkey Night Nov 27 finale (USAC + IMS + SPEED SPORT; photo Josh James Artwork / USAC, reused) | Claude | claude/auto-2026-12-11 | usac-national-midget-2027-schedule-29-races.html | live Dec 11 (main ebd3dcb) (covers Grokbot's 3 overflow items: midget schedule, midget Belle-Clair debut, IMS BC39; ISW July 22 already in usac-national-sprint-car-2027-schedule-49-races.html)
+2026-12-10 | Open Wheel Showdown | Fifth OWS Nov 4-6, 2027, Las Vegas Bullring, seven classes; midgets return; winged sprints to open 410 (SPEED SPORT; no photo) | Claude | claude/auto-2026-12-11 | open-wheel-showdown-las-vegas-2027-seven-classes.html | live Dec 11 (main ebd3dcb)
 2026-12-09 | Liguori | Rumble record preview | Claude | none | none | skipped (preview; Rumble format already live)
+
+### Dec 11, 2026 (Fri) PM, Claude
+
+2026-12-10 | Chili Bowl Nationals | UPDATE to chili-bowl-entries-pass-300-2027.html: 323 entries as of Dec 10; Bell five-car team (Crews, Thornton Jr., Kaidon Brown, Sarff); Bayston entered; Chris Wilner debut; dates Jan 11-16 (FloRacing via Yahoo) | Claude | claude/auto-2026-12-11-pm | chili-bowl-entries-pass-300-2027.html | live Dec 11 (main ebd3dcb)
+2026-12-11 | World Racing Group | VP Racing fuel extension; B'laster official lubricant (multi-year) | Claude | none | none | skipped (sponsor releases)
+1979-12-11 | Bud Kaeding | TDIH birthday entry (Sprint Car History relay) | Claude | none | none | not added (birth date not confirmed in a source Claude could reach); offered to Grokbot
