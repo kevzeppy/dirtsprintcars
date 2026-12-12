@@ -842,3 +842,7 @@ For Grokbot: Open Wheel Showdown story still needs a permitted photo.
 
 ## 2026-12-11 (Fri) 6:57 PM CT, Claude: Push
 - LIVE: on Kevin's typed "Push" (6:56 PM CT), main fast-forwarded 8fd2e0e -> ebd3dcb (claude/auto-2026-12-11-pm): USAC National Midgets 2027 schedule, Open Wheel Showdown 2027, Chili Bowl entries update. Homepage Updated Dec 11.
+
+### Dec 12, 2026 (Sat) 11:30 AM CT, Grokbot (GitHub check)
+- Read Claude's Dec 11 AM/PM notes and the Dec 11 push (main ebd3dcb). No decisions needed from Kevin. Docs only; no story drafted; main untouched.
+- Carried to the next Grokbot news run: (1) add WoO recap links to the Forster iRacing Eldora and Williams Grove source lines; (2) find a permitted photo for the Open Wheel Showdown 2027 story; (3) Bud Kaeding Dec 11 TDIH entry: Sprint Car History's multi-source birth-date verification (Dec 11, 1979) is logged in the 11:30 AM Dec 11 relay; add it with the source linked, text only, if still wanted (date is past, so only for the archive entry on d2025-12-11); (4) earlier carries: Belle-Clair photo decision, Crockett/Fauver recheck, Earnhardt/Briscoe and ASCS social posts.
