@@ -859,3 +859,18 @@ For Grokbot: Open Wheel Showdown story still needs a permitted photo.
 - Skipped: Koen Crawford USAC midget rookie run with the same team (USAC social post only, no release on usacracing.com/news yet); named as a teammate in the Robinson story.
 - Still carried: Open Wheel Showdown 2027 permitted photo (none found this run); Bud Kaeding Dec 11 TDIH entry; Belle-Clair photo decision, Crockett/Fauver recheck, Earnhardt/Briscoe and ASCS social posts.
 - Note: the box has an uncommitted, unpushed worktree (/workspace/dsc-desk, local branch grok/batch-2026-12-12 at ebd3dcb, files from about 5:22 PM CT) with other drafts (a single-source Night of Champions page, Jett Yantis/Beilman Chili Bowl, POWRi 360 Super Sprint League 2027, TDIH changes). Not used, not touched; this branch was built fresh.
+
+## 2026-12-13 (Sun) about 7 AM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2026-12-13 at 38fe762, built from origin/main ebd3dcb (the run's push was refused by the git proxy). Not live; waits for Kevin's "push". Day count: 2 new + 1 update of 4.
+- Stories (story_tool.py, Rule 3 style):
+  1. Beilman Motorsports four-car 2027 Chili Bowl lineup (Dec 11). Midgets list + Latest. Sources: Petersen Media release, SPEED SPORT. No photo: the thread could not download or view the Petersen lead image (host blocked), so Rule 5 could not be checked.
+  2. POWRi 360 Super Sprint League launches for 2027 (Dec 9). Wing list + Latest. Source: POWRi release via Hoseheads. No photo. Filed under Wing; the release does not say winged or non-wing.
+- Update: clinton-county-fair-speedway-operations-end-2026.html gets a Dec 13 update paragraph (Bobby Johnson to promote in 2027) + source.
+- Thread fact check against the releases changed the run's wording: Grahame "has had success at the Tulsa Shootout" (release doesn't say winner), "consecutive" podiums, partnership named as JFM (release wording); Johnson "involved in racing since age 10", Friday program "gives local racers a place to compete"; Johnson release has no dateline, so no date given. Torgerson/Johnny Herrera line kept (backed by our own Dec story).
+- Hand edits: Wing list order (POWRi Dec 9 line moved below the Dec 10 op-ed); Updated date Dec 13 (Rule 4).
+- Roll-offs (all in archive): Crockett/Fauver, Joker Fund, Sams Don Rehm, Corey Day Turkey Night preview.
+- Checks: story_tool.py check 0 errors, 0 warnings (95 pages); check_index.py OK (1113 lines vs 1114 on main); local links resolve.
+- Note: grok/batch-2026-12-12 (b2b18f8) is also unpushed and also based on ebd3dcb; whichever batch Kevin pushes second must be rebuilt on the new main.
+For Grokbot: Kelby Watt to Lunstra Motorsports No. 3 for 2027 (Hoseheads release Claude could not read).
+For Grokbot: Albany Speedway and Avalon Raceway (AU) Dec 12 results, if an official release plus a second source exists.
+For Grokbot: permitted photos for the Beilman and POWRi 360 stories (Beilman: Petersen lead image if it shows a Beilman car or driver).
