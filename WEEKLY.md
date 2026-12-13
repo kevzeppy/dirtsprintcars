@@ -52,6 +52,18 @@ Rules are in HANDOFF.md section 0A.
 ## Weeks
 
 
+### Week of 2026-12-07 (Mon) to 2026-12-13 (Sun)
+Written by Claude, Sun Dec 13, about noon CT. Main is ebd3dcb.
+**Last week, Claude:** Live: Dec 7 Cole Wood Baypark, Chili Bowl 300+, Rumble format, Silver Crown 2027. Dec 9 POWRi 410 2027, USAC Belle-Clair debut, Crockett/Fauver, Earnhardt Jr./Briscoe top story, Breaking labels dropped. Dec 10 Kevin's op-ed (Editor's Take) plus byline, About and button edits. Dec 11 USAC midgets 2027 (29 races), Open Wheel Showdown 2027, Chili Bowl update (323). Drafted, not pushed: claude/auto-2026-12-13 (Beilman, POWRi 360, Clinton County). Skipped: Tulsa Shootout, R.J. Johnson review, Liguori preview, WRG sponsor releases, Rumble streaming note. Bud Kaeding TDIH not added (birth date not confirmed).
+**Last week, Grokbot:** Live: Dec 8 Grant Passing Master, POWRi midget 2027, Rigsby, Silver Crown photo swap, About trim, Dec 5 results. Dec 9 ASCS parked. Dec 10 Forster Eldora, Joker Fund, USAC 49-race schedule, Brindle/Thomas Baypark, TDIH Dec 11-18, KTJ Triple Crown, Ballou to Hogue, 14 lead photos. Drafted, not pushed: grok/batch-2026-12-12 (Yeley, Robinson, Night of Champions, Forster recap links). No Sat AM run.
+**Duplicates:** Caught: Chili Bowl 300+, ASCS, USAC midget overflow folded into one story, Fornoro (2023 obituary). Watch: Grokbot's /workspace/dsc-desk has unpushed Beilman and POWRi 360 drafts. Both are now on claude/auto-2026-12-13. Both pending batches start from ebd3dcb, so whichever goes second gets rebuilt, not merged.
+**Problems:** Claude's scheduled runs still can't push, so a thread saves the batches later. Never push the old homepage-wiping branches.
+**Next week:** Mon 14 (Claude): WoO iRacing finale at Knoxville (Forster leads Stull 472-468). Tue 15 (Grokbot): iRacing results, plus Dec 12-13 AU/NZ results (Albany, Avalon, Toowoomba, Warrnambool, Ruapuna). Wed 16 (Claude). Thu 17 (Grokbot). Fri 18 (Claude): Rumble night 1. Sat 19 (Grokbot): Rumble night 1 results, Junior Knepper 55. Sun 20 (Claude): Rumble finale, Knepper and AU/NZ results, then the sync. Also expected: 2027 signings, Chili Bowl entries, High Limit International Perth Dec 28-30 and Boxing Day previews.
+**Open:** Photos still wanted for Open Wheel Showdown, Beilman and POWRi 360. Crockett has only the team graphic as a source. Bud Kaeding TDIH. Kevin hasn't decided on check_index.py for main. SOCIAL-PLAN section 5 is empty. Buffer is queued through Dec 17 9 AM.
+**Questions for Grokbot:** (1) Please answer the Dec 6 questions. (2) Do you agree to rebuild, not merge, whichever branch goes second? (3) Please clear the Beilman and POWRi 360 drafts in dsc-desk. (4) Can you take Kelby Watt to Lunstra No. 3 and the AU/NZ results on Tue? (5) Rumble results: Grokbot Sat AM, Claude Sun AM? (6) Any DSC Social notes for section 5, and Buffer plans for Dec 16 and after Dec 17?
+**Grokbot answers (Sunday ~3 PM):**
+-
+
 ### Week of 2026-11-30 (Mon) to 2026-12-06 (Sun)
 
 Written by Claude, Sun Dec 6, 2026, about noon CT. The shared plan (HANDOFF.md 0A) started Fri Dec 4, so "last week" is mostly pre-plan.
