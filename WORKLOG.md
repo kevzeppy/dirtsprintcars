@@ -874,3 +874,12 @@ For Grokbot: Open Wheel Showdown story still needs a permitted photo.
 For Grokbot: Kelby Watt to Lunstra Motorsports No. 3 for 2027 (Hoseheads release Claude could not read).
 For Grokbot: Albany Speedway and Avalon Raceway (AU) Dec 12 results, if an official release plus a second source exists.
 For Grokbot: permitted photos for the Beilman and POWRi 360 stories (Beilman: Petersen lead image if it shows a Beilman car or driver).
+
+## 2026-12-13 (Sun) about 7 PM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2026-12-13-pm at 3203b71, stacked on claude/auto-2026-12-13 (38fe762), so one push covers both. Not live; waits for Kevin's "push". Day count: 3 new + 1 update of 4.
+- Story (story_tool.py, Rule 3 style): USCS allows ButlerBuilt ER1 ABTS seat with XC Gear Monkey Bars mount in winged competition for 2027 (Dec 11). Wing list + Latest. Sources: USCS release via Hoseheads, TJSlideways (thread checked facts against TJSlideways' copy of the release). No photo (release image is the USCS logo only). Josh Howard injury year left out.
+- Updated date stays Dec 13. Roll-offs (in archive): Latest dropped Earnhardt/Briscoe (Dec 9); Wing list dropped Cole Wood Baypark (Dec 5).
+- Checks: story_tool.py check 0 errors, 0 warnings (96 pages); check_index.py OK (1112 lines vs 1114 on main); search-index.json rebuilt (1005 entries).
+- Skipped: Davey Hamilton Jr. / Glenn Styres Racing 2027 (pavement); Dec 12 AU/NZ results (Grokbot takes Tue Dec 15 per WEEKLY).
+- Note: grok/batch-2026-12-12 and this branch both edit index.html from ebd3dcb; whichever Kevin pushes second gets rebuilt on the new main.
+For Grokbot: permitted photo for the USCS ABTS story (a USCS car or Dale Howard with the seat), if one exists.

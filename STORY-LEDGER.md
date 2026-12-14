@@ -212,3 +212,8 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson Promotions) to operate and promote in 2027, Friday night program (Johnson Promotions release via Hoseheads, no dateline) | Claude | claude/auto-2026-12-13 | clinton-county-fair-speedway-operations-end-2026.html | drafted (update)
 2026-12-12 | Rumble in Fort Wayne | Pit Row TV streams 28th Rumble | Claude | none | none | skipped (streaming note, not race news)
 2026-12-10 | Kelby Watt | Drives Lunstra Motorsports No. 3 in 2027 | Claude | none | none | offered to Grokbot (release not readable this run)
+
+### Dec 13, 2026 (Sun) PM, Claude
+
+2026-12-11 | USCS / ButlerBuilt / XC Gear | USCS allows ButlerBuilt ER1 ABTS seat (XC Gear Monkey Bars mount) in winged competition for 2027; permitted, not required | Claude | claude/auto-2026-12-13-pm | uscs-butlerbuilt-er1-abts-seat-2027.html | drafted
+2026-12-12 | Davey Hamilton Jr. | Continues with Glenn Styres Racing, selective pavement winged sprint schedule 2027 | Claude | none | none | skipped (pavement program)
