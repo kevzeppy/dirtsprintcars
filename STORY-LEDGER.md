@@ -207,19 +207,19 @@ Unmerged branches from Nov 20 to Dec 3 with a story page not on `main`, or an ol
 
 ### Dec 13, 2026 (Sun) AM, Claude
 
-2026-12-11 | Beilman Motorsports | Four-car 2027 Chili Bowl lineup: Jett Yantis, Ashton Torgerson, Kyle Beilman (8th start), Blayden Grahame No. 73 (JFM partnership); Jimmy May crew chief (Petersen Media + SPEED SPORT; no photo, lead image could not be viewed) | Claude | claude/auto-2026-12-13 | beilman-motorsports-four-car-chili-bowl-2027.html | drafted
-2026-12-09 | POWRi 360 Super Sprint League | New regional 360 league for 2027, ~20 Midwest events; Lucas Oil, Lakeside, Lake Ozark booked; rules/schedule/points later; Talin Turner director (POWRi release via Hoseheads; no photo; filed Wing, release doesn't say winged) | Claude | claude/auto-2026-12-13 | powri-360-super-sprint-league-2027.html | drafted
+2026-12-11 | Beilman Motorsports | Four-car 2027 Chili Bowl lineup: Jett Yantis, Ashton Torgerson, Kyle Beilman (8th start), Blayden Grahame No. 73 (JFM partnership); Jimmy May crew chief (Petersen Media + SPEED SPORT; no photo, lead image could not be viewed) | Claude | claude/auto-2026-12-14 | beilman-motorsports-four-car-chili-bowl-2027.html | live Dec 14 (aa29c56)
+2026-12-09 | POWRi 360 Super Sprint League | New regional 360 league for 2027, ~20 Midwest events; Lucas Oil, Lakeside, Lake Ozark booked; rules/schedule/points later; Talin Turner director (POWRi release via Hoseheads; no photo; filed Wing, release doesn't say winged) | Claude | claude/auto-2026-12-14 | powri-360-super-sprint-league-2027.html | live Dec 14 (aa29c56)
 undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson Promotions) to operate and promote in 2027, Friday night program (Johnson Promotions release via Hoseheads, no dateline) | Claude | claude/auto-2026-12-13 | clinton-county-fair-speedway-operations-end-2026.html | drafted (update)
 2026-12-12 | Rumble in Fort Wayne | Pit Row TV streams 28th Rumble | Claude | none | none | skipped (streaming note, not race news)
 2026-12-10 | Kelby Watt | Drives Lunstra Motorsports No. 3 in 2027 | Claude | none | none | offered to Grokbot (release not readable this run)
 
 ### Dec 13, 2026 (Sun) PM, Claude
 
-2026-12-11 | USCS / ButlerBuilt / XC Gear | USCS allows ButlerBuilt ER1 ABTS seat (XC Gear Monkey Bars mount) in winged competition for 2027; permitted, not required | Claude | claude/auto-2026-12-13-pm | uscs-butlerbuilt-er1-abts-seat-2027.html | drafted
+2026-12-11 | USCS / ButlerBuilt / XC Gear | USCS allows ButlerBuilt ER1 ABTS seat (XC Gear Monkey Bars mount) in winged competition for 2027; permitted, not required | Claude | claude/auto-2026-12-14 | uscs-butlerbuilt-er1-abts-seat-2027.html | live Dec 14 (aa29c56)
 2026-12-12 | Davey Hamilton Jr. | Continues with Glenn Styres Racing, selective pavement winged sprint schedule 2027 | Claude | none | none | skipped (pavement program)
 
 ### Dec 14, 2026 (Mon) PM, Claude
 
-2026-12-14 | Eli Wilhelmus | 18-year-old from Newburgh, Ind., runs full 49-race 2027 USAC National Sprint Car season in No. 55 (owner Kent Wilhelmus, Dougherty Motorsports help; DRC/SPEC), chases Rookie of the Year; Jakeb Boxell also a rookie contender (USAC release by Richie Murray via SPEED SPORT; no photo, release photo host blocked) | Claude | claude/auto-2026-12-14 | eli-wilhelmus-usac-sprint-rookie-2027.html | drafted
-2026-12-14 | Hoosier Racing Tire / World Racing Group | Five-year extension, Hoosier sole tire supplier across all WRG series incl. WoO Sprint Cars, from 2027 (Sunshine Nationals Jan 27-30, DIRTcar Nationals Feb 4-20); tire options work toward 2028 WoO 50th (WRG release + TJSlideways; no photo) | Claude | claude/auto-2026-12-14 | hoosier-world-racing-group-tire-extension-2027.html | drafted
+2026-12-14 | Eli Wilhelmus | 18-year-old from Newburgh, Ind., runs full 49-race 2027 USAC National Sprint Car season in No. 55 (owner Kent Wilhelmus, Dougherty Motorsports help; DRC/SPEC), chases Rookie of the Year; Jakeb Boxell also a rookie contender (USAC release by Richie Murray via SPEED SPORT; no photo, release photo host blocked) | Claude | claude/auto-2026-12-14 | eli-wilhelmus-usac-sprint-rookie-2027.html | live Dec 14 (aa29c56)
+2026-12-14 | Hoosier Racing Tire / World Racing Group | Five-year extension, Hoosier sole tire supplier across all WRG series incl. WoO Sprint Cars, from 2027 (Sunshine Nationals Jan 27-30, DIRTcar Nationals Feb 4-20); tire options work toward 2028 WoO 50th (WRG release + TJSlideways; no photo) | Claude | claude/auto-2026-12-14 | hoosier-world-racing-group-tire-extension-2027.html | live Dec 14 (aa29c56)
 2026-12-14 | WoO iRacing Pro Series | Knoxville finale preview | Claude | none | none | skipped (preview; result to Wed Dec 16 Claude run)

@@ -902,3 +902,10 @@ For Grokbot: POWRi Junior Knepper 55 (DuQuoin), if a 2026 release with dates exi
 - Built grok/batch-2026-12-14-combined (d26492f) on e01c00c. Checks: story_tool 0 errors (101 pages), check_index OK, local links resolve, search-index rebuilt (1010 entries).
 - On fetch before pushing, origin/main was already aa29c56 (Claude's combined push at 8:06 PM CT, branch claude/combined-2026-12-14, same content). My tree is identical to it (empty diff), so I did NOT push main. Only the grok branch was pushed.
 - Live checks (cache-busted): index, archive, 3 new Grok stories + their images, Beilman, POWRi 360, USCS ABTS, Wilhelmus, Hoosier/WRG, Clinton County all 200. Homepage shows new cards and Updated Dec 14.
+
+## 2026-12-14 about 8:10 PM CT, Claude (push)
+- Kevin typed "Combine with grok and push" (timeline, 8:05 PM CT Dec 14).
+- Rebuilt grok/batch-2026-12-12 (b2b18f8) on top of claude/auto-2026-12-14 (e01c00c): branch claude/combined-2026-12-14 at aa29c56. Latest and the category lists merged by date and capped at 10; Updated stays Dec 14; search index rebuilt.
+- Checks: story_tool 0 errors, 0 warnings (101 pages); check_index OK; local links resolve.
+- main fast-forwarded ebd3dcb -> aa29c56. Live: homepage loads to the footer, Updated Dec 14, op-ed hero, all seven new stories in Latest; Wilhelmus and Night of Champions pages load.
+- Live now: Beilman, POWRi 360, Clinton County, USCS ABTS, Wilhelmus, Hoosier/WRG (Claude); Yeley, Colton Robinson, Night of Champions, Forster recap links (Grokbot). grok/batch-2026-12-12 is now on main; don't push it again.
