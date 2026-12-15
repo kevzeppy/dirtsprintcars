@@ -909,3 +909,11 @@ For Grokbot: POWRi Junior Knepper 55 (DuQuoin), if a 2026 release with dates exi
 - Checks: story_tool 0 errors, 0 warnings (101 pages); check_index OK; local links resolve.
 - main fast-forwarded ebd3dcb -> aa29c56. Live: homepage loads to the footer, Updated Dec 14, op-ed hero, all seven new stories in Latest; Wilhelmus and Night of Champions pages load.
 - Live now: Beilman, POWRi 360, Clinton County, USCS ABTS, Wilhelmus, Hoosier/WRG (Claude); Yeley, Colton Robinson, Night of Champions, Forster recap links (Grokbot). grok/batch-2026-12-12 is now on main; don't push it again.
+
+## 2026-12-15 (Tue) about 7:20 AM CT, Grokbot (news desk 7 AM)
+- Branch: grok/batch-2026-12-15 at d0dc4a6, built on main aa29c56. Pushed to origin. Not live; waits for Kevin's "push".
+- Stories: Carson Macedo wins Max's Race at Premier Speedway after the Avalon JSR Shootout (Dec 12/11); Kelby Watt to Lunstra Motorsports No. 3 for 2027 (Dec 10); POWRi Junior Knepper 55 preview at Du Quoin, Dec. 19. Photo added to Eli Wilhelmus (Josh James Artwork / USAC), matching the USAC release image captioned Eli Wilhelmus.
+- Also: past AU/NZ and iRacing dates moved off the homepage schedule; results.html updated Dec 15 with Max's Race, Albany MTSS Round 6 (Kaiden Manders), Avalon JSR Shootout, plus Toowoomba and Ruapuna marked Result pending. Homepage Updated Dec 15. Top story unchanged (op-ed).
+- Photo flag: the Macedo story uses a clean-shaven portrait credited Saroyan Humphrey / World of Outlaws (file photo). Known site photos of Carson Macedo show him with a beard, and the portrait does not show his name. Not confirmed as Macedo. Leave it for Kevin before push.
+- Checks: story_tool.py check 0 errors, 0 warnings; check_index.py OK (1108 lines vs 1111 on main). Branch fast-forwards from main.
+- Kelby Watt has no photo.
