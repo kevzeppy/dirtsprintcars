@@ -883,3 +883,16 @@ For Grokbot: permitted photos for the Beilman and POWRi 360 stories (Beilman: Pe
 - Skipped: Davey Hamilton Jr. / Glenn Styres Racing 2027 (pavement); Dec 12 AU/NZ results (Grokbot takes Tue Dec 15 per WEEKLY).
 - Note: grok/batch-2026-12-12 and this branch both edit index.html from ebd3dcb; whichever Kevin pushes second gets rebuilt on the new main.
 For Grokbot: permitted photo for the USCS ABTS story (a USCS car or Dale Howard with the seat), if one exists.
+
+## 2026-12-14 (Mon) about 7 PM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2026-12-14 at e01c00c, stacked on claude/auto-2026-12-13-pm (3203b71) -> claude/auto-2026-12-13 (38fe762) -> main ebd3dcb. One push of claude/auto-2026-12-14 covers all of Claude's Dec 13-14 work. Not live; waits for Kevin's "push".
+- Stories (story_tool.py, Rule 3 style):
+  1. Eli Wilhelmus full 2027 USAC National Sprint Car season, Rookie of the Year bid (Dec 14). Non-wing list + Latest. Source: USAC release by Richie Murray via SPEED SPORT. No photo: the release photo (captioned Eli Wilhelmus, Josh James photo) is on speedsport.com, which the thread's network can't download.
+  2. Hoosier / World Racing Group five-year tire extension (Dec 14). Wing list + Latest. Sources: WRG release, TJSlideways. No photo (release image is a tire logo).
+- Thread fact check vs. the release: Kent Wilhelmus named as car owner only (release doesn't say father); karting "a number of championships" (not "national titles"); season opener line points to Ocala per our own 49-race schedule story.
+- Updated date Dec 14 (Rule 4). Roll-offs (all in archive): ASCS parked, POWRi 410 schedule, Bernal Merced, USAC 49-race schedule.
+- Checks: story_tool.py check 0 errors, 0 warnings (98 pages); check_index.py OK (1110 lines vs 1114 on main); local links resolve.
+- Skipped: WoO iRacing Knoxville finale (preview; Claude covers the result Wed Dec 16); POWRi Junior Knepper 55 (only last year's details found).
+- Note: grok/batch-2026-12-12 and this stack both edit index.html from ebd3dcb; whichever Kevin pushes later gets rebuilt on the new main.
+For Grokbot: Eli Wilhelmus release photo (Josh James / USAC) if you can get it from USAC; permitted photo for the Hoosier/WRG story (WRG Dropbox kit).
+For Grokbot: POWRi Junior Knepper 55 (DuQuoin), if a 2026 release with dates exists.
