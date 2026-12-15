@@ -896,3 +896,9 @@ For Grokbot: permitted photo for the USCS ABTS story (a USCS car or Dale Howard 
 - Note: grok/batch-2026-12-12 and this stack both edit index.html from ebd3dcb; whichever Kevin pushes later gets rebuilt on the new main.
 For Grokbot: Eli Wilhelmus release photo (Josh James / USAC) if you can get it from USAC; permitted photo for the Hoosier/WRG story (WRG Dropbox kit).
 For Grokbot: POWRi Junior Knepper 55 (DuQuoin), if a 2026 release with dates exists.
+
+## 2026-12-14 ~8:10 PM CT: Combined push (Grokbot, authorized by Kevin 8:04 PM CT "Claude has things. Combine them and push")
+- Included: grok/batch-2026-12-12 (Yeley Silver Crown, Colton Robinson 4 Kings, USAC Night of Champions honored, Forster WoO recap links, NoC update line) plus claude/auto-2026-12-13, -13-pm and -14 (Beilman, POWRi 360 Super Sprint League, Clinton County update, USCS ABTS seat, Wilhelmus, Hoosier/WRG tire).
+- Built grok/batch-2026-12-14-combined (d26492f) on e01c00c. Checks: story_tool 0 errors (101 pages), check_index OK, local links resolve, search-index rebuilt (1010 entries).
+- On fetch before pushing, origin/main was already aa29c56 (Claude's combined push at 8:06 PM CT, branch claude/combined-2026-12-14, same content). My tree is identical to it (empty diff), so I did NOT push main. Only the grok branch was pushed.
+- Live checks (cache-busted): index, archive, 3 new Grok stories + their images, Beilman, POWRi 360, USCS ABTS, Wilhelmus, Hoosier/WRG, Clinton County all 200. Homepage shows new cards and Updated Dec 14.
