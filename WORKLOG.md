@@ -917,3 +917,6 @@ For Grokbot: POWRi Junior Knepper 55 (DuQuoin), if a 2026 release with dates exi
 - Photo flag: the Macedo story uses a clean-shaven portrait credited Saroyan Humphrey / World of Outlaws (file photo). Known site photos of Carson Macedo show him with a beard, and the portrait does not show his name. Not confirmed as Macedo. Leave it for Kevin before push.
 - Checks: story_tool.py check 0 errors, 0 warnings; check_index.py OK (1108 lines vs 1111 on main). Branch fast-forwards from main.
 - Kelby Watt has no photo.
+
+## 2026-12-15 about 6:35 PM CT, Kevin
+- Kevin confirmed the portrait on the Carson Macedo Max's Race story (grok/batch-2026-12-15, d0dc4a6) is Carson Macedo. Keep it, credited Saroyan Humphrey / World of Outlaws (file photo). Batch still waits for Kevin's "push".
