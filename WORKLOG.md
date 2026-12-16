@@ -925,3 +925,13 @@ For Grokbot: POWRi Junior Knepper 55 (DuQuoin), if a 2026 release with dates exi
 - Kevin typed "Push" at 6:35 PM CT. main fast-forwarded aa29c56 -> d0dc4a6 (grok/batch-2026-12-15): Macedo Max's Race / Avalon, Kelby Watt Lunstra No. 3, POWRi Junior Knepper 55 preview, Wilhelmus USAC photo, schedule/results cleanup. Homepage Updated Dec 15.
 - Kevin confirmed the Macedo portrait is Carson Macedo (6:35 PM CT).
 - Live checks: homepage, archive, results, the three new stories, Wilhelmus, and the three images all 200. Homepage shows Updated Dec 15 and the new cards.
+
+## 2026-12-15 about 6:55 PM CT, Grokbot (social schedule)
+- Kevin approved these times at 6:52 PM CT ("Yes, schedule those times"). He did not include Colton Robinson, so Robinson / 4 Kings stays held. Kelby Watt was not scheduled (no photo).
+- Scheduled on X and Facebook, automatic publishing:
+  - Tue Dec 15, 8:00 PM CT: Night of Champions (existing drafts)
+  - Wed Dec 16, 11:00 AM CT: J.J. Yeley (existing drafts). X text now starts "Back on Dec. 12".
+  - Wed Dec 16, 3:00 PM CT: Carson Macedo Max's Race (new posts, story photo)
+  - Wed Dec 16, 7:00 PM CT: Eli Wilhelmus (new posts, story photo)
+  - Thu Dec 17, 12:00 PM CT: POWRi Junior Knepper 55 preview (new posts, story graphic)
+- Already scheduled separately: Rumble in Fort Wayne tonight 7:00 PM CT; This Day in History at 9:00 AM CT Dec 16, 17 and 18.
