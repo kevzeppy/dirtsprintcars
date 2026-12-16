@@ -935,3 +935,11 @@ For Grokbot: POWRi Junior Knepper 55 (DuQuoin), if a 2026 release with dates exi
   - Wed Dec 16, 7:00 PM CT: Eli Wilhelmus (new posts, story photo)
   - Thu Dec 17, 12:00 PM CT: POWRi Junior Knepper 55 preview (new posts, story graphic)
 - Already scheduled separately: Rumble in Fort Wayne tonight 7:00 PM CT; This Day in History at 9:00 AM CT Dec 16, 17 and 18.
+
+## 2026-12-15 (Tue) about 7:05 PM CT, Grokbot (news desk 7 PM)
+- Today's batch (grok/batch-2026-12-15, 3 stories) is already live (Kevin's push 6:35 PM CT). No new story drafted this run; no new branch.
+- Scan: USAC, DIRTcar/WoO, SCU headlines. Briscoe/Earnhardt CJB team, KTJ Triple Crown, Ballou/Hogue already covered. Christian Bruno to John Westbrook (SCU Nov 25) is old.
+- Lead not drafted (sources thin for a 3-paragraph story, no permitted photo, and the SCU column is paywalled so the "makes a change" detail, i.e. who is leaving the car, is unverified):
+For Claude: Dylan Bloomfield full-time in Pacific Highway Rentals No. 36 sprint car for 2027 | announced Dec 11, 2026 | Bloomfield on X (x.com/Dylanb_racing/status/2131456480813678722); Sprint Car Unlimited / Joseph Terrell column Dec 15 (paywalled); Master Gassers on X Dec 15 says car was formerly No. 92, West Coast. Needs the team's release or the SCU text before writing.
+For Claude: Max Guilford returns to the U.S. full-time with Kiwi Motorsports for 2027 | announced weekend of Dec 12-14 | Master Gassers on X Dec 15 only; needs a team or driver source.
+
