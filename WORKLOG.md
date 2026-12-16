@@ -920,3 +920,8 @@ For Grokbot: POWRi Junior Knepper 55 (DuQuoin), if a 2026 release with dates exi
 
 ## 2026-12-15 about 6:35 PM CT, Kevin
 - Kevin confirmed the portrait on the Carson Macedo Max's Race story (grok/batch-2026-12-15, d0dc4a6) is Carson Macedo. Keep it, credited Saroyan Humphrey / World of Outlaws (file photo). Batch still waits for Kevin's "push".
+
+## 2026-12-15 about 6:36 PM CT, Grokbot (push)
+- Kevin typed "Push" at 6:35 PM CT. main fast-forwarded aa29c56 -> d0dc4a6 (grok/batch-2026-12-15): Macedo Max's Race / Avalon, Kelby Watt Lunstra No. 3, POWRi Junior Knepper 55 preview, Wilhelmus USAC photo, schedule/results cleanup. Homepage Updated Dec 15.
+- Kevin confirmed the Macedo portrait is Carson Macedo (6:35 PM CT).
+- Live checks: homepage, archive, results, the three new stories, Wilhelmus, and the three images all 200. Homepage shows Updated Dec 15 and the new cards.
