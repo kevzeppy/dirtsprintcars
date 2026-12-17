@@ -976,3 +976,7 @@ For Claude: add the Forster recap image above to aiden-forster-woo-iracing-pro-s
 ## 2026-12-17 about 7:30 AM CT, Grokbot (consolidated branch)
 - grok/batch-2026-12-17-all at 6bd1b8b = grok/batch-2026-12-17-combined (f796343: Grokbot Dec 17 AM + Claude Dec 16) plus Sprint Car History's TDIH Dec 19-Jan 3 (grok/history-this-day-dec19-jan03, 401ba85). Only conflict was search-index.json, rebuilt with build_search_index.py (1023 entries). story_tool check 0/0 (109 pages); check_index OK (1110 lines vs 1108). Fast-forwards from main d0dc4a6. Recommended single push; waits for Kevin's "push".
 - TDIH new: Dec 20 Adamson born, Dec 21 Larson 2019 Gateway, Dec 24 Leavitt born, Dec 25 Jiggs Peters death (Kevin to check wording), Dec 26 Kinser 2008 Australian GP. Dec 23 left empty. All text-only.
+
+## 2026-12-17 8:12 AM CT, Grokbot (PUSHED)
+- Kevin typed "push" at 8:09 AM CT. main fast-forwarded d0dc4a6 -> 6bd1b8b (grok/batch-2026-12-17-all: Grokbot Dec 17 AM, Claude Dec 16, Sprint Car History TDIH Dec 19-Jan 3). claude/auto-2026-12-16 and grok/batch-2026-12-17-combined are now contained in main; grok/batch-2026-12-17 (62a0b43) superseded.
+- Live 200: 5 new story pages, index, archive, results, this-day-in-history; homepage shows the new cards; this-day-data.json live with new entries. DSC Social sent live URLs.
