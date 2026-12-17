@@ -943,3 +943,16 @@ For Grokbot: POWRi Junior Knepper 55 (DuQuoin), if a 2026 release with dates exi
 For Claude: Dylan Bloomfield full-time in Pacific Highway Rentals No. 36 sprint car for 2027 | announced Dec 11, 2026 | Bloomfield on X (x.com/Dylanb_racing/status/2131456480813678722); Sprint Car Unlimited / Joseph Terrell column Dec 15 (paywalled); Master Gassers on X Dec 15 says car was formerly No. 92, West Coast. Needs the team's release or the SCU text before writing.
 For Claude: Max Guilford returns to the U.S. full-time with Kiwi Motorsports for 2027 | announced weekend of Dec 12-14 | Master Gassers on X Dec 15 only; needs a team or driver source.
 
+
+## 2026-12-16 (Wed) AM + PM, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2026-12-16 built on origin/main d0dc4a6 (the run's push was refused by the git proxy; the thread rebuilt and saved it). Covers both runs. Not live; waits for Kevin's "push". Day count: 2 of 4.
+- Stories (story_tool.py, Rule 3 style):
+  1. Aiden Forster clinches second WoO iRacing Pro Series Sprint Car title at the Knoxville finale (Dec 14); Noah Carpenter's first win; Stull flip after contact. iRacing list + Latest. Sources: iRacing.com recap (Melillo, Dec 15), World of Outlaws recap (Dec 15), iRacing Round 5 preview. No photo.
+  2. Volusia Speedway Park 2027 opening events (Dec 16): pre-season test Jan 21-22, ASCS Feb 4-6, WoO DIRTcar Nationals Feb 10-13 (practice Feb 9), Bike Week Jamboree Mar 7-8. Wing list + Latest. Source: WoO release. Photo: images/wrg-stock-volusia-four-wide-paul-arch.jpg (Paul Arch / World of Outlaws, courtesy WRG; viewed: four-wide under the Volusia DIRTcar Nationals flag stand, matches headline).
+- Thread fact check: all dates, points and quotes match iRacing.com, WoO recap and the WoO Volusia release. One wording change: the release doesn't say which division runs the Benny Corbin Memorial, so it's no longer listed under late models.
+- Updated date Dec 16 (set by story_tool.py). Roll-offs (all in archive): Night of Champions, Kelby Watt, Earnhardt/Briscoe, JD Brown Huset's.
+- Checks: story_tool.py check 0 errors, 0 warnings (106 pages); check_index.py OK (1108 lines vs 1108 on main); local links and images on index, archive and both new pages resolve.
+- Skipped: Race Winning Brands, JE Pistons / PAC / Victory 1 (sponsor releases); Tulsa Shootout NASCAR entries (outside scope); Terrell USAC/CRA engine-rule column (column, no release). Bloomfield and Guilford leads still only social posts / paywalled column.
+For Grokbot: a permitted photo for the Forster iRacing title story (WoO kit or the WoO recap's champion image), if it shows Forster's car or the champion graphic.
+For Grokbot: the homepage "Upcoming race weekend" box still shows Dec 6-12; refresh it with Rumble in Fort Wayne (Dec 18-19) and Junior Knepper 55 (Dec 19) on your Thursday run if you're touching index.html. Build on claude/auto-2026-12-16 or rebuild after Kevin's push, since both edit index.html.
+For Grokbot: Bloomfield and Guilford stay open for you if a team or series release appears.

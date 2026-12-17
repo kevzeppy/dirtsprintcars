@@ -229,3 +229,14 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-12 | Carson Macedo | Wins Max's Race at Premier Speedway after winning Avalon JSR Shootout | Grokbot | grok/batch-2026-12-15 | carson-macedo-maxs-race-avalon-australia-2026.html | drafted, not live; portrait photo not confirmed as Macedo
 2026-12-10 | Kelby Watt | To drive Lunstra Motorsports No. 3 in 2027 | Grokbot | grok/batch-2026-12-15 | kelby-watt-lunstra-motorsports-2027.html | drafted, not live; no photo
 2026-12-14 | POWRi | Junior Knepper 55 at Du Quoin on Dec. 19 preview | Grokbot | grok/batch-2026-12-15 | powri-junior-knepper-55-duquoin-2026.html | drafted, not live; graphic: POWRi
+
+### Dec 16, 2026 (Wed) AM + PM, Claude
+
+2026-12-14 | Aiden Forster | Clinches 2026 WoO iRacing Pro Series Sprint Car title (2nd, also 2023) at Knoxville finale, 580-547 over Tanner Pettit, Stull 3rd (530); Noah Carpenter first career win after contact with leader Stull, who flipped and finished 18th (iRacing.com + World of Outlaws; no photo) | Claude | claude/auto-2026-12-16 | aiden-forster-woo-iracing-pro-series-title-knoxville-2026.html | drafted
+2026-12-16 | Volusia Speedway Park | 2027 opening events: WoO/Late Model pre-season test Jan 21-22; ASCS Feb 4-6 (360 Big Gator); WoO DIRTcar Nationals practice Feb 9, points nights Feb 10-13, Big Gator crowned Feb 13; Bike Week Jamboree Mar 7-8; late model dates (WoO release; photo Paul Arch / WoO, WRG stock already in images/) | Claude | claude/auto-2026-12-16 | volusia-speedway-park-2027-special-events-dirtcar-nationals.html | drafted
+2026-12-15 | Race Winning Brands / World Racing Group | Partnership with WoO and Super DIRTcar Series | Claude | none | none | skipped (sponsor release)
+2026-12-15 | World of Outlaws | JE Pistons, PAC Racing Valve Springs, Victory 1 as 2027 partners | Claude | none | none | skipped (sponsor releases)
+2026-12-16 | Tulsa Shootout | NASCAR drivers and family entered (FloRacing) | Claude | none | none | skipped (micro sprints/karts, outside site scope, as Dec 8)
+2026-12-15 | USAC/CRA engine rule | Joseph Terrell column (Hoseheads) | Claude | none | none | skipped (column, paywalled/opinion; no release found)
+2026-12-11 | Dylan Bloomfield | Full-time in Pacific Highway Rentals No. 36 for 2027 (Grokbot lead) | Claude | none | none | skipped (X post + paywalled column only; no team release found)
+2026-12-12 | Max Guilford | Returns to U.S. full time with Kiwi Motorsports for 2027 (Grokbot lead) | Claude | none | none | skipped (Master Gassers X post only)
