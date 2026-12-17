@@ -1114,11 +1114,9 @@
     "category": "milestone",
     "birthdays": [],
     "source2": "https://speedsport.com/sprints-midgets/nine-sprint-car-hall-of-fame-inductees-announced/",
-    "verified_notes": "sprintcarhof.com release dated Dec 19, 2025; Speed Sport Dec 19, 2025 ('announced Friday'); TJSlideways repost Dec 20",
-    "verification": "single-source",
-    "verification_sources": [
-      "https://www.sprintcarhof.com/Article/799/nine-inductees-announced-as-class-of-2026-for-national-sprint-car-hall-of-fame.aspx"
-    ]
+    "verified_notes": "Announcement date Friday, Dec. 19, 2025, nine inductees and the May 30, 2026 induction ceremony in Knoxville, Iowa agreed by the National Sprint Car Hall of Fame release (datelined Knoxville, IA, December 19, 2025) and Speed Sport (December 19, 2025, 'announced Friday'). Names Jimmy Carr, Steve Chassey, Bob Gregg, Eloy Gutierrez, Allan Holland, Ed Iskenderian, Jerry McClung, Jerry Stone and Bob Westphal agreed by both. Speed Sport adds the venue, the Dyer-Hudson building on the Marion County Fairgrounds. Verification upgraded from single-source to dual-source on Dec. 17, 2026: the entry already cited Speed Sport as source2, but verification_sources listed only the Hall of Fame. Caveat: Speed Sport's story uses the Hall of Fame release text for the inductee bios, so treat the pair as the announcing body plus one independent outlet.",
+    "verification": "dual-source",
+    "verification_sources": ["National Sprint Car Hall of Fame release, 'Nine Inductees Announced as Class of 2026' (Dec. 19, 2025)", "Speed Sport, 'Nine Sprint Car Hall Of Fame Inductees Announced' (Dec. 19, 2025)"]
   },
   {
     "date": "2025-12-22",
@@ -1128,14 +1126,12 @@
     "track": "Charlotte Coliseum (Charlotte, NC)",
     "result": "Jim Hettinger wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1991-01",
-    "source2": "https://www.thethirdturn.com/wiki/1991_USAC_Copenhagen/Skoal_National_Midget_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/dec_22.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Dec. 22, 1990 date, Charlotte Coliseum in Charlotte, N.C., USAC National Midget feature (season opener of the 1991 season) and Jim Hettinger win confirmed by The Third Turn (USAC National Midget:1991-01), Wheels of Speed Dec. 22 page and the USAC Media indoor feature winners list (FloRacing, March 3, 2020). Top five Hettinger-Duane Sandy-Mike Streicher-Ken Schrader-Russ Gamester agreed by The Third Turn and Wheels of Speed. Left out: 50 laps (The Third Turn only).",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Dec. 22 page", "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)"]
   },
   {
     "date": "2025-12-27",
@@ -1145,14 +1141,12 @@
     "track": "Saugus Speedway (Saugus, CA)",
     "result": "Davey Moses wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1959-62",
-    "source2": "https://www.thethirdturn.com/wiki/1959_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/dec_27.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Dec. 27, 1959 date, Saugus Speedway (Bonelli Stadium) in Saugus, Calif., USAC National Midget 100-lap feature and Davey Moses win confirmed by The Third Turn (USAC National Midget:1959-62), Wheels of Speed Dec. 27 page and the USAC Media 1959 midget season review. Top five Moses-Johnnie Parsons-Cliff Spalding-Rodger Ward-Tommy Copp agreed by all three. A separate USAC indoor race the same day at Fort Wayne (Dale Swaim) is not this entry. Left out: 'After the race Johnnie Parsons retired' (Wheels of Speed only).",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Dec. 27 page", "USAC Media, '1959 USAC Midget Review: A Little Bit of Hartley Soul' (race results, Dec. 27, 1959, Bonelli Stadium)"]
   },
   {
     "date": "2025-12-28",
@@ -1162,14 +1156,12 @@
     "track": "Ascot Park (Gardena, CA)",
     "result": "George Amick wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1958-53",
-    "source2": "https://www.thethirdturn.com/wiki/1958_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/dec_28.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Dec. 28, 1958 date, Ascot (Ascot Stadium/Ascot Park) in Gardena, Calif., USAC National Midget 100-lap feature and George Amick win confirmed by The Third Turn (USAC National Midget:1958-53), Wheels of Speed Dec. 28 page and the USAC Media 1958 midget season review. Left out as not needed: top five Amick-Billy Cantrell-Johnnie Parsons-Don Horvath-Johnny Baldwin (The Third Turn and USAC Media).",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Dec. 28 page", "USAC Media, '1958 USAC Midget Review: Shorty Grabs the Trifecta' (race results, Dec. 28, 1958, Ascot Stadium)"]
   },
   {
     "date": "2025-12-29",
@@ -1179,14 +1171,12 @@
     "track": "Saugus Speedway (Saugus, CA)",
     "result": "Shorty Templeman wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1957-65",
-    "source2": "https://www.thethirdturn.com/wiki/1957_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/dec_29.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Dec. 29, 1957 date, Saugus Speedway (Bonelli Stadium) in Saugus, Calif., USAC National Midget 100-lap feature and Shorty Templeman win confirmed by The Third Turn (USAC National Midget:1957-65), Wheels of Speed Dec. 29 page and the USAC Media 1957 midget season review. Top five Templeman-George Amick-Rodger Ward-Johnnie Tolan-Bill Cheesbourg agreed by all three. Conflict left out: 6th and 7th, where Wheels of Speed lists Billy Garrett then Johnny Boyd, while The Third Turn and USAC Media list Johnny Boyd then Billy Garrett.",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Dec. 29 page", "USAC Media, '1957 USAC Midget Review: Templeman Backs It Up With a Hat Trick' (race results, Dec. 29, 1957, Bonelli Stadium)"]
   },
   {
     "date": "2025-12-30",
@@ -1196,14 +1186,12 @@
     "track": "Saugus Speedway (Saugus, CA)",
     "result": "Johnnie Tolan wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1956-57",
-    "source2": "https://www.thethirdturn.com/wiki/1956_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/dec_30.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Dec. 30, 1956 date, Saugus Speedway (Bonelli Stadium) in Saugus, Calif., USAC National Midget 100-lap feature and Johnnie Tolan win confirmed by The Third Turn (USAC National Midget:1956-57), Wheels of Speed Dec. 30 page and the USAC Media 1956 midget season review. Left out as not needed: top five Tolan-Len Sutton-Troy Ruttman-Jack Jordan-Danny Oakes (The Third Turn and USAC Media).",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Dec. 30 page", "USAC Media, '1956 USAC Midget Review: Templeman Tops Inaugural Season' (race results, Dec. 30, 1956, Bonelli Stadium)"]
   },
   {
     "date": "2025-12-31",
@@ -1213,14 +1201,12 @@
     "track": "Ascot Park (Gardena, CA)",
     "result": "Parnelli Jones wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1961-58",
-    "source2": "https://www.thethirdturn.com/wiki/1961_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.usacracing.com/news/1961-usac-midget-review-no-kinks-for-davies-he-does-it-again",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Dec. 31, 1961 date, Ascot Park (Ascot Stadium) in Gardena, Calif., USAC National Midget season finale and Parnelli Jones win confirmed by The Third Turn (USAC National Midget:1961-58) and the USAC Media 1961 midget season review, which says Jones won 'during the season finale on New Year's Eve at Ascot Park in Gardena, Calif.' and lists the Dec. 31, 1961 Ascot Stadium result. Wheels of Speed Dec. 31 page does not list this race. Top five Jones-A.J. Foyt-Shorty Templeman-Lloyd Corbin-Allen Heath agreed by The Third Turn and USAC Media. Left out: 40 laps (both list it, but not needed).",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "dual-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "USAC Media, '1961 USAC Midget Review: No Kinks for Davies, He Does It Again' (race results, Dec. 31, 1961, Ascot Stadium)"]
   },
   {
     "date": "2026-01-01",
@@ -1230,14 +1216,12 @@
     "track": "Cincinnati Gardens (Cincinnati, OH)",
     "result": "Henry Pens wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_Midget:1965-01",
-    "source2": "https://www.thethirdturn.com/wiki/1965_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/jan_1.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Jan. 1, 1965 date, Cincinnati Gardens in Cincinnati, Ohio, USAC National Midget feature and Henry Pens win confirmed by The Third Turn (USAC Midget:1965-01), Wheels of Speed Jan. 1 page, the USAC Media indoor feature winners list (FloRacing, March 3, 2020) and the USAC Media 1965 midget season review. 50 laps listed by Wheels of Speed and USAC Media. Top five Pens-Bob McLean-Les Scott-Bud Tingelstad-Mel Kenyon agreed by The Third Turn and USAC Media.",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Jan. 1 page", "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)", "USAC Media, '1965 USAC Midget Review: McGreevy Wins One for Mel' (race results, Jan. 1, 1965, Cincinnati Gardens)"]
   },
   {
     "date": "2026-01-02",
@@ -1247,14 +1231,12 @@
     "track": "Memorial Coliseum (Fort Wayne, IN)",
     "result": "Billy Engelhart wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1977-01",
-    "source2": "https://www.thethirdturn.com/wiki/1977_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/jan_2.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Jan. 2, 1977 date, Memorial Coliseum in Fort Wayne, Ind., USAC National Midget 75-lap feature and Billy Engelhart win confirmed by The Third Turn (USAC National Midget:1977-01), Wheels of Speed Jan. 2 page (spelled 'Bill Engelhart') and the USAC Media indoor feature winners list (FloRacing, March 3, 2020). Left out as not needed: 2nd Gary Bettenhausen (The Third Turn only in the sources checked).",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Jan. 2 page", "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)"]
   },
   {
     "date": "2026-01-03",
@@ -1264,14 +1246,12 @@
     "track": "Memorial Coliseum (Fort Wayne, IN)",
     "result": "Dick Pole wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1982-01",
-    "source2": "https://www.thethirdturn.com/wiki/1982_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/jan_3.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Jan. 3, 1982 date, Memorial Coliseum in Fort Wayne, Ind., USAC National Midget 75-lap feature and Dick Pole win confirmed by The Third Turn (USAC National Midget:1982-01), Wheels of Speed Jan. 3 page and the USAC Media indoor feature winners list (FloRacing, March 3, 2020).",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Jan. 3 page", "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)"]
   },
   {
     "date": "2026-01-04",
@@ -13779,5 +13759,80 @@
       "Wheels of Speed Dec. 18 page",
       "motorsport.com, 'IRL: CHAMPCAR/CART: Stan Fox killed in New Zealand' (Dec. 19, 2000)"
     ]
+  },
+  {
+    "date": "2025-12-20",
+    "historical_year": 1933,
+    "headline": "Bobbie Adamson born",
+    "series": "Sprint Car",
+    "track": "Zanesville, OH",
+    "result": "Born; two-time Williams Grove National Open winner (1967, 1968); National Sprint Car Hall of Fame 2010",
+    "source_url": "https://www.alumniclass.com/zanesville-high-school-blue-devils-oh/in-memory-view/?p=145890",
+    "source2": "https://thethirdturn.com/wiki/Bobbie_Adamson",
+    "category": "milestone",
+    "verified_notes": "Birth date Dec. 20, 1933 agreed by the Adamson obituary (AlumniClass reprint of the family obituary; died April 11, 2020, age 86) and The Third Turn driver page. Born in Zanesville, Ohio (obituary); The Third Turn spells the hometown 'Zaneville', treated as a misspelling. Two Williams Grove National Open wins, 1967 and 1968: obituary ('two-time winner of the Williams Grove National Open') plus the archive's own Oct. 29, 1967 and Oct. 27, 1968 National Open entries (The Third Turn event table and TJSlideways winners list). National Sprint Car Hall of Fame 2010 confirmed by the sprintcarhof.com inductee list (2010 class), The Third Turn and the Pittsburgh Post-Gazette (June 11, 2010, inducted June 5). Left out: Williams Grove and Selinsgrove track championships, Ascot 100 win and Florida IMCA Winter Nationals title (obituary only).",
+    "birthdays": ["Bobbie Adamson (1933-2020)"],
+    "verification": "multi-source",
+    "verification_sources": ["Adamson family obituary via AlumniClass (born December 20, 1933, Zanesville, Ohio)", "The Third Turn driver page, Bobbie Adamson (December 20, 1933 - April 11, 2020)", "National Sprint Car Hall of Fame inductee list (2010 class)", "Pittsburgh Post-Gazette, 'Sprint Car Hall of Fame inducts retired local driver' (June 11, 2010)", "Williams Grove National Open winners list (The Third Turn / TJSlideways), as used in the Oct. 29 and Oct. 27 archive entries"]
+  },
+  {
+    "date": "2025-12-21",
+    "historical_year": 2019,
+    "headline": "2019 Gateway Dirt Nationals Midget finale",
+    "series": "Midget (Gateway Dirt Nationals)",
+    "track": "The Dome at America's Center (St. Louis, MO)",
+    "result": "Kyle Larson wins the 30-lap finale; Chris Windom second",
+    "source_url": "https://www.nbcsports.com/nascar/news/kyle-larson-roars-to-big-win-in-gateway-dirt-nationals-finals",
+    "source2": "https://www.wheelsofspeed.com/history/dec_21.html",
+    "category": "race-result",
+    "verified_notes": "Saturday, Dec. 21, 2019 finale of the three-night Gateway Dirt Nationals, midget 30-lap feature at The Dome at America's Center in St. Louis, and Kyle Larson win confirmed by NBC Sports (Jerry Bonkowski, Dec. 21, 2019), Wheels of Speed Dec. 21 page and The Third Turn December 21 list. Top five Larson-Chris Windom-Tyler Courtney-Tanner Thorson-Ricky Stenhouse Jr. agreed by NBC Sports, Wheels of Speed and STLRacing. Venue naming: Wheels of Speed says 'St. Louis Super Dome'; NBC Sports and the existing Dec. 1, 2018 entry use The Dome at America's Center. Conflict left out: starting position (NBC Sports says Larson started from the pole; STLRacing results list him starting 5th). Left out: lap Larson retook the lead (NBC Sports only).",
+    "birthdays": [],
+    "verification": "multi-source",
+    "verification_sources": ["NBC Sports, 'Kyle Larson roars to big win in Gateway Dirt Nationals finals' (Dec. 21, 2019)", "Wheels of Speed Dec. 21 page", "The Third Turn December 21 list (Gateway Dirt Nationals - Midgets Division, Kyle Larson, 2019)", "STLRacing results, Gateway Dirt Nationals midget A-feature (Dec. 21, 2019)"]
+  },
+  {
+    "date": "2025-12-24",
+    "historical_year": 1942,
+    "headline": "Eddie Leavitt born",
+    "series": "Sprint Car",
+    "track": "Missouri",
+    "result": "Born; two-time Knoxville Nationals winner (1975, 1976); National Sprint Car Hall of Fame 2001",
+    "source_url": "https://www.legacy.com/us/obituaries/kansascity/name/edward-leavitt-obituary?id=4224607",
+    "source2": "https://www.wheelsofspeed.com/history/dec_24.html",
+    "category": "milestone",
+    "verified_notes": "Birth date Dec. 24, 1942 agreed by the Edward Leavitt obituary (Kansas City Star via Legacy.com; died Jan. 26, 2003), The Third Turn driver page and Wheels of Speed Dec. 24 page. Birthplace conflict: obituary says Fairmount, Mo.; The Third Turn lists Kearney, Mo., so the entry gives only Missouri. Knoxville Nationals wins in 1975 and 1976 confirmed by the Knoxville Raceway past winners list, Wikipedia's Knoxville Nationals page and the Museum of American Speed. National Sprint Car Hall of Fame 2001 confirmed by the sprintcarhof.com inductee list (2001 class), the obituary and Wheels of Speed. Left out: 'two-time National Sprint Car Champion' (obituary and Wheels of Speed, which appears to reuse the obituary text; not independently confirmed) and Knoxville Raceway Hall of Fame (listed, but not needed).",
+    "birthdays": ["Eddie Leavitt (1942-2003)"],
+    "verification": "multi-source",
+    "verification_sources": ["Edward Leavitt obituary, Kansas City Star via Legacy.com (born December 24, 1942)", "The Third Turn driver page, Eddie Leavitt (December 24, 1942 - January 26, 2003)", "Wheels of Speed Dec. 24 page", "Knoxville Raceway past Knoxville Nationals winners list", "Wikipedia, Knoxville Nationals", "Museum of American Speed, Ed Leavitt", "National Sprint Car Hall of Fame inductee list (2001 class)"]
+  },
+  {
+    "date": "2025-12-25",
+    "historical_year": 1993,
+    "headline": "Fred \"Jiggs\" Peters dies at 73",
+    "series": "ARDC Midget",
+    "track": "N/A",
+    "result": "Died on Christmas Day; 1951 American Racing Drivers Club (ARDC) Midget champion; National Midget Auto Racing Hall of Fame",
+    "source_url": "https://www.empamedia.com/halloffameFred%20Jiggs%20Peters.html",
+    "source2": "https://njsportsheroes.com/jiggspetersau.html",
+    "category": "milestone",
+    "verified_notes": "Death date Dec. 25, 1993 agreed by the Eastern Motorsports Press Association Hall of Fame bio (September 28, 1920 - December 25, 1993), NJSportsHeroes ('passed away on Christmas Day in 1993 at the age of 73'), HistoricRacing.com and Wheels of Speed Dec. 25 page (Wheels of Speed text matches HistoricRacing.com, so counted as one). Age 73 from NJSportsHeroes; consistent with the birth date. 1951 ARDC Midget championship agreed by EMPA, NJSportsHeroes, HistoricRacing.com and Wheels of Speed. National Midget Auto Racing Hall of Fame: Wikipedia's National Midget Auto Racing Hall of Fame inductee list includes Fred \"Jiggs\" Peters. Left out: place of death (not stated in sources checked) and ashes spread at Latimore Valley Fairgrounds (HistoricRacing.com and NJSportsHeroes, not needed). DEATH ENTRY: Kevin should check wording before push.",
+    "birthdays": [],
+    "verification": "multi-source",
+    "verification_sources": ["Eastern Motorsports Press Association Hall of Fame, Fred \"Jiggs\" Peters", "NJSportsHeroes, Jiggs Peters", "HistoricRacing.com, Fred Peters (with Wheels of Speed Dec. 25 page, same text)", "Wikipedia, National Midget Auto Racing Hall of Fame inductee list"]
+  },
+  {
+    "date": "2025-12-26",
+    "historical_year": 2008,
+    "headline": "2008 Valvoline Australian Sprintcar Grand Prix",
+    "series": "Australian Sprintcar",
+    "track": "Parramatta City Raceway (Sydney, NSW, Australia)",
+    "result": "Steve Kinser wins the 30-lap feature",
+    "source_url": "https://www.thethirdturn.com/wiki/2008_Valvoline_Australian_Sprintcar_Grand_Prix",
+    "source2": "https://www.wheelsofspeed.com/history/dec_26.html",
+    "category": "race-result",
+    "verified_notes": "Friday, Dec. 26, 2008 (Boxing Day), Parramatta City Raceway in Sydney, Valvoline (Australian) Sprintcar Grand Prix, 30-lap feature and Steve Kinser win confirmed by The Third Turn event page, Wheels of Speed Dec. 26 page and the World of Outlaws PR notes by Tony Veneziano (Inside Track blog, Dec. 29, 2008, 'on Friday'). The Third Turn places the track in Granville, NSW; Wheels of Speed and WoO say Sydney. WoO notes say Kinser led all 30 laps and that it was his first Valvoline Sprintcar Grand Prix win (WoO only, left out). Left out: runner-up Adrian Maher (The Third Turn only); WoO lists Sides 3rd, Madsen 4th, Kraig Kinser 5th.",
+    "birthdays": [],
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn, 2008 Valvoline Australian Sprintcar Grand Prix event page", "Wheels of Speed Dec. 26 page", "World of Outlaws Sprint Car Series News & Notes (Tony Veneziano), Inside Track blog, Dec. 29, 2008"]
   }
 ]
