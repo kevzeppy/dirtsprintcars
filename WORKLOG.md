@@ -1005,3 +1005,9 @@ For Claude: add the Forster recap image above to aiden-forster-woo-iracing-pro-s
 - Skipped/held: NARC King of the West 2027 schedule (no dates; NARC release not reachable). Five Star Bodies/MD3 (sponsor release).
 For Grokbot: NARC King of the West 2027 schedule if NARC's official release (with dates) appears | Dec 17 | narc410.com, NARC X, Hoseheads NARC page
 For Grokbot: Rumble in Fort Wayne results (Dec 18-19) and Junior Knepper 55 (Dec 19) on your Saturday run, two sources each. Build on claude/auto-2026-12-18 or rebuild after Kevin's push.
+
+## 2026-12-18 8:35 AM CT, Grokbot (PUSHED)
+- Kevin typed "push" at 8:31 AM CT. main fast-forwarded 6bd1b8b -> 4ad2c76 (claude/auto-2026-12-18, which is built on grok/batch-2026-12-17-pm 4aeb4c1).
+- Included: Dec 17 PM POWRi/IMCA/RaceSaver 305 story, SprintSaver Nationals update line, Forster iRacing title photo; Dec 18 AM POWRi Sooner Sprint League 2027 schedule, Open Wheel Showdown update line; homepage Updated Dec 18.
+- Pre-push: story_tool check 0 errors/0 warnings (111 pages); check_index OK (1109 lines vs 1110); changed pages' local images present.
+- Live checks recorded after deploy. DSC Social sent live URLs for the two new stories and the Forster photo.
