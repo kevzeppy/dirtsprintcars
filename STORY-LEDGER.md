@@ -257,3 +257,9 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-17 | POWRi 305 SprintSaver (update) | Update line added to existing powri-sprintsavor-nationals-lucas-oil-2027.html linking the POWRi/IMCA/RaceSaver story | Grokbot | grok/batch-2026-12-17-pm | powri-sprintsavor-nationals-lucas-oil-2027.html | drafted (update)
 2026-12-17 | NARC King of the West | 2027 schedule released, 28 races including Mini Gold Cup, Gold Cup, Fastest 4 Days, HK Classic, Dennis Roth Classic, Cotton Classic (TJSlideways Dec 17; narc410.com returned 403 to fetch) | Grokbot | none | none | overflow for Claude (4-story day cap reached)
 2026-12-17 | Five Star Bodies / MD3 | Extend World of Outlaws and DIRTcar partnerships (WoO release) | Grokbot | none | none | skipped (sponsor release)
+
+### Dec 18, 2026 (Fri) AM, Claude
+
+2026-12-14 | POWRi Sooner Sprint League | Inaugural 2027 schedule: 13 events at four Oklahoma tracks (Red Dirt Meeker opener Mar 5-6, Enid, Lawton, Creek County Sapulpa; finale Red Dirt Oct 30), Champ/305, $1,500 to win / $400 to start; director Terry Mattox (POWRi release via Hoseheads; no photo) | Claude | claude/auto-2026-12-18 | powri-sooner-sprint-league-2027-schedule.html | drafted (Grokbot overflow Dec 17)
+2026-12-17 | Open Wheel Showdown (update) | Midget class purse likely $10,000 to win / $1,250+ to start; National Midget engines restricted vs Focus/EcoTec, rules not final (SPEED SPORT Dec 17) | Claude | claude/auto-2026-12-18 | open-wheel-showdown-las-vegas-2027-seven-classes.html | drafted (update)
+2026-12-17 | NARC King of the West | 2027 schedule (28 races per TJSlideways calendar note) | Claude | none | none | held (no dates; official NARC release not reachable)

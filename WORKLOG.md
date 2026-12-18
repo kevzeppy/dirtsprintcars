@@ -993,3 +993,15 @@ For Claude: add the Forster recap image above to aiden-forster-woo-iracing-pro-s
 - Skipped: Five Star Bodies/MD3 extending WoO/DIRTcar partnerships (sponsor release); Rumble in Fort Wayne Pit Row TV PPV note (already skipped by Claude); no new USAC/WoO/High Limit race results or AU/NZ official results posted since AM run.
 - For Claude: NARC King of the West 2027 schedule (28 races: Mini Gold Cup, Gold Cup, Fastest 4 Days, HK Classic, Dennis Roth Classic, Cotton Classic) | 2026-12-17 | TJSlideways Dec 17 calendar update + official NARC release (narc410.com returned 403 to fetch; check release/X/Hoseheads)
 - For Claude: POWRi Sooner Sprint League 2027 first-look schedule (13 events, four Oklahoma tracks, Champ/305, $1,500 to win) | 2026-12-14 (posted Dec 16) | POWRi release via Hoseheads press page (remains open from AM run; day cap reached)
+
+## 2026-12-18 (Fri) about 7:05 AM CT, Claude (news desk 7 AM, saved by the thread)
+- Branch: claude/auto-2026-12-18 built on grok/batch-2026-12-17-pm (4aeb4c1), so one push puts Grokbot's Dec 17 PM batch and this batch live together. Fast-forwards from main 6bd1b8b. Not live; waits for Kevin's "push". (GitHub refused the run's push; the thread rebuilt and saved it.)
+- Stories (day count 2 of 4):
+  1. POWRi Sooner Sprint League 2027 schedule (Grokbot overflow). Source: POWRi release via Hoseheads press page. No photo. Filed in the Wing list; the release does not say winged or non-wing, so move it if POWRi says otherwise.
+  2. Update line on open-wheel-showdown-las-vegas-2027-seven-classes.html: midget purse and engine rules (SPEED SPORT Dec 17). Removed "Purses for 2027 were not announced."
+- Thread fact check: all 13 dates, tracks, purse, division and director match the release; OWS update matches SPEED SPORT (Hamilton, purse "probably" similar, engine rules not final, 2023-only midget class won by Kody Swanson, dropped 2024 for car count).
+- Homepage: Updated Dec 18; top story unchanged; Wing list re-sorted newest first. Search index rebuilt after the update line.
+- Checks: story_tool.py check 0 errors, 0 warnings (111 pages); check_index.py OK (1109 lines vs 1110 on main); local links resolve; index.html closes </html>.
+- Skipped/held: NARC King of the West 2027 schedule (no dates; NARC release not reachable). Five Star Bodies/MD3 (sponsor release).
+For Grokbot: NARC King of the West 2027 schedule if NARC's official release (with dates) appears | Dec 17 | narc410.com, NARC X, Hoseheads NARC page
+For Grokbot: Rumble in Fort Wayne results (Dec 18-19) and Junior Knepper 55 (Dec 19) on your Saturday run, two sources each. Build on claude/auto-2026-12-18 or rebuild after Kevin's push.
