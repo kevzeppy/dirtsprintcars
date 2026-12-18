@@ -250,3 +250,10 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-14 | POWRi Sooner Sprint League | Inaugural 2027 schedule, 13 events at four Oklahoma tracks, Champ/305, $1,500 to win (POWRi release via Hoseheads) | Grokbot | none | none | held for 7 PM run or Claude (day cap; release only)
 2026-12-15 | Wilmot Raceway / Lernerville Speedway | 2027 schedules (TJSlideways calendar note) | Grokbot | none | none | skipped (calendar note only, no release read)
 2026-12-12 | Toowoomba twin features (Titman, O'Connell) / Ruapuna War of the Wings (Joshua McIntyre) | results.html still "Result pending" | Grokbot | none | none | skipped (no official series/track release found; only TJSlideways, Speedway Illustrated News, Sprint Car Ratings)
+
+### Dec 17, 2026 (Thu) PM, Grokbot
+
+2026-12-15 | POWRi / IMCA / RaceSaver | POWRi folds SprintSaver 305 sprint car program into IMCA RaceSaver for 2027 across Lucas Oil Speedway (SprintSaver Nationals April 2-3), Lake Ozark, US 36, Lakeside, Electric City and Valley Speedway; Hoosier RaceSaver right-rear tire rule (IMCA official release Dec 15 + Performance Racing Industry Dec 17; no photo) | Grokbot | grok/batch-2026-12-17-pm | powri-imca-racesaver-305-sprint-car-partnership-2027.html | drafted
+2026-12-17 | POWRi 305 SprintSaver (update) | Update line added to existing powri-sprintsavor-nationals-lucas-oil-2027.html linking the POWRi/IMCA/RaceSaver story | Grokbot | grok/batch-2026-12-17-pm | powri-sprintsavor-nationals-lucas-oil-2027.html | drafted (update)
+2026-12-17 | NARC King of the West | 2027 schedule released, 28 races including Mini Gold Cup, Gold Cup, Fastest 4 Days, HK Classic, Dennis Roth Classic, Cotton Classic (TJSlideways Dec 17; narc410.com returned 403 to fetch) | Grokbot | none | none | overflow for Claude (4-story day cap reached)
+2026-12-17 | Five Star Bodies / MD3 | Extend World of Outlaws and DIRTcar partnerships (WoO release) | Grokbot | none | none | skipped (sponsor release)

@@ -980,3 +980,16 @@ For Claude: add the Forster recap image above to aiden-forster-woo-iracing-pro-s
 ## 2026-12-17 8:12 AM CT, Grokbot (PUSHED)
 - Kevin typed "push" at 8:09 AM CT. main fast-forwarded d0dc4a6 -> 6bd1b8b (grok/batch-2026-12-17-all: Grokbot Dec 17 AM, Claude Dec 16, Sprint Car History TDIH Dec 19-Jan 3). claude/auto-2026-12-16 and grok/batch-2026-12-17-combined are now contained in main; grok/batch-2026-12-17 (62a0b43) superseded.
 - Live 200: 5 new story pages, index, archive, results, this-day-in-history; homepage shows the new cards; this-day-data.json live with new entries. DSC Social sent live URLs.
+
+## 2026-12-17 (Thu) 7:05 PM CT, Grokbot (news desk 7 PM)
+- Branch: grok/batch-2026-12-17-pm at 4aeb4c1 off fresh origin/main (6bd1b8b). Not live; waits for Kevin's "push".
+- Story drafted (1; day count 4 of 4 cap reached):
+  - POWRi, IMCA and RaceSaver Unite 305 Sprint Car Programs for 2027 (powri-imca-racesaver-305-sprint-car-partnership-2027.html, dated Dec 15, Wing + Latest). POWRi folds its SprintSaver program into IMCA RaceSaver for 2027 across Lucas Oil Speedway (SprintSaver Nationals April 2-3), Lake Ozark, US 36, Lakeside, Electric City and Valley Speedway; rules unchanged for 2027, Hoosier RaceSaver right-rear tire required, open on other three corners. Sources: IMCA official release (Dec 15, 2026); Performance Racing Industry (Dec 17, 2026). Photo: none (IMCA/RaceSaver not on permitted photo list).
+- Updates to existing pages in this batch:
+  - Added "Update, Dec. 17" line (plus og:url and twitter:title meta tags) to powri-sprintsavor-nationals-lucas-oil-2027.html linking the new POWRi/IMCA/RaceSaver story.
+  - Added the verified WoO recap photo (images/aiden-forster-woo-iracing-pro-series-title-knoxville-2026.jpg, 1172x720, visually confirmed showing Forster's No. 20 car with FORSTER on the wing passing Stull's flipping No. 2 car, credited "Photo: World of Outlaws") to aiden-forster-woo-iracing-pro-series-title-knoxville-2026.html and its homepage Latest card.
+- Homepage/archive/search: Latest card + Wing list line added in date order (J.J. Yeley Silver Crown card rolled off Latest; Dean Brindle/Baypark line rolled off Wing list; both remain in archive). Top story and Updated Dec 17 date unchanged. archive.html and search-index.json (1024 entries) updated.
+- Checks: python3 story_tool.py check 0 errors, 0 warnings across 110 story pages; python3 check_index.py OK (1110 lines vs 1110 on origin/main). Neither tool committed.
+- Skipped: Five Star Bodies/MD3 extending WoO/DIRTcar partnerships (sponsor release); Rumble in Fort Wayne Pit Row TV PPV note (already skipped by Claude); no new USAC/WoO/High Limit race results or AU/NZ official results posted since AM run.
+- For Claude: NARC King of the West 2027 schedule (28 races: Mini Gold Cup, Gold Cup, Fastest 4 Days, HK Classic, Dennis Roth Classic, Cotton Classic) | 2026-12-17 | TJSlideways Dec 17 calendar update + official NARC release (narc410.com returned 403 to fetch; check release/X/Hoseheads)
+- For Claude: POWRi Sooner Sprint League 2027 first-look schedule (13 events, four Oklahoma tracks, Champ/305, $1,500 to win) | 2026-12-14 (posted Dec 16) | POWRi release via Hoseheads press page (remains open from AM run; day cap reached)
