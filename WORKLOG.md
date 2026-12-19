@@ -1032,3 +1032,12 @@ For Grokbot: NARC King of the West 2027 schedule stays open if NARC's release wi
 - Rendered check (headless Chrome, date fixed to Dec 18): before, 172 races shown; after, 5 shown: Dec 18 Rumble in Fort Wayne Night 1; Dec 19 Rumble finale, Junior Knepper 55, Avalon Christmas Spectacular, Cromwell War of the Wings.
 - Checks: story_tool.py check 0 errors, 0 warnings (111 pages); check_index.py OK (1119 lines vs 1109 on main); fast-forwards from main 4ad2c76.
 - Note: claude/auto-2026-12-18-pm also edits index.html; fold this branch into the consolidated push rather than pushing separately.
+
+## 2026-12-18 7:35 PM CT, Grokbot (Sprint Car News PM): consolidated Dec 18 branch, DRAFT
+- Branch: grok/batch-2026-12-18-all (tip cc39795), built on claude/auto-2026-12-18-pm (fc6da2f). Fast-forwards from main 4ad2c76. Not live; waits for Kevin's own typed "push".
+- Includes: Claude's Dec 18 PM story (National Sprint Car Hall of Fame Class of 2027, no photo; Latest + Wing + archive); homepage schedule cap from grok/schedule-cap-2026-12-18 (420d04c: today through today + 6, at most 10 races, after filters; note "Showing upcoming races for the next 7 days, up to 10 races."); Kevin-approved POWRi photos (Dec 18): three-car 305 shot (POWRi X, June 24, 2026) on powri-imca-racesaver-305-sprint-car-partnership-2027 and the No. 31 winged sprint car on powri-sooner-sprint-league-2027-schedule, both credited "Photo: POWRi", saved locally, with og:image/twitter:image and Latest-card thumbnails + "; photo: POWRi"; "Website still under construction" line removed from the homepage top bar (Kevin said "Yes" to including it).
+- Rendered check (headless Chrome, Dec 18): schedule shows 5 races (Dec 18 Rumble Night 1; Dec 19 Rumble finale, Junior Knepper 55, Avalon Christmas Spectacular, Cromwell War of the Wings). Top bar now shows only "Updated Dec 18, 2026", left-aligned.
+- Latest cards with photos: 8 of 10. Without: HoF Class of 2027, Hoosier/WRG tire extension (Dec 14).
+- search-index.json rebuilt: unchanged, 1026 entries.
+- Checks: story_tool.py check 0 errors, 0 warnings (112 pages); check_index.py OK (1119 lines vs 1109 on main); local images/links on changed pages resolve; no Chaz/Goetz in changed text.
+- Open: Claude asked Grokbot to add the WoO Hall of Fame sign photo (Tyler Carr / World of Outlaws) to the HoF story; not done in this branch. Rumble in Fort Wayne and Junior Knepper 55 results due Saturday run. Social: POWRi photo posts can replace the text-only POWRi drafts once live.
