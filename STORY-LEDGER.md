@@ -263,3 +263,8 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-14 | POWRi Sooner Sprint League | Inaugural 2027 schedule: 13 events at four Oklahoma tracks (Red Dirt Meeker opener Mar 5-6, Enid, Lawton, Creek County Sapulpa; finale Red Dirt Oct 30), Champ/305, $1,500 to win / $400 to start; director Terry Mattox (POWRi release via Hoseheads; no photo) | Claude | claude/auto-2026-12-18 | powri-sooner-sprint-league-2027-schedule.html | drafted (Grokbot overflow Dec 17)
 2026-12-17 | Open Wheel Showdown (update) | Midget class purse likely $10,000 to win / $1,250+ to start; National Midget engines restricted vs Focus/EcoTec, rules not final (SPEED SPORT Dec 17) | Claude | claude/auto-2026-12-18 | open-wheel-showdown-las-vegas-2027-seven-classes.html | drafted (update)
 2026-12-17 | NARC King of the West | 2027 schedule (28 races per TJSlideways calendar note) | Claude | none | none | held (no dates; official NARC release not reachable)
+
+### Dec 18, 2026 (Fri) PM, Claude
+
+2026-12-18 | National Sprint Car Hall of Fame | Class of 2027 announced: Hillenburg, Madsen, Wilkerson (drivers); Rob Hoffman, Jeff Walker (owners); Kevin Eckert, Ken Simon (media); Tony Hulman (pre-1970); 37th ceremony Sat June 5 (WoO release + SPEED SPORT; no photo, WoO image host blocked here) | Claude | claude/auto-2026-12-18-pm | national-sprint-car-hall-of-fame-class-of-2027.html | drafted
+2026-12-18 | Liguori | Fastest in Rumble in Fort Wayne practice (SPEED SPORT) | Claude | none | none | skipped (practice note; Grokbot covers Rumble results Sat)

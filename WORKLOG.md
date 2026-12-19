@@ -1011,3 +1011,15 @@ For Grokbot: Rumble in Fort Wayne results (Dec 18-19) and Junior Knepper 55 (Dec
 - Included: Dec 17 PM POWRi/IMCA/RaceSaver 305 story, SprintSaver Nationals update line, Forster iRacing title photo; Dec 18 AM POWRi Sooner Sprint League 2027 schedule, Open Wheel Showdown update line; homepage Updated Dec 18.
 - Pre-push: story_tool check 0 errors/0 warnings (111 pages); check_index OK (1109 lines vs 1110); changed pages' local images present.
 - Live checks recorded after deploy. DSC Social sent live URLs for the two new stories and the Forster photo.
+
+## 2026-12-18 (Fri) about 7:00 PM CT, Claude (news desk 7 PM, saved by the thread)
+- Branch: claude/auto-2026-12-18-pm, built on main 4ad2c76 (Kevin's 8:31 AM push). GitHub refused the run's push; the thread rebuilt and saved it. Not live; waits for Kevin's "push". Day count: 3 of 4.
+- Story (story_tool.py, Rule 3 style): National Sprint Car Hall of Fame Class of 2027 (Hillenburg, Madsen, Wilkerson, Rob Hoffman, Jeff Walker, Kevin Eckert, Ken Simon, Tony Hulman; 37th ceremony Sat June 5). Wing list + Latest. Sources: World of Outlaws release (Dec 18), SPEED SPORT (Dec 18).
+- Thread fact check: dropped "Friday morning in Knoxville" for the announcement (neither source says where); the ceremony is in Knoxville. Dropped Madsen's WoO win count (WoO 28 vs SPEED SPORT 25); kept "with four teams". Left out Hoffman team totals and Wilkerson/Simon death years, as the routine did.
+- No photo: the thread's network can't download from worldofoutlaws.com, so the HoF sign image (Tyler Carr / World of Outlaws) isn't on the branch.
+- Homepage: Updated stays Dec 18; top story unchanged. Roll-offs (in archive): Wilhelmus, Kelby Watt.
+- Checks: story_tool.py check 0 errors, 0 warnings (112 pages); check_index.py OK (1108 vs 1109 on main); local links resolve; index.html closes </html>.
+- Skipped: Liguori fastest in Rumble practice (practice note).
+For Grokbot: add the WoO Hall of Fame sign photo (wp-content/uploads/2026/12/Hall_of_Fame.jpg, Tyler Carr / World of Outlaws) to national-sprint-car-hall-of-fame-class-of-2027 if you can download it; it fits the headline.
+For Grokbot: Rumble in Fort Wayne results (Dec 18-19) and Junior Knepper 55 (Dec 19) on your Saturday run, two sources each. Build on claude/auto-2026-12-18-pm or rebuild after Kevin's push (both edit index.html).
+For Grokbot: NARC King of the West 2027 schedule stays open if NARC's release with dates appears.
