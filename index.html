@@ -241,7 +241,6 @@ html,body{overflow-x:clip}
 
 <div class="util">
 <div class="wrap">
-<span class="lbl">Website still under construction</span>
 <span class="lbl">Updated <time id="site-updated" datetime="2026-12-18">Dec 18, 2026</time></span>
 <script>
 /* Last-updated date = date of latest commit on main (auto-updates on every push).
@@ -368,9 +367,10 @@ t.setAttribute('datetime',d.toISOString());t.textContent=d.toLocaleDateString('e
 <span class="date">December 16, 2026</span>
 </a>
 <a href="powri-imca-racesaver-305-sprint-car-partnership-2027.html" class="card" data-date="2026-12-15">
+<span class="ph"><img src="images/powri-imca-racesaver-305-sprint-car-partnership-2027.jpg" alt="Three winged 305 sprint cars racing on dirt at Lucas Oil Speedway"></span>
 <span class="lbl red">Series news &middot; 305 Sprint Cars</span>
 <h3 class="disp">POWRi, IMCA and RaceSaver Unite 305 Sprint Car Programs for 2027</h3>
-<p>POWRi will incorporate its SprintSaver 305 sprint car program into the existing IMCA RaceSaver program starting in 2027, the three organizations announced. Sources: IMCA release; Performance Racing Industry.</p>
+<p>POWRi will incorporate its SprintSaver 305 sprint car program into the existing IMCA RaceSaver program starting in 2027, the three organizations announced. Sources: IMCA release; Performance Racing Industry; photo: POWRi.</p>
 <span class="date">December 15, 2026</span>
 </a>
 <a href="port-royal-speedway-2027-schedule.html" class="card" data-date="2026-12-15">
@@ -381,9 +381,10 @@ t.setAttribute('datetime',d.toISOString());t.textContent=d.toLocaleDateString('e
 <span class="date">December 15, 2026</span>
 </a>
 <a href="powri-sooner-sprint-league-2027-schedule.html" class="card" data-date="2026-12-14">
+<span class="ph"><img src="images/powri-sooner-sprint-league-2027-schedule.jpg" alt="A winged sprint car kicking up dirt on an Oklahoma oval"></span>
 <span class="lbl red">Schedule &middot; POWRi</span>
 <h3 class="disp">POWRi Sooner Sprint League Sets 13-Race First Season in Oklahoma</h3>
-<p>POWRi&rsquo;s new Sooner Sprint League will race 13 nights at four Oklahoma tracks in 2027, paying $1,500 to win and $400 to start for Champ/305 sprint cars. Sources: POWRi release via Hoseheads.</p>
+<p>POWRi&rsquo;s new Sooner Sprint League will race 13 nights at four Oklahoma tracks in 2027, paying $1,500 to win and $400 to start for Champ/305 sprint cars. Sources: POWRi release via Hoseheads; photo: POWRi.</p>
 <span class="date">December 14, 2026</span>
 </a>
 <a href="aiden-forster-woo-iracing-pro-series-title-knoxville-2026.html" class="card" data-date="2026-12-14">
@@ -436,7 +437,7 @@ t.setAttribute('datetime',d.toISOString());t.textContent=d.toLocaleDateString('e
 </div>
 <ul id="events"></ul>
 <p class="empty" id="empty" hidden>No events match those filters yet. Try another series or discipline.</p>
-<p class="note">Dates from the series and track schedules. Check the official sites for start times and any changes.</p>
+<p class="note">Showing upcoming races for the next 7 days, up to 10 races. Dates from the series and track schedules. Check the official sites for start times and any changes.</p>
 </div>
 
 <div class="res" id="results">
@@ -940,11 +941,21 @@ Rich Forman / USAC; Tyler Carr / World of Outlaws; Jamie Webster via Unsplash; p
     return d>=today;
   }
   function render(){
+    /* Homepage schedule cap (Kevin, Dec 18 2026): show upcoming races in the next 7 days
+       (today through today + 6), at most 10 races, whichever is less. The cap applies after the
+       discipline/series/region filters, so every filtered view stays within it. */
+    var SCHED_DAYS=7, SCHED_MAX=10;
+    var nowD=new Date(), todayD=new Date(nowD.getFullYear(),nowD.getMonth(),nowD.getDate());
+    var endD=new Date(todayD.getFullYear(),todayD.getMonth(),todayD.getDate()+SCHED_DAYS);
     var rows=events.filter(function(e){
       var d=parseEventDate(e.date);
-      if(!d||!isUpcomingDate(d)) return false;
+      if(!d||!isUpcomingDate(d)||d>=endD) return false;
       return (state.disc==='All'||e.disc===state.disc)&&DSCRegions.countryMatch(e.country,state.country)&&(state.series==='All'||e.series===state.series);
     });
+    rows=rows.map(function(e,i){return {e:e,i:i,d:parseEventDate(e.date)};})
+      .sort(function(a,b){return a.d-b.d||a.i-b.i;})
+      .slice(0,SCHED_MAX)
+      .map(function(x){return x.e;});
     var groups=[], map={};
     rows.forEach(function(e){
       var key=e.date;
