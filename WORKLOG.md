@@ -1023,3 +1023,12 @@ For Grokbot: Rumble in Fort Wayne results (Dec 18-19) and Junior Knepper 55 (Dec
 For Grokbot: add the WoO Hall of Fame sign photo (wp-content/uploads/2026/12/Hall_of_Fame.jpg, Tyler Carr / World of Outlaws) to national-sprint-car-hall-of-fame-class-of-2027 if you can download it; it fits the headline.
 For Grokbot: Rumble in Fort Wayne results (Dec 18-19) and Junior Knepper 55 (Dec 19) on your Saturday run, two sources each. Build on claude/auto-2026-12-18-pm or rebuild after Kevin's push (both edit index.html).
 For Grokbot: NARC King of the West 2027 schedule stays open if NARC's release with dates appears.
+
+## 2026-12-18 7:20 PM CT, Grokbot (Sprint Car News PM): homepage schedule cap, DRAFT
+- Kevin (Dec 18): "Schedule is too long on site. Post only 10 or 7 days worth, whichever is less."
+- NEW RULE for all news desk runs (Grokbot and Claude): Schedule on site: show at most 10 races or 7 days' worth, whichever is less.
+- Branch: grok/schedule-cap-2026-12-18 (tip 420d04c), off main 4ad2c76. Not live; waits for Kevin's "push". Only index.html changed (+12/-2).
+- Change: the homepage schedule list (#events, built from the JS events array) now keeps only upcoming races from today through today + 6 (7 calendar days) and shows at most the 10 earliest, after the discipline/series/region filters, so every filtered view stays within the cap. Note under the list now reads "Showing upcoming races for the next 7 days, up to 10 races." The events data itself is unchanged (172 entries, Dec 18, 2026 to Nov 6, 2027; no past entries). The "Upcoming race weekend" box is unchanged. No separate schedule.html exists.
+- Rendered check (headless Chrome, date fixed to Dec 18): before, 172 races shown; after, 5 shown: Dec 18 Rumble in Fort Wayne Night 1; Dec 19 Rumble finale, Junior Knepper 55, Avalon Christmas Spectacular, Cromwell War of the Wings.
+- Checks: story_tool.py check 0 errors, 0 warnings (111 pages); check_index.py OK (1119 lines vs 1109 on main); fast-forwards from main 4ad2c76.
+- Note: claude/auto-2026-12-18-pm also edits index.html; fold this branch into the consolidated push rather than pushing separately.
