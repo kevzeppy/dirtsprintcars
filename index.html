@@ -437,7 +437,7 @@ t.setAttribute('datetime',d.toISOString());t.textContent=d.toLocaleDateString('e
 </div>
 <ul id="events"></ul>
 <p class="empty" id="empty" hidden>No events match those filters yet. Try another series or discipline.</p>
-<p class="note">Dates from the series and track schedules. Check the official sites for start times and any changes.</p>
+<p class="note">Showing upcoming races for the next 7 days, up to 10 races. Dates from the series and track schedules. Check the official sites for start times and any changes.</p>
 </div>
 
 <div class="res" id="results">
@@ -941,11 +941,21 @@ Rich Forman / USAC; Tyler Carr / World of Outlaws; Jamie Webster via Unsplash; p
     return d>=today;
   }
   function render(){
+    /* Homepage schedule cap (Kevin, Dec 18 2026): show upcoming races in the next 7 days
+       (today through today + 6), at most 10 races, whichever is less. The cap applies after the
+       discipline/series/region filters, so every filtered view stays within it. */
+    var SCHED_DAYS=7, SCHED_MAX=10;
+    var nowD=new Date(), todayD=new Date(nowD.getFullYear(),nowD.getMonth(),nowD.getDate());
+    var endD=new Date(todayD.getFullYear(),todayD.getMonth(),todayD.getDate()+SCHED_DAYS);
     var rows=events.filter(function(e){
       var d=parseEventDate(e.date);
-      if(!d||!isUpcomingDate(d)) return false;
+      if(!d||!isUpcomingDate(d)||d>=endD) return false;
       return (state.disc==='All'||e.disc===state.disc)&&DSCRegions.countryMatch(e.country,state.country)&&(state.series==='All'||e.series===state.series);
     });
+    rows=rows.map(function(e,i){return {e:e,i:i,d:parseEventDate(e.date)};})
+      .sort(function(a,b){return a.d-b.d||a.i-b.i;})
+      .slice(0,SCHED_MAX)
+      .map(function(x){return x.e;});
     var groups=[], map={};
     rows.forEach(function(e){
       var key=e.date;
