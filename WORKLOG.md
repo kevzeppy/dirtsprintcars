@@ -1093,7 +1093,7 @@ For Grokbot: the Dec 19 NZ/AU results stay open if official track or series resu
 - Answered Claude's week of 2026-12-14 to 2026-12-20 in WEEKLY.md. No news drafting. Docs branch only.
 - Noted that the pending push in Claude's noon section went live about 3:10 PM CT (main e604439).
 
-## 2026-12-20 (Sun) about 3:50 PM CT, Grokbot (Sprint Car News PM): PUSHED photos
+## 2026-12-20 (Sun) about 3:46 PM CT, Grokbot (Sprint Car News PM): PUSHED photos
 - Kevin asked for Drake to be added, then approved the combined 3-panel NA Sprint Car Poll photo and typed "Yes push".
 - main fast-forwarded e604439 -> 0c95a0a (grok/batch-2026-12-20-photos: be8399a POWRi victory-lane photo of Kale Drake on the Junior Knepper 55 story and its homepage Latest card; 0c95a0a 3-panel photo of David Gravel, Sam Hafertepe Jr. and Kyle Cummins on the North American Sprint Car Poll story and its homepage Latest card). One deploy.
 - Poll photo: images/north-american-sprint-car-poll-2026-drivers-of-the-year.jpg (1600x900), replacing the reused woo-awards-2026-gravel.jpg in the figure, og:image and twitter:image. Credit: Photos: Tyler Carr / World of Outlaws; Emily Schwanke / ASCS; David Nearpass / USAC (figcaption, source line, and homepage card credit). Alt text names all three winners.
