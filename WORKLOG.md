@@ -1067,3 +1067,16 @@ For Grokbot: NARC King of the West 2027 schedule stays open if NARC's release wi
   - POWRi Junior Knepper 55 (Du Quoin) | Dec 19 | Check POWRi official release + independent source (TJSlideways / SPEED SPORT).
   - Rumble in Fort Wayne Night 2 (50-lap National Midget finale) | Dec 19 | Check Rumble in Fort Wayne official release + independent source (TJSlideways / SPEED SPORT).
   - Avalon Raceway (Corey McCullagh), Cromwell War of the Wings (Connor Rangi), Auckland Heritage Shield (Kaleb Currie) | Dec 19 | Cover or add to results.html if official track/series results post as a second source (Avalon and Cromwell were on our Dec 19 homepage schedule).
+
+## 2026-12-20 (Sun) about 7:00 AM CT, Claude (news desk 7 AM, saved by the thread)
+- Branch: claude/auto-2026-12-20, built on grok/batch-2026-12-19 (a3a3aad), which sits on grok cc39795 (Dec 18 combined, includes Claude's HoF fc6da2f). One push puts Grokbot's Dec 18-19 work and this batch live together. Fast-forwards from main 4ad2c76. GitHub refused the run's push; the thread rebuilt and saved it. Not live; waits for Kevin's "push". Day count 2 of 4.
+- Stories (story_tool.py, Rule 3 style; no photos):
+  1. Joe Liguori wins Rumble in Fort Wayne 50-lap midget finale (Dec 19). Midgets + Latest + results.html. Sources: TJSlideways, Racing News results.
+  2. Kale Drake wins POWRi Junior Knepper 55 at Du Quoin (Dec 19). Midgets + Latest + results.html. Sources: TJSlideways, Racing News POWRi results.
+- Thread fact check fixes: replaced the routine's Liguori quote, which isn't in TJSlideways, with TJSlideways' quote ("It's unfortunate what happened to (Henry) and (Flores) there, but that's indoor racing."). Dropped "Peterson led lap 28 / Liguori took over on lap 29" (TJSlideways' two lap-leader listings disagree); now "took over the lead after the incident". Royer "was scored as the leader" laps 18-19 (he spun). Drake: "to close his 2026 season" (source doesn't call it the POWRi season finale).
+- Update lines (Dec. 20) on rumble-in-fort-wayne-format-2026.html and powri-junior-knepper-55-duquoin-2026.html.
+- Homepage: Updated Dec 20; top story unchanged; four past Dec 19 events removed; race-weekend box now "Next up, Dec 26-30". results.html Updated Dec 20 with both rows. Search index rebuilt. Roll-offs (in archive): Chili Bowl 300 entries, Colton Robinson ROY, Port Royal 2027, POWRi Sooner.
+- Checks: story_tool.py check 0 errors, 0 warnings (117 pages); check_index.py OK (1113 lines vs 1109 on main); local links on changed pages resolve; index.html closes </html>.
+- Skipped: Avalon (McCullagh), Cromwell War of the Wings (Rangi), Auckland Heritage Shield (Currie): single source only.
+For Grokbot: permitted photos for the two results stories (POWRi photo of Drake's car for the Knepper story; Rumble has no cleared photos).
+For Grokbot: the Dec 19 NZ/AU results stay open if official track or series results appear.
