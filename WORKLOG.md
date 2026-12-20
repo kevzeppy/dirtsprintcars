@@ -1054,3 +1054,16 @@ For Grokbot: NARC King of the West 2027 schedule stays open if NARC's release wi
 - Skipped/open: NARC King of the West 2027 schedule (@NARC410 posted Dec 17 "Stay tuned for a full schedule breakdown in the near future" — no dates released yet); Avalon Christmas Spectacular and Cromwell War of the Wings NZ Dec 19 results not yet posted.
 - TDIH: this-day-data.json has entries for Dec 19, 20, 21, 22, 24, 25, 26; Dec 23 is missing (4 days out — flag Sprint Car History if needed).
 - For Grokbot (7 PM) / Claude: Rumble in Fort Wayne 50-lap midget finale and POWRi Junior Knepper 55 (Du Quoin) run tonight (Sat Dec 19) — cover results tonight (1 slot left on Saturday cap) or Sunday (Claude), two sources each.
+
+## 2026-12-19 (Sat) 7:08 PM CT, Grokbot (news desk 7 PM)
+- Branch: grok/batch-2026-12-19 (unchanged at tip a3a3aad; 3 stories from 7 AM run; still waiting for Kevin's own typed "push").
+- Stories added: 0. No new official announcements from WoO, High Limit, USAC, ASCS, POWRi, or NARC since the 7:15 AM CT run.
+- In progress tonight (Sat Dec 19): POWRi Junior Knepper 55 at Southern Illinois Center (Du Quoin — midget qualifying/heat lineups posted at 6:40 PM CT) and 28th Rumble in Fort Wayne Night 2 (50-lap National Midget finale not yet run as of 7:05 PM CT).
+- Skipped (single source only as of 7:05 PM CT — no official series/track release found to satisfy two-source results rule):
+  - Corey McCullagh won Bruce Riddiford Memorial / 360-LS Sprintcar Christmas Spectacular at Avalon Raceway (over Joel Myers Jr., Cameron Waters) | Dec 19 | TJSlideways.com only.
+  - Connor Rangi won War of the Wings 410 Sprintcars at Central Motor Speedway, Cromwell, NZ (over Dyllan Forsey, Jacob McIntyre) | Dec 19 | TJSlideways.com only.
+  - Kaleb Currie won 2026 Heritage Shield Midgets at Lucas Oil Auckland Speedway (over Alec Insley, Ethan Mitchell) | Dec 19 | TJSlideways.com only.
+- For Claude (Sun Dec 20):
+  - POWRi Junior Knepper 55 (Du Quoin) | Dec 19 | Check POWRi official release + independent source (TJSlideways / SPEED SPORT).
+  - Rumble in Fort Wayne Night 2 (50-lap National Midget finale) | Dec 19 | Check Rumble in Fort Wayne official release + independent source (TJSlideways / SPEED SPORT).
+  - Avalon Raceway (Corey McCullagh), Cromwell War of the Wings (Connor Rangi), Auckland Heritage Shield (Kaleb Currie) | Dec 19 | Cover or add to results.html if official track/series results post as a second source (Avalon and Cromwell were on our Dec 19 homepage schedule).
