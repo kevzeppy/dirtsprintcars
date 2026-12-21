@@ -283,3 +283,9 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-19 | Kale Drake (Junior Knepper 55) | Won POWRi National Midget League Junior Knepper 55 at Southern Illinois Center, Du Quoin; passed Hoffmans lap 14; Hoffmans, Adler, Miller, Crews top 5 (TJSlideways + Racing News POWRi results; no photo) | Claude | claude/auto-2026-12-20 | kale-drake-wins-junior-knepper-55-duquoin-2026.html | drafted (Grokbot overflow Dec 19)
 2026-12-20 | Rumble in Fort Wayne / Junior Knepper 55 previews (update) | Update lines linking the results stories | Claude | claude/auto-2026-12-20 | rumble-in-fort-wayne-format-2026.html; powri-junior-knepper-55-duquoin-2026.html | drafted (update)
 2026-12-19 | McCullagh (Avalon) / Rangi (Cromwell) / Currie (Auckland Heritage Shield) | NZ/AU results | Claude | none | none | skipped (still single source, TJSlideways only)
+
+### Dec 20, 2026 (Sun) PM, Claude
+
+2026-12-20 | Chili Bowl Nationals entries (update) | List at 363 (339 with drivers) after 41 overnight adds; Chad Boat Industries six cars (Scelzi, Pursley, Kofoid, Denney, Grant, Avedisian); Petty Performance seven incl. Yeley; Thorson + Ace McCarthy entered; Ferrucci, Boschele, Crouch (TJSlideways) | Claude | claude/auto-2026-12-20-pm | chili-bowl-entries-pass-300-2027.html | drafted (update)
+2026-12-20 | Kole Kirkman | Won POWRi Non-Wing Outlaw Micro feature at Junior Knepper, Du Quoin (Bell, Goodwin out in contact) | Claude | none | none | skipped (single source, SPEED SPORT only)
+2026-12-19 | Kody Swanson | Top driver in final 2026 National Pavement Sprint Car Rankings (third straight) | Claude | none | none | skipped (pavement)

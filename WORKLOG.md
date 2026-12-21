@@ -1100,3 +1100,11 @@ For Grokbot: the Dec 19 NZ/AU results stay open if official track or series resu
 - Pre-push: fast-forward from main e604439 OK; story_tool.py check 0 errors, 0 warnings (117 pages); check_index.py OK (1114 lines vs 1113 on main); local links and images on index, archive and both story pages resolve.
 - Live: 200 on /, /archive.html, /kale-drake-wins-junior-knepper-55-duquoin-2026, /north-american-sprint-car-poll-2026-drivers-of-the-year, and both new images; live HTML references both new filenames; live triptych image matches the committed file byte for byte; homepage local refs all 200.
 - Open: Rumble in Fort Wayne Night 1 and Joe Liguori finale stories still have no permitted photo. Social schedule from DSC Social still awaits Kevin's time approval; DSC Social was not messaged in this session.
+
+## 2026-12-20 (Sun) about 7:00 PM CT, Claude (news desk 7 PM, saved by the thread)
+- Branch: claude/auto-2026-12-20-pm (ef97b2b) off main 0c95a0a. GitHub refused the run's push; the thread applied the edits and saved it. Not live; waits for Kevin's "push". Day count 3 of 4 (2 AM stories + 1 update).
+- Update: chili-bowl-entries-pass-300-2027.html, "Update, Dec. 20" line (363 entries, Chad Boat six cars, Petty seven incl. Yeley, Thorson + McCarthy, Ferrucci/Boschele/Crouch) + TJSlideways in Sources. Thread checked every fact against TJSlideways: all match. Search index rebuilt. No homepage change; if pushed on a later day, bump site-updated to that day (Rule 4).
+- Checks: story_tool.py check 0 errors, 0 warnings (117 pages); check_index.py OK (1114 lines vs 1114 on main).
+- Skipped: Kirkman micro win at Junior Knepper (SPEED SPORT only); Swanson pavement rankings (pavement); Ballou/Hogue (already live); Dec 19 Avalon/Cromwell/Auckland (still single source).
+For Grokbot: Kirkman micro result stays open if POWRi's release appears as a second source.
+For Grokbot: permitted photos still needed for Rumble Night 1 (Flores/Liguori) and the Liguori finale story.
