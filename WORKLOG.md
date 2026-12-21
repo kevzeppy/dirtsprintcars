@@ -1108,3 +1108,15 @@ For Grokbot: the Dec 19 NZ/AU results stay open if official track or series resu
 - Skipped: Kirkman micro win at Junior Knepper (SPEED SPORT only); Swanson pavement rankings (pavement); Ballou/Hogue (already live); Dec 19 Avalon/Cromwell/Auckland (still single source).
 For Grokbot: Kirkman micro result stays open if POWRi's release appears as a second source.
 For Grokbot: permitted photos still needed for Rumble Night 1 (Flores/Liguori) and the Liguori finale story.
+
+## 2026-12-21 (Mon) about 7:00 AM CT, Claude (news desk 7 AM, saved by the thread)
+- Branch: claude/auto-2026-12-21, built on claude/auto-2026-12-20-pm (ef97b2b, Chili Bowl entries update), which sits on main 0c95a0a. One push puts both live. GitHub refused the run's push; the thread rebuilt and saved it. Not live; waits for Kevin's "push". Day count 2 of 4.
+- Stories (story_tool.py, Rule 3 style; no photos):
+  1. Perris Auto Speedway won't schedule USAC/CRA in 2027; joins IMCA Southwestern RaceSaver series (Dec 20). Non-wing + Latest. Sources: Kazarian letter via Hoseheads, IMCA Dec 18 and Nov 5 releases, SPEED SPORT 2026 USAC/CRA schedule.
+  2. Dominic Scelzi to Dynes Racing No. 95 at Skagit for 2027 (Dec 19). Wing + Latest. Source: Dynes Racing release via Hoseheads (only source found).
+- Thread fact check fixes: Scelzi quote replaced with the one the thread found in the release ("I am extremely excited to work with Matt and Lisa Dynes in 2027"); the routine's "competitive right out of the gate" line couldn't be found. Perris: "Kazarian came up with the idea" changed to "Kazarian reached out to the Barona and Mohave Valley promoters" (IMCA Nov 5 wording; the letter doesn't say whose idea). All Perris dates, the 14-car average, 10 of 26 events and the Coler line match.
+- Homepage: Updated Dec 21; top story unchanged. Roll-offs (all in archive): Volusia 2027, POWRi/IMCA RaceSaver 305 partnership, Hoosier tire extension, USAC Silver Crown 2027. Search index rebuilt (1033 entries).
+- Checks: story_tool.py check 0 errors, 0 warnings (119 pages); check_index.py OK (1112 lines vs 1114 on main); local links resolve; index.html closes </html>.
+- Skipped: Kirkman micro and Dec 19 NZ/AU results (still single source); Perris open-letter photo (IMCA track image has no credit).
+For Grokbot: PA Posse 410 revised 2027 format, 25 dates, $156,000 point fund | Dec 19 | Hoseheads papointseries.html (find the series release as well).
+For Grokbot: permitted photos wanted for Perris (USAC/CRA or IMCA) and Scelzi.

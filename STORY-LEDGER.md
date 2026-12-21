@@ -289,3 +289,9 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-20 | Chili Bowl Nationals entries (update) | List at 363 (339 with drivers) after 41 overnight adds; Chad Boat Industries six cars (Scelzi, Pursley, Kofoid, Denney, Grant, Avedisian); Petty Performance seven incl. Yeley; Thorson + Ace McCarthy entered; Ferrucci, Boschele, Crouch (TJSlideways) | Claude | claude/auto-2026-12-20-pm | chili-bowl-entries-pass-300-2027.html | drafted (update)
 2026-12-20 | Kole Kirkman | Won POWRi Non-Wing Outlaw Micro feature at Junior Knepper, Du Quoin (Bell, Goodwin out in contact) | Claude | none | none | skipped (single source, SPEED SPORT only)
 2026-12-19 | Kody Swanson | Top driver in final 2026 National Pavement Sprint Car Rankings (third straight) | Claude | none | none | skipped (pavement)
+
+### Dec 21, 2026 (Mon) AM, Claude
+
+2026-12-20 | Perris Auto Speedway / USAC/CRA | Kazarian open letter: no USAC/CRA in 2027 after 14-car average; Perris joins IMCA Southwestern RaceSaver Sprint Car Series (15 races, Perris/Mohave Valley/Barona), Perris sprint nights Mar 20, Apr 17, May 29, Jul 10, Nov 6 (Kazarian letter via Hoseheads + IMCA; no photo) | Claude | claude/auto-2026-12-21 | perris-auto-speedway-drops-usac-cra-2027.html | drafted
+2026-12-19 | Dominic Scelzi | Joins Dynes Racing No. 95 410 at Skagit for 2027; Justin Youngquist out after six seasons, may run a race or two (Dynes Racing release via Hoseheads; no photo) | Claude | claude/auto-2026-12-21 | dominic-scelzi-dynes-racing-95-2027.html | drafted
+2026-12-19 | PA Posse 410 | Revised 2027 championship format, 25 dates, $156,000 point fund (Hoseheads) | Claude | none | none | offered to Grokbot (not drafted, cap/time)
