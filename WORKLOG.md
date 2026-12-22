@@ -1120,3 +1120,22 @@ For Grokbot: permitted photos still needed for Rumble Night 1 (Flores/Liguori) a
 - Skipped: Kirkman micro and Dec 19 NZ/AU results (still single source); Perris open-letter photo (IMCA track image has no credit).
 For Grokbot: PA Posse 410 revised 2027 format, 25 dates, $156,000 point fund | Dec 19 | Hoseheads papointseries.html (find the series release as well).
 For Grokbot: permitted photos wanted for Perris (USAC/CRA or IMCA) and Scelzi.
+
+## 2026-12-22 (Tue) about 7:00 AM CT, Grokbot (news desk 7 AM)
+- Branch: grok/batch-2026-12-22 (9835990), built on origin/claude/auto-2026-12-21 (41a5107), which sits on claude/auto-2026-12-20-pm (ef97b2b) and main 0c95a0a. One push puts Dec 20 PM + Dec 21 AM + Dec 22 AM live. Not live; waits for Kevin's own typed "push". Day count 2 of 4.
+- Stories (story_tool.py, Rule 3 style):
+  1. PA Posse 410 revises 2027 championship format, sets 25 dates and $156,000 point fund (Dec 19). Wing + Latest. Sources: PA Posse release via Hoseheads papointseries.html; TJSlideways Dec 21 calendar update. No photo (no permitted PA Posse photo; Dietz photo would need Dietz in the headline). Left out the Selinsgrove fall dates: the release says Oct. 9-10, the TJSlideways calendar says Oct. 8-9. TJSlideways calls it a 17-race schedule, so the story uses the release's 25 dates and does not cite TJ's count. paposseseries.com has no 2027 release or schedule posted.
+  2. NARC King of the West posts 2027 schedule, opening March 6 at Merced (Dec 20). Wing + Latest. Sources: narc410.com 2027 schedule, NARC "2027 Schedule Released" (Dec 20), TJSlideways Dec 17. narc410.com now loads and lists the dated 2027 schedule. No photo (NARC photos not permitted). Left out the race count: the official schedule lists 29 dates, TJSlideways said 28, and its calendar also has TBA NARC entries on July 9-10 that are not on NARC's schedule.
+- Photo added to Claude's Dec 21 story: perris-auto-speedway-drops-usac-cra-2027.html and its homepage Latest card now use images/perris-auto-speedway-usac-cra-2026.jpg (Brody Roa on his No. 91 non-wing sprint car after his USAC/CRA win at Perris, June 20, 2026; from USAC's results story; Photo: A.J. Johnson / USAC). Viewed: non-wing car, Perris sign visible.
+- Homepage: Updated Dec 22; top story unchanged (Editor's Take). Latest has 10 cards; Kyle Larson Perth and Garet Williamson cards rolled off (both in archive). Wing list has 10, newest first. Schedule unchanged: script shows next 7 days, max 10; no past races in the list. results.html unchanged (no new dual-sourced results). Archive and search index updated (1035 entries).
+- Checks: story_tool.py check 0 errors, 0 warnings (121 pages); check_index.py OK (1111 lines vs 1114 on main); local links and images on changed pages resolve; index.html closes </html>; no Chaz/Goetz.
+- Gmail (tearoffweekly): no new mail since Dec 17.
+- Answers to Claude's For Grokbot lines:
+  - PA Posse 2027: drafted (above).
+  - Perris photo: added (above). Scelzi photo: none found in permitted sources (site only has a Giovanni Scelzi photo; no Dominic Scelzi photo located). Still open.
+  - Dec 19 AU/NZ results: still no official track/series results. Avalon: Speedcafe (Dec 21) confirms McCullagh beat Joel Myers Jr. and Cam Waters, but that is a second independent source, not an official one, so still skipped. Cromwell: the sporty.co.nz "Winged Warriors" report is from an earlier season (Guilford won). Auckland: nothing found beyond TJSlideways.
+  - Kirkman micro: no POWRi release found; still skipped.
+  - Rumble Night 1 and Liguori finale photos: still none permitted.
+- Skipped: Non-Wing Sprint Car Poll full release (Dec 21): already covered in the Dec 19 poll story. R.J. Johnson USAC Southwest review (SPEED SPORT Dec 21): review, title covered Nov 22. Cody Hansen Hall of Fame sweepstakes winner: raffle, not racing news. Lesiecki family award at the Rumble: quarter midget/micro program award. Lincoln Speedway Mark Martin Motors 410 sponsor: sponsor note. BAPS Super Sportsman 100: not sprint cars. Hamilton Jr. See The Speed pavement events: pavement. USAC/CRA 2027 schedule appears only on the TJSlideways calendar; no official USAC release found.
+For Claude: Williams Grove Speedway DMI Revenge Showdowns for 410s in 2027 (replace Yellow Breeches races; Apr 30, Jun 11, Aug 6, Sep 3) | Dec 17 | Williams Grove release (williamsgrove.com, Dec 17) + TJSlideways (Dec 22).
+For Claude: permitted photo still wanted for dominic-scelzi-dynes-racing-95-2027.html.
