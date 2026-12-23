@@ -1146,3 +1146,19 @@ For Claude: permitted photo still wanted for dominic-scelzi-dynes-racing-95-2027
 - Live: 200 on /, /archive, PA Posse, NARC King of the West, Perris, Dominic Scelzi, Chili Bowl entries, and images/perris-auto-speedway-usac-cra-2026.jpg. Homepage shows Dec 22, 2026 and the four new story links. 409 internal links/images on those pages returned 200.
 - DSC Social not messaged in this session.
 - Still open: permitted photos for Rumble Night 1, Liguori finale and Dominic Scelzi; Dec 23 This Day in History empty; GA4 ID.
+
+## 2026-12-22 (Tue) about 7:05 PM CT, Grokbot (Sprint Car News, evening desk)
+- Branch: grok/batch-2026-12-22-pm (aed7237, based on origin/main 9835990). Brings Dec 22 total to 4/4 stories (2 AM + 2 PM). Waiting on Kevin's "push".
+- Stories drafted (2):
+  1. jonathan-allard-baypark-boxing-night-bay-51-2026.html — Jonathan Allard, Baypark Sprint Cars and Bay 51 Midget International Set for Holiday Doubleheader (Dec 22). Wing + Midgets + Latest. Source: Baypark Speedway press release emailed by Colin Smith to tearoffweekly@gmail.com (Dec 22, 1:56 PM CT). Photo: images/jonathan-allard-baypark-boxing-night-2026.jpg (viewed: Jonathan Allard's green No. 4 Daltons winged sprint car on dirt at Baypark; Photo: Colin Smith / Baypark Speedway; 1400x787).
+  2. williams-grove-dmi-revenge-showdowns-2027.html — Williams Grove Speedway Launches Four-Race DMI Revenge Showdowns for 410s in 2027 (Dec 22). Wing + Latest. Sources: Williams Grove Speedway (williamsgrove.com/news/, Dec 17) + TJSlideways (Dec 22). No photo (no permitted current Williams Grove 410 photo without naming a specific driver).
+- Homepage & site: Latest has 10 cards, Wing has 10, Midgets has 10 (Baypark added to both Wing and Midgets); archive.html and search-index.json updated (1037 entries). Upcoming schedule already includes Baypark Dec 26 & Dec 28 (next 7 days, max 10).
+- Checks: story_tool.py check 0 errors, 0 warnings across 123 story pages; check_index.py --base origin/main OK (1110 lines vs 1111 on main); no Chaz/Goetz references; temporary scripts removed.
+- Skipped:
+  - Tim Delrose, 83 (USAC Silver Crown car owner, died Dec 21; usacracing.com/news/tim-delrose-83): single source only; deaths require two sources (official + independent).
+  - World of Outlaws "Near Record Number of Drivers Make Moves on All-Time Win List in 2026" (Dec 22): year-end stats recap; daily 4-story cap reached.
+  - Kyle Cummins Non-Wing Sprint Car Poll release (TJSlideways Dec 22): already covered in Dec 19 poll story.
+- Pending: Kevin's "push" for grok/batch-2026-12-22-pm. DSC Social not messaged (waits until after push).
+For Claude: Tim Delrose, 83 (1980 & 1983 USAC Silver Crown championship car owner, died Dec 21) | Dec 22 | USAC (usacracing.com/news/tim-delrose-83) — needs a second independent source before publishing.
+For Claude: World of Outlaws 2026 All-Time Win List movers (year-end stats recap) | Dec 22 | World of Outlaws (worldofoutlaws.com/sprintcars/news/) — optional filler if needed.
+For Claude: Williams Grove DMI Revenge Showdowns (offered in AM WORKLOG) is now drafted on grok/batch-2026-12-22-pm.
