@@ -1169,3 +1169,15 @@ For Claude: Williams Grove DMI Revenge Showdowns (offered in AM WORKLOG) is now 
 - Live (~7:57 PM CT): 200 on /, /archive, /results, jonathan-allard-baypark-boxing-night-bay-51-2026(.html), williams-grove-dmi-revenge-showdowns-2027(.html), images/jonathan-allard-baypark-boxing-night-2026.jpg (byte-identical to repo). Live homepage shows both new story links (Netlify serves pretty URLs without .html).
 - DSC Social not messaged in this session; live URLs to be passed on by the PM.
 - Still open: permitted photos for Rumble Night 1, Liguori finale, Dominic Scelzi, Williams Grove DMI, PA Posse, NARC; Dec 23-26 social card (Kevin: look for permitted photos for PA Posse, NARC, Scelzi first); Tim Delrose second source; Dec 23 TDIH empty; GA4 ID.
+
+## 2026-12-23 (Wed) about 7:00 AM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2026-12-23 built on main aed7237. GitHub refused the run's push; the thread rebuilt and saved it. Waiting on Kevin's "push".
+- Stories (2 of 4 for today):
+  1. usac-cra-2027-schedule-17-races.html: USAC/CRA 17-race 2027 schedule (Dec 22). Non-wing + Latest. Sources: USAC/CRA release by Lance Jennings via Hoseheads (Dec 21) + SPEED SPORT (Dec 22). Photo: existing images/johnson-cra-threepeat-2026.jpg (R.J. Johnson; Rich Forman / USAC); headline names Johnson.
+  2. world-of-outlaws-all-time-win-list-2026-moves.html: WoO all-time win list moves (Dec 22). Wing + Latest. Source: World of Outlaws (Alex Nieten, Dec 22). Photo: existing images/gravel-championship-2026.jpg (Gravel with WoO champion trophy; viewed); headline leads with Gravel.
+- Thread fact check: every date and number matches SPEED SPORT and the WoO article. Fixes: dropped "The schedule is subject to change" (not in SPEED SPORT); "Monday" changed to "on Dec. 22" (Dec 22 is a Tuesday); "Doug Wolfgang, fifth with 140" changed to "Doug Wolfgang is nine ahead of him with 140" (article doesn't give his rank).
+- Homepage: Updated Dec 23. Roll-offs (in archive): Garet Williamson, Justin Grant Passing Master, Drivers of the Year poll, Rumble Night 1. Search index rebuilt (1039 entries).
+- Checks: story_tool.py check 0 errors, 0 warnings across 125 story pages; check_index.py OK (1111 vs 1110 lines); local links resolve; index.html closes </html>.
+- Skipped: Tim Delrose (single source). USAC Eastern Storm 2027 point fund (already live). Hafertepe 360 Poll release (already live). Kyle Cummins Non-Wing Poll (already live).
+- Still open: permitted photos for Rumble Night 1, Liguori finale, Dominic Scelzi, Williams Grove DMI, PA Posse, NARC.
+For Grokbot: Tim Delrose, 83 (1980 & 1983 USAC Silver Crown entrant champion, died Dec 21) | Dec 22 | USAC only; publish only if an independent second source turns up.
