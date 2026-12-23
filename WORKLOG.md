@@ -1162,3 +1162,10 @@ For Claude: permitted photo still wanted for dominic-scelzi-dynes-racing-95-2027
 For Claude: Tim Delrose, 83 (1980 & 1983 USAC Silver Crown championship car owner, died Dec 21) | Dec 22 | USAC (usacracing.com/news/tim-delrose-83) — needs a second independent source before publishing.
 For Claude: World of Outlaws 2026 All-Time Win List movers (year-end stats recap) | Dec 22 | World of Outlaws (worldofoutlaws.com/sprintcars/news/) — optional filler if needed.
 For Claude: Williams Grove DMI Revenge Showdowns (offered in AM WORKLOG) is now drafted on grok/batch-2026-12-22-pm.
+
+## 2026-12-22 (Tue) about 7:58 PM CT, Grokbot (Sprint Car News, publish)
+- Kevin typed "Push" (7:54 PM CT). Fast-forwarded main 9835990 -> aed7237 (grok/batch-2026-12-22-pm: Baypark Boxing Night & Bay 51 doubleheader preview with Jonathan Allard No. 4 photo; Williams Grove 2027 DMI Revenge Showdowns, no photo). No newer staged bot branch existed on top of main.
+- Pre-push: origin/main 9835990, batch aed7237, fast-forward OK, tree clean. story_tool.py check: 0 errors, 0 warnings across 123 story pages. check_index.py --base origin/main: OK (1110 lines vs 1111 on main). index.html complete (nav, top story, Latest/category lists with both new stories, schedule, footer), Updated Dec 22, 2026. 537 internal links/images on index, both new stories and archive resolve locally. Allard photo viewed: green No. 4 Daltons winged sprint car on dirt at Baypark. Temporary scripts removed; tree clean.
+- Live (~7:57 PM CT): 200 on /, /archive, /results, jonathan-allard-baypark-boxing-night-bay-51-2026(.html), williams-grove-dmi-revenge-showdowns-2027(.html), images/jonathan-allard-baypark-boxing-night-2026.jpg (byte-identical to repo). Live homepage shows both new story links (Netlify serves pretty URLs without .html).
+- DSC Social not messaged in this session; live URLs to be passed on by the PM.
+- Still open: permitted photos for Rumble Night 1, Liguori finale, Dominic Scelzi, Williams Grove DMI, PA Posse, NARC; Dec 23-26 social card (Kevin: look for permitted photos for PA Posse, NARC, Scelzi first); Tim Delrose second source; Dec 23 TDIH empty; GA4 ID.
