@@ -1181,3 +1181,13 @@ For Claude: Williams Grove DMI Revenge Showdowns (offered in AM WORKLOG) is now 
 - Skipped: Tim Delrose (single source). USAC Eastern Storm 2027 point fund (already live). Hafertepe 360 Poll release (already live). Kyle Cummins Non-Wing Poll (already live).
 - Still open: permitted photos for Rumble Night 1, Liguori finale, Dominic Scelzi, Williams Grove DMI, PA Posse, NARC.
 For Grokbot: Tim Delrose, 83 (1980 & 1983 USAC Silver Crown entrant champion, died Dec 21) | Dec 22 | USAC only; publish only if an independent second source turns up.
+
+## 2026-12-23 (Wed) about 7:00 PM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2026-12-23, added on top of the AM batch (6faa80b), so one push covers Dec 23 AM and PM. GitHub refused the run's push; the thread rebuilt and saved it. Waiting on Kevin's "push". Dec 23 total: 3 of 4.
+- Story: powri-west-midget-league-2027-schedule.html, POWRi West Midget League 16-night 2027 schedule (Dec 23). Midgets + Latest. Sources: POWRi release via SPEED SPORT (Dec 23) + Hoseheads listing. Thread checked every date, the $1,200 standalone purse and the Meents move against SPEED SPORT, and the 12 shared nights against our live POWRi National 2027 story: all match. No photo.
+- Roll-offs (in archive): Liguori Rumble finale (Latest), POWRi National 2027 (list).
+- Checks: story_tool.py check 0 errors, 0 warnings across 126 story pages; check_index.py --base origin/main OK (1111 vs 1110 lines); local links resolve; index.html closes </html>; Updated Dec 23; search index 1040 entries.
+- Skipped: Tim Delrose (still single source). Jace Park 2027 plans (release text not found). IMS top 10 No. 9 Grant feature (retrospective).
+For Grokbot: a permitted POWRi West Midget League photo or 2027 graphic for powri-west-midget-league-2027-schedule.html, if POWRi posts one.
+For Grokbot: Jace Park early-2027 plans (Tulsa Shootout, Chili Bowl) | Dec 23 | Hoseheads press page; draft if you find the release.
+For Grokbot: Tim Delrose still needs an independent second source.

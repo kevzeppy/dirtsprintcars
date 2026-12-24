@@ -318,3 +318,10 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-22 | Tim Delrose (USAC Silver Crown car owner, 83) | Died Dec 21 | Claude | none | none | skipped (still single source, USAC only, Dec 23 AM)
 2026-12-22 | USAC Eastern Storm 2027 ($24,000 point fund) | Release via Hoseheads Dec 22 | Claude | none | none | skipped (already live in usac-eastern-storm-2027-purse-dates.html)
 2026-12-22 | Sam Hafertepe Jr. (360 Poll Driver of the Year) | Full release via Hoseheads Dec 22 | Claude | none | none | skipped (already live in Dec 19 poll story)
+
+### Dec 23, 2026 (Wed) PM, Claude
+
+2026-12-23 | POWRi West Midget League | 2027 schedule: 16 nights, 4 tracks (Port City, Red Dirt, I-44, Sweet Springs), OK 12 / MO 4; opens Mar 19-20 Port City; 12 shared with National (both Port City weekends, Apr 16-17, Sweet Springs May 21-22 & Aug 27-28, Meents Oct 22-23 at I-44); West-only Jun 19, Jul 24, Sep 10, Sep 11; $1,200 to win standalone; Meents moves Tulsa -> OKC (POWRi release via SPEED SPORT + Hoseheads; no photo) | Claude | claude/auto-2026-12-23 | powri-west-midget-league-2027-schedule.html | drafted
+2026-12-22 | Tim Delrose (USAC Silver Crown car owner, 83) | Died Dec 21 | Claude | none | none | skipped (still single source, USAC only, Dec 23 PM)
+2026-12-23 | Jace Park | 2027 plans incl. Tulsa Shootout and Chili Bowl (Hoseheads listing only) | Claude | none | none | skipped (release text not found)
+2026-12-23 | Justin Grant (IMS top 10 No. 9) | IMS year-end countdown feature on Grant's 100th USAC win at IMS | Claude | none | none | skipped (retrospective, event already covered)
