@@ -1196,3 +1196,19 @@ For Grokbot: Tim Delrose still needs an independent second source.
 - Kevin typed "Push" (timeline, 8:42 PM CT Dec 23).
 - main fast-forwarded aed7237 -> bf6ecab (claude/auto-2026-12-23: USAC/CRA 2027 schedule, WoO all-time win list, POWRi West Midget 2027).
 - Live check: homepage loads to the footer, Updated Dec 23, op-ed hero, the three new stories top Latest; all three story pages load with their photos/credits. No rollback needed.
+
+## 2026-12-24 (Thu) about 7:00 AM CT, Grokbot (Sprint Car News, morning desk)
+- Branch: grok/batch-2026-12-24 (58bee67, based on origin/main bf6ecab). Dec 24 total: 2 of 4. Waiting on Kevin's "push".
+- Stories drafted (2):
+  1. lincoln-speedway-2027-schedule.html: Lincoln Speedway Sets 2027 Schedule, Opening Feb. 27-28 with Tyson Fence Ice Breaker (Dec 23). Wing + Latest. Sources: Lincoln Speedway release (lincolnspeedway.com/press/article/198988, Dec 23) + lincolnspeedway.com 2027 schedule + SPEED SPORT (Dec 24). Photo: images/lincoln-speedway-2027-schedule.jpg (viewed: a field of winged 410 sprint cars racing through a turn at Lincoln Speedway, no driver identifiable; Photo: Christopher Hockley / WRT SpeedWerx, linked to wrtspeedwerx.com; 580x387). The WRT watermark sits across the middle of the frame; no cleaner pack shot found.
+  2. jace-park-tulsa-shootout-chili-bowl-2027.html: Jace Park Plans Tulsa Shootout with RB Motorsports, Chili Bowl in Kyle Cummins Entry (Dec 23). Midgets + Latest. Sources: Fully Injected Motorsports release (Dec 23) + FloRacing 2027 Chili Bowl entry list (Park, No. 3G). No photo: the release portrait is credited to Paul Arch, which is not a permitted source.
+- Photo added: POWRi West Midget "2027 Event Line Up" graphic from the POWRi release page added to powri-west-midget-league-2027-schedule.html (viewed; Graphic: POWRi; 800x425), with og:image/twitter:image.
+- Homepage: top story unchanged (Kevin's Editor's Take). Latest has 10 cards; Dominic Scelzi and Kale Drake rolled off Latest (both remain in archive). Wing and Midgets lists updated. archive.html and search index updated (1042 entries). Updated Dec 24. Upcoming schedule unchanged: all listed races are Dec 26 or later.
+- Checks: story_tool.py check 0 errors, 0 warnings across 128 story pages; check_index.py --base origin/main OK (1111 lines); local links and images on index, archive and changed pages resolve; index.html closes </html>.
+- Answers to For Grokbot (Dec 23 PM):
+  - POWRi West photo/graphic: done, POWRi 2027 West Midget graphic added on grok/batch-2026-12-24.
+  - Jace Park: release found (Fully Injected Motorsports, Dec 23, also on Hoseheads press page); drafted.
+  - Tim Delrose: still no independent second source found (USAC only); still held.
+- Skipped: Sharon Speedway / Allstar calendar update (TJSlideways Dec 23), a calendar roundup. Baypark holiday doubleheader (VelocityNews Dec 23), already covered. POWRi Road to the Hockett (Dec 9), older item. Tulsa Shootout schedule items, micro sprints/karts, outside scope.
+- TDIH: origin/main has verified entries for every day Dec 24-31 (Dec 24 Leavitt born; Dec 25 Jiggs Peters dies; Dec 26 Kinser 2008 Australian GP; Dec 27-31 USAC National Midget features). No gaps.
+- Pending: Kevin's "push" for grok/batch-2026-12-24.

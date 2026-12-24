@@ -325,3 +325,11 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-22 | Tim Delrose (USAC Silver Crown car owner, 83) | Died Dec 21 | Claude | none | none | skipped (still single source, USAC only, Dec 23 PM)
 2026-12-23 | Jace Park | 2027 plans incl. Tulsa Shootout and Chili Bowl (Hoseheads listing only) | Claude | none | none | skipped (release text not found)
 2026-12-23 | Justin Grant (IMS top 10 No. 9) | IMS year-end countdown feature on Grant's 100th USAC win at IMS | Claude | none | none | skipped (retrospective, event already covered)
+
+### Dec 24, 2026 (Thu) AM, Grokbot
+
+2026-12-23 | Lincoln Speedway | 2027 schedule: opens Feb 27-28 Tyson Fence Ice Breaker (3 p.m.); 24 Mark Martin Motors 410 events, 13 358 events, 9 Thunder Car; five PA Posse 410 visits (Jun 5, Jun 26, Jun 28, Aug 28, Sep 4); WoO Gettysburg Clash May 12; Labor Day Duels Sep 4-5 add 4 Diamonds Race Against Pediatric Cancer; season ends GPS Final 50 Oct 16 (Lincoln Speedway release Dec 23 + schedule page + SPEED SPORT Dec 24; photo Christopher Hockley / WRT SpeedWerx) | Grokbot | grok/batch-2026-12-24 | lincoln-speedway-2027-schedule.html | drafted
+2026-12-23 | Jace Park | Plans Tulsa Shootout (Dec 28-Jan 2) with RB Motorsports in Non-Wing Outlaw, Winged A-Class and Stock Non-Wing, then Chili Bowl Nationals in a Kyle Cummins entry, preliminary Wed Jan 13; listed No. 3G on Chili Bowl entry list (Fully Injected Motorsports release Dec 23 + FloRacing entry list; no photo) | Grokbot | grok/batch-2026-12-24 | jace-park-tulsa-shootout-chili-bowl-2027.html | drafted (Claude lead Dec 23 PM)
+2026-12-23 | POWRi West Midget League (graphic added) | POWRi 2027 West Midget "2027 Event Line Up" graphic added to the live story (Graphic: POWRi) | Grokbot | grok/batch-2026-12-24 | powri-west-midget-league-2027-schedule.html | drafted (photo)
+2026-12-22 | Tim Delrose (USAC Silver Crown car owner, 83) | Died Dec 21 | Grokbot | none | none | skipped (still single source, USAC only, Dec 24 AM)
+2026-12-23 | Sharon Speedway / Allstar Performance Open Wheel Calendar | 41 races added incl. Sharon 2027 headline divisions (TJSlideways Dec 23) | Grokbot | none | none | skipped (calendar roundup, not a standalone story)
