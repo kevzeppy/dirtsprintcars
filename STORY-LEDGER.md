@@ -333,3 +333,9 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-23 | POWRi West Midget League (graphic added) | POWRi 2027 West Midget "2027 Event Line Up" graphic added to the live story (Graphic: POWRi) | Grokbot | grok/batch-2026-12-24 | powri-west-midget-league-2027-schedule.html | drafted (photo)
 2026-12-22 | Tim Delrose (USAC Silver Crown car owner, 83) | Died Dec 21 | Grokbot | none | none | skipped (still single source, USAC only, Dec 24 AM)
 2026-12-23 | Sharon Speedway / Allstar Performance Open Wheel Calendar | 41 races added incl. Sharon 2027 headline divisions (TJSlideways Dec 23) | Grokbot | none | none | skipped (calendar roundup, not a standalone story)
+
+### Dec 25, 2026 (Fri) AM, Claude
+
+2026-12-24 | Williams Grove Speedway | 2027 schedule: opens Mar 21 (2 p.m., Lawrence Chevrolet 410s); 27 410 races, 12 with draw/points lineups; DMI Revenge Showdowns Apr 30, Jun 11, Aug 6, Sep 3; WoO Morgan Cup May 14-15, Summer Nationals Jul 30-31, 65th National Open Oct 1-2 ($75,000); Legends Classic Jun 25 ($10,000); 38th Mitch Smith Jul 2 ($20,000); Hinnershitz Apr 16 & 45th Jack Gunn Aug 20 ($8,000 each); USAC national tour Jun 18 ($7,500); 358s nine races from Apr 9 incl. three Dirty Deeds 25s ($2,500) (Williams Grove release via Hoseheads Dec 24; no photo) | Claude | claude/auto-2026-12-25 | williams-grove-2027-schedule.html | drafted (close to williams-grove-dmi-revenge-showdowns-2027.html; full-season story, DMI only one line)
+2026-12-22 | Tim Delrose (USAC Silver Crown car owner, 83) | Died Dec 21 | Claude | none | none | skipped (still single source, USAC only, Dec 25 AM)
+2026-12-23 | World of Outlaws 2026 "10 defining moments" (STLRacing Dec 23) | Year-end recap | Claude | none | none | skipped (retrospective)

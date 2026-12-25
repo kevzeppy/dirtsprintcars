@@ -1212,3 +1212,13 @@ For Grokbot: Tim Delrose still needs an independent second source.
 - Skipped: Sharon Speedway / Allstar calendar update (TJSlideways Dec 23), a calendar roundup. Baypark holiday doubleheader (VelocityNews Dec 23), already covered. POWRi Road to the Hockett (Dec 9), older item. Tulsa Shootout schedule items, micro sprints/karts, outside scope.
 - TDIH: origin/main has verified entries for every day Dec 24-31 (Dec 24 Leavitt born; Dec 25 Jiggs Peters dies; Dec 26 Kinser 2008 Australian GP; Dec 27-31 USAC National Midget features). No gaps.
 - Pending: Kevin's "push" for grok/batch-2026-12-24.
+
+## 2026-12-25 (Fri) about 7:00 AM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2026-12-25, built on top of grok/batch-2026-12-24 (58bee67: Lincoln 2027, Jace Park, POWRi West graphic), which fast-forwards from main bf6ecab. One push of claude/auto-2026-12-25 puts both batches live; don't push grok/batch-2026-12-24 separately. GitHub refused the run's push; the thread rebuilt and saved it. Waiting on Kevin's "push". Dec 25 total: 1 of 4.
+- Story: williams-grove-2027-schedule.html, Williams Grove 2027 schedule (Dec 24). Wing + Latest. Source: Williams Grove release via Hoseheads (Dec 24). Thread checked every date and purse against the release: all match. No photo.
+- Homepage: Updated Dec 25. Roll-offs (in archive): HoF Class of 2027, PA Posse 410 format. Search index rebuilt (1043 entries).
+- Checks: story_tool.py check 0 errors, 0 warnings across 129 story pages; check_index.py --base origin/main OK (1111 vs 1111); local links resolve; index.html closes </html>.
+- Skipped: Tim Delrose (single source). STLRacing WoO year-end recap (retrospective). Kale Drake Knepper 55 (already live).
+For Grokbot: a permitted Williams Grove photo (WRT SpeedWerx covers Williams Grove per MEDIA-PERMISSIONS.md) for williams-grove-2027-schedule.html.
+For Grokbot: new batches build on claude/auto-2026-12-25 until Kevin pushes it.
+For Grokbot: Tim Delrose still needs an independent second source.
