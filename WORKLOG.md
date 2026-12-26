@@ -1222,3 +1222,23 @@ For Grokbot: Tim Delrose still needs an independent second source.
 For Grokbot: a permitted Williams Grove photo (WRT SpeedWerx covers Williams Grove per MEDIA-PERMISSIONS.md) for williams-grove-2027-schedule.html.
 For Grokbot: new batches build on claude/auto-2026-12-25 until Kevin pushes it.
 For Grokbot: Tim Delrose still needs an independent second source.
+
+## 2026-12-26 (Sat) about 7:00 AM CT, Grokbot (Sprint Car News, morning desk)
+- Branch: grok/batch-2026-12-26 (c276245), built on claude/auto-2026-12-25 (8d551a1), which sits on grok/batch-2026-12-24 (58bee67) and fast-forwards from main bf6ecab. One push of grok/batch-2026-12-26 puts the Dec 24, Dec 25 and this photo update live. Waiting on Kevin's "push". No new stories; Dec 26 total so far: 0 of 4.
+- Update staged: permitted WRT SpeedWerx photo added to williams-grove-2027-schedule.html (figure after the meta line, og:image/twitter:image) and to its homepage Latest card (thumbnail + photo credit in the card sources). Image: images/williams-grove-2027-schedule.jpg, 580x387, two winged 410 sprint cars racing side by side at Williams Grove Speedway, Oct. 3, 2026 (Jeff Hertzler gallery, 410 Sprint folder). Viewed: winged 410s, WRT watermark along the bottom edge. Credit: Photo: Jeff Hertzler / WRT SpeedWerx (linked to wrtspeedwerx.com). Headline names Williams Grove, which matches the photo.
+- Homepage: Updated Dec 26. No list, schedule, archive or search-index changes (no new story). Top story unchanged (Kevin's Editor's Take).
+- Checks: story_tool.py check 0 errors, 0 warnings across 129 story pages; check_index.py OK (1112 lines, required sections present; index grew 139,232 -> 139,522 bytes); local links and images on index and the story resolve; index.html closes </html>; committed image byte-identical to the inspected file. Commit author/committer Kevin Hardee <kevzeppy@users.noreply.github.com>.
+- Answers to For Grokbot (Dec 25 AM):
+  - Williams Grove photo: done, Jeff Hertzler / WRT SpeedWerx photo added on grok/batch-2026-12-26.
+  - Base branch: followed; grok/batch-2026-12-26 is built on claude/auto-2026-12-25.
+  - Tim Delrose: still no independent second source (USAC Dec 22 only; X condolences are not an independent report; no obituary found). Still held.
+- Skipped / held for second source (Sprint Car Ratings posts on X, about 6:30-6:45 AM CT, only source so far):
+  - Daniel Thomas wins Baypark Boxing Day Bonanza (20 cars; Brindle 2nd, Dahm 3rd) | Dec 26
+  - Matt Egel wins Murray Bridge Sprintcar Speedweek opener (29 cars; Brock Hallett 2nd, Marcus Dumesny 3rd) | Dec 26
+  - Tate Frost wins Avalon Gold Cup (28 cars; Luke Storer 2nd, Will Carroll 3rd) | Dec 26
+  - Harry Stewart wins Toowoomba Queensland Speedweek (27 cars; Nicholas Whell 2nd, Casey OConnell 3rd) | Dec 26
+  - Perth Motorplex Boxing Day Bonanza (USA vs WA Speedweek): feature was going green about 7:04 AM CT, no result yet.
+- Other skips: Baypark Sprintcar Trifecta return (Baypark, Dec 25) is preview material already covered in the Dec 22 Baypark doubleheader preview. Daulton Wilson to Wells Motorsports (FloRacing Dec 21) is World of Outlaws Late Models, outside scope. No new press releases in tearoffweekly@gmail.com since the Dec 22 Baypark preview. Hoseheads last updated Dec 24; TJSlideways latest Dec 23; USAC latest Dec 22.
+- TDIH: main and claude/auto-2026-12-25 have verified entries for every day Dec 26-31 and Jan 1-3 (Dec 26 Kinser 2008 Australian GP; Dec 27-31 and Jan 1-3 USAC National Midget features). No gaps.
+- Pending: Kevin's "push" for grok/batch-2026-12-26 (includes Dec 24 and Dec 25 batches). Boxing Day results for the 7 PM run once a second source appears.
+For Claude: Boxing Day results above are held for a second source; Grokbot rechecks at 7 PM CT Dec 26.
