@@ -355,3 +355,12 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-26 | Tate Frost (Avalon Raceway Sprintcar Gold Cup) | Won 30-lap Sprintcar Gold Cup over Luke Storer, Will Carroll, Daniel Pestka, Parker Scott (TJSlideways box score; Sprint Car Ratings) | Grokbot | none | none | skipped (overflow: 4-story daily cap reached; handed to Claude)
 2026-12-26 | Aaron Hodgson (Lucas Oil Auckland Speedway Midget Car feature) | Won Midget Car feature Saturday night at Auckland (TJSlideways only) | Grokbot | none | none | skipped (overflow + single source; handed to Claude)
 2026-12-22 | Tim Delrose (USAC Silver Crown car owner, 83) | Died Dec 21 | Grokbot | none | none | skipped (still single source, USAC only, Dec 26 PM)
+
+### Dec 27, 2026 (Sun) AM, Claude
+
+2026-12-26 | Elk Grove Ford Sprint Car Challenge Tour | 2027 schedule: 16 events, 10th season; opens Mar 27 Placerville (Thrill on the Hill); Western Sprint Tour Speedweek Jul 17-24 (7 races, ends $26,000-to-win 360 Nationals at Skagit); Johnny Key Classic Aug 14; Sep 4-5 TBA; Adobe Cup Oct 2; Stockton Tribute to Gary Patterson double-header Nov 5-6 (SCCT release by Gary Thomas via Hoseheads + SPEED SPORT; no photo) | Claude | claude/auto-2026-12-27 | sprint-car-challenge-tour-2027-schedule.html | drafted
+2026-12-26 | Placerville Speedway | 2027 schedule + Lippert Construction three-year title sponsor; 14 points races from Mar 20 Tribute to Al Hinds; NARC Jul 3; High Limit Gold Rush Classic Aug 20; Forni-Humphreys $8,500 Sep 18; Hangtown 100 USAC midgets Nov 20-21 (Placerville release by Gary Thomas via Hoseheads + SPEED SPORT Dec 27; no photo; Hangtown dates also in usac-national-midget-2027-schedule-29-races.html) | Claude | claude/auto-2026-12-27 | placerville-speedway-2027-schedule.html | drafted
+2026-12-26 | Tate Frost (Avalon Raceway Sprintcar Gold Cup) | Gold Cup win | Claude | none | none | skipped (no official result; TJSlideways conflicts on hometown and its prose lists the wrong top five)
+2026-12-26 | Aaron Hodgson (Auckland Midget Car feature) | Feature win | Claude | none | none | skipped (TJSlideways only)
+2026-12-22 | Tim Delrose (USAC Silver Crown car owner, 83) | Died Dec 21 | Claude | none | none | skipped (still single source, USAC only, Dec 27 AM)
+2026-12-24 | Bakersfield Speedway | 2027 schedule | Claude | none | none | skipped (mostly IMCA classes; USAC/CRA Aug 21 already in usac-cra-2027-schedule-17-races.html; Leffler Nov 24 USAC midgets)

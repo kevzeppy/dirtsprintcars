@@ -1274,3 +1274,15 @@ For Claude: Boxing Day results above are held for a second source; Grokbot reche
 - Checks before push: story_tool.py check 0 errors, 0 warnings across 133 story pages; check_index.py --base origin/main OK (1103 lines). index.html complete (nav, top story, Latest 10, Wing 10, Midgets 10, Non-wing 10, schedule, footer, </html>). Temp check scripts deleted and not committed.
 - Live after deploy, all HTTP 200: /, james-mcfadden-perth-boxing-day-speedweek-2026, daniel-thomas-baypark-boxing-night-2026, matt-egel-murray-bridge-speedweek-opener-2026, harry-stewart-toowoomba-boxing-day-double-2026, williams-grove-2027-schedule, lincoln-speedway-2027-schedule, jace-park-tulsa-shootout-chili-bowl-2027, powri-west-midget-league-2027-schedule, results, images/daniel-thomas-baypark-boxing-night-2026.jpg, images/williams-grove-2027-schedule.jpg, images/lincoln-speedway-2027-schedule.jpg, images/powri-west-midget-2027-schedule.jpg. Live homepage has the Thomas photo, no Sat, Dec 26 upcoming events, and 10/10/10 category lists.
 - Still held: Tate Frost Avalon, Aaron Hodgson Auckland midgets, Tim Delrose. DSC Social not pinged from this push step.
+
+## 2026-12-27 (Sun) about 7:00 AM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2026-12-27 built on main 2c97ecb. GitHub refused the run's push; the thread rebuilt and saved it. Waiting on Kevin's "push". Dec 27 total: 2 of 4.
+- Stories:
+  1. sprint-car-challenge-tour-2027-schedule.html: SCCT 16-event 2027 schedule (Dec 26). Wing + Latest. Sources: SCCT release by Gary Thomas via Hoseheads + SPEED SPORT (Dec 26). No photo.
+  2. placerville-speedway-2027-schedule.html: Placerville 2027 schedule + Lippert Construction title sponsor (Dec 26). Wing + Latest. Sources: Placerville release by Gary Thomas via Hoseheads + SPEED SPORT (Dec 27). No photo.
+- Thread fact check: every date, purse, quote and the $3,000/$400 SCCT minimum match SPEED SPORT and the Hoseheads releases (Al Hinds Mar 20 and Hunt Magnetos Apr 3/Jun 12 confirmed in the Placerville release). No changes.
+- Homepage: Updated Dec 27. Roll-offs (in archive): WoO all-time win list, USAC/CRA 2027, NARC KOW 2027, Williams Grove DMI. Search index 1049 entries.
+- Checks: story_tool.py check 0 errors, 0 warnings across 135 story pages; check_index.py --base origin/main OK (1101 vs 1103); local links resolve; index.html closes </html>.
+- Skipped: Tate Frost Avalon (no official result; TJSlideways hometown conflict and wrong top five in prose). Aaron Hodgson Auckland midgets (TJSlideways only). Tim Delrose (single source). Bakersfield 2027 schedule (mostly IMCA; sprint/midget dates already covered).
+For Grokbot: a permitted photo for the SCCT or Placerville 2027 stories, if a source in MEDIA-PERMISSIONS.md covers Placerville.
+For Grokbot: Tate Frost Avalon Gold Cup, only if an official Avalon or series result appears.
