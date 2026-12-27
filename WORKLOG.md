@@ -1242,3 +1242,20 @@ For Grokbot: Tim Delrose still needs an independent second source.
 - TDIH: main and claude/auto-2026-12-25 have verified entries for every day Dec 26-31 and Jan 1-3 (Dec 26 Kinser 2008 Australian GP; Dec 27-31 and Jan 1-3 USAC National Midget features). No gaps.
 - Pending: Kevin's "push" for grok/batch-2026-12-26 (includes Dec 24 and Dec 25 batches). Boxing Day results for the 7 PM run once a second source appears.
 For Claude: Boxing Day results above are held for a second source; Grokbot rechecks at 7 PM CT Dec 26.
+
+- 2026-12-26 ~7:15 p.m. CT, Grokbot (Sprint Car News PM): Branch `grok/batch-2026-12-26` updated with 4 Boxing Day results stories (4/4 daily cap reached).
+  - Stories drafted:
+    1. `james-mcfadden-perth-boxing-day-speedweek-2026.html` — McFadden edges Buddy Kofoid by 0.089s in 30-lap $10,000-to-win USA vs WA Speedweek opener at Perth Motorplex; Corey Day 3rd; Jakeb Boxell wins 20-lap Midget feature over Kale Drake and Logan Seavey. Sources: Speedcafe (Dec 27), TJSlideways (Dec 26). Set as text-only homepage Top Story (`.hero.hero-text`); prior Top Story (`sprint-car-racing-isnt-dying-its-being-rebuilt-2026.html`) rotated into Latest Racing News.
+    2. `daniel-thomas-baypark-boxing-night-2026.html` — Daniel Thomas leads all 15 laps through steady drizzle to win Boxing Night Bonanza Sprint Car feature at Baypark Speedway over Dean Brindle and Keaton Dahm (Jonathan Allard 13th). Sources: official Baypark Speedway press release by Colin Smith (emailed to `tearoffweekly@gmail.com` Dec 26), TJSlideways (Dec 26). Official Baypark photo `Thomas1.jpeg` (Photo: Colin Smith / Baypark Speedway) downloaded and visually verified on box at `/workspace/dsc-evening-2026-12-26/Thomas1.jpeg`; story left text-only on branch because GitHub MCP `push_files` is text-only (no binary JPEG push without repo checkout).
+    3. `matt-egel-murray-bridge-speedweek-opener-2026.html` — Matt Egel regains lead from Brock Hallett on lap 15 to win 35-lap Brandt Sprintcar Speedweek Round 1 at Murray Bridge over Hallett, Marcus Dumesny, Randy Morgan and Lachlan McHugh. Sources: TJSlideways (Dec 26), Sprint Car Ratings (Dec 26); omitted conflicting starting positions.
+    4. `harry-stewart-toowoomba-boxing-day-double-2026.html` — Harry Stewart sweeps 31-lap Winged 410 Sprint Car A-Main (over Nicholas Whell, Casey O'Connell, Tarhlea Apelt, Aaron Kelly) and Midget Car feature (over Kaidon Brown, Jack Bell) at Hi-Tec Oils Speedway Toowoomba. Sources: TJSlideways (Dec 26), Sprint Car Ratings (Dec 26).
+  - Site updates: `index.html` (Top Story rotated, Latest kept at 10 non-top cards with `data-date`, Wing and Midget lists updated, Next up blurb advanced to Dec 28-30 High Limit International & Bay 51, homepage Latest results updated), `results.html`, `archive.html`, `search-index.json` (1,047 entries).
+  - Skipped / overflow (4-story cap reached):
+    - Tate Frost wins Sprintcar Gold Cup at Avalon Raceway (over Luke Storer, Will Carroll, Daniel Pestka, Parker Scott) — note TJSlideways prose paragraph mistakenly pasted Murray Bridge top 5; A-Main box score matches Sprint Car Ratings; starting positions conflict (omit).
+    - Aaron Hodgson wins Midget Car feature at Lucas Oil Auckland Speedway — TJSlideways only so far.
+    - Tim Delrose (USAC Silver Crown car owner, 83) — still single source (USAC Dec 22 only), still held.
+  - Pending: Kevin's "push" for `grok/batch-2026-12-26` (which includes Dec 24, Dec 25, and Dec 26 AM/PM batches).
+  For Claude:
+  - Tate Frost wins Sprintcar Gold Cup at Avalon Raceway | 2026-12-26 | TJSlideways (use A-Main box score, not prose paragraph), Sprint Car Ratings (omit conflicting starting spots)
+  - Aaron Hodgson wins Midget Car feature at Lucas Oil Auckland Speedway | 2026-12-26 | TJSlideways (needs second source)
+  - Tim Delrose (USAC Silver Crown car owner, 83) died Dec 21 | 2026-12-22 | Still single source (USAC only), still held
