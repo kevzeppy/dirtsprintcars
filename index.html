@@ -46,9 +46,9 @@ nav a[aria-current]{color:#fff;border-bottom-color:var(--red)}
 .hero{display:block;position:relative;overflow:hidden;background:var(--panel);margin-top:48px}
 .hero img{display:block;width:100%;height:clamp(360px,52vw,640px);object-fit:cover;object-position:50% 42%}
 .hero img.hero-portrait{object-position:top}
-.hero-text{border-top:3px solid var(--red)}
-.hero.hero-text .shade{display:none}
-.hero.hero-text .copy{position:static;max-width:760px;padding:clamp(28px,4vw,48px)}
+#hero-text{border-top:3px solid var(--red)}
+.hero#hero-text .shade{display:none}
+.hero#hero-text .copy{position:static;max-width:760px;padding:clamp(28px,4vw,48px)}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,14,15,.92) 0%,rgba(14,14,15,.7) 38%,rgba(14,14,15,0) 70%)}
 .hero .copy{position:absolute;left:0;bottom:0;max-width:620px;padding:clamp(20px,4vw,48px);display:flex;flex-direction:column;gap:14px}
 .tag{align-self:flex-start;background:var(--red);color:#fff;padding:5px 10px}
@@ -318,7 +318,7 @@ t.setAttribute('datetime',d.toISOString());t.textContent=d.toLocaleDateString('e
 <main>
 <section class="wrap" aria-label="Featured story">
 <!-- TOP STORY: revolve daily. Priority: driver change, major wins, championship clinches. Multiple strong candidates -> ask Kevin. Never same top story on consecutive days. No new news -> lead with last big story. The current top story must NOT also appear as a card in Latest Racing News. A story enters Latest only after it rotates off the top spot, added at the top of Latest with a data-date. Latest holds the 10 most recent non-top-story items, newest first. -->
-<a href="james-mcfadden-perth-boxing-day-speedweek-2026.html" class="hero hero-text">
+<a href="james-mcfadden-perth-boxing-day-speedweek-2026.html" class="hero" id="hero-text">
 <div class="copy">
 <span class="lbl tag">Results &middot; Perth Motorplex</span>
 <h1 class="disp">James McFadden Edges Buddy Kofoid by 0.089 Seconds in Perth Motorplex Boxing Day Thriller</h1>
@@ -337,9 +337,10 @@ t.setAttribute('datetime',d.toISOString());t.textContent=d.toLocaleDateString('e
 <div class="grid3">
 <!-- NEWS FLOW: Latest holds the 10 most recent stories that are not the current top story (newest first, each with data-date). Do not also place the current top story here. When a story rotates off the top spot, add it at the top of this list. Overflow belongs in archive.html. Category lists (Wing/Midgets/Non-wing) are separate. -->
 <a href="daniel-thomas-baypark-boxing-night-2026.html" class="card" data-date="2026-12-26">
+<span class="ph"><img src="images/daniel-thomas-baypark-boxing-night-2026.jpg" alt="Daniel Thomas in the No. 1 winged sprint car racing on the dirt at Baypark Speedway"></span>
 <span class="lbl red">Results &middot; Baypark Speedway</span>
 <h3 class="disp">Daniel Thomas Wins Boxing Night Bonanza Sprint Car Feature at Baypark Speedway</h3>
-<p>Reigning New Zealand champion Daniel Thomas led all 15 laps through steady drizzle at Baypark Speedway, beating Dean Brindle and Keaton Dahm for his first win of the 2026-27 season. Sources: Baypark Speedway release; TJSlideways.com.</p>
+<p>Reigning New Zealand champion Daniel Thomas led all 15 laps through steady drizzle at Baypark Speedway, beating Dean Brindle and Keaton Dahm for his first win of the 2026-27 season. Sources: Baypark Speedway release; TJSlideways.com; photo: Colin Smith / Baypark Speedway.</p>
 <span class="date">December 26, 2026</span>
 </a>
 <a href="matt-egel-murray-bridge-speedweek-opener-2026.html" class="card" data-date="2026-12-26">
@@ -433,7 +434,7 @@ t.setAttribute('datetime',d.toISOString());t.textContent=d.toLocaleDateString('e
 <div class="res" id="results">
 <h2 class="h2 disp">Latest results</h2>
 <ul class="resbox">
-<li data-date="2026-12-26"><span class="lbl red">Sprintcar &middot; USA vs WA Speedweek &middot; Sat, Dec 26</span><span class="disp" style="font-size:22px;font-weight:700">Boxing Day Bonanza, Perth Motorplex</span><span style="font-size:14px;color:var(--mute)">James McFadden edged Buddy Kofoid by 0.089 seconds in the 30-lap $10,000-to-win feature; Corey Day was third. Jakeb Boxell won the 20-lap Midget feature over Kale Drake and Logan Seavey. Sources: Speedcafe; TJSlideways.com.</span><a href="james-mcfadden-perth-boxing-day-speedweek-2026.html" class="lbl" style="font-size:12px;color:var(--dim)">Full story &rarr;</a></li>
+<li data-date="2026-12-26"><span class="lbl red">Sprintcar &middot; USA vs WA Speedweek &middot; Sat, Dec 26</span><span class="disp" style="font-size:22px;font-weight:700">Boxing Day Bonanza, Perth Motorplex</span><span style="font-size:14px;color:var(--mute)">James McFadden edged Buddy Kofoid by 0.089 seconds in the 30-lap $10,000-to-win feature; Corey Day was third. Jakeb Boxell won the 20-lap Midget feature over Kale Drake and Logan Seavey. Sources: Maddington Toyota Sprintcar Series results; Speedcafe; TJSlideways.com.</span><a href="james-mcfadden-perth-boxing-day-speedweek-2026.html" class="lbl" style="font-size:12px;color:var(--dim)">Full story &rarr;</a></li>
 <li data-date="2026-12-26"><span class="lbl red">Sprintcar &middot; New Zealand &middot; Sat, Dec 26</span><span class="disp" style="font-size:22px;font-weight:700">Boxing Night Bonanza, Baypark Speedway</span><span style="font-size:14px;color:var(--mute)">Daniel Thomas led all 15 laps through steady drizzle to beat Dean Brindle and Keaton Dahm for his first win of the 2026-27 season. Sources: Baypark Speedway release; TJSlideways.com.</span><a href="daniel-thomas-baypark-boxing-night-2026.html" class="lbl" style="font-size:12px;color:var(--dim)">Full story &rarr;</a></li>
 <li data-date="2026-12-26"><span class="lbl red">Sprintcar &middot; Brandt Speedweek &middot; Sat, Dec 26</span><span class="disp" style="font-size:22px;font-weight:700">Speedweek Round 1, Murray Bridge Speedway</span><span style="font-size:14px;color:var(--mute)">Matt Egel regained the lead from Brock Hallett on lap 15 to win the 35-lap opener; Hallett was second and Marcus Dumesny third. Sources: TJSlideways.com; Sprint Car Ratings.</span><a href="matt-egel-murray-bridge-speedweek-opener-2026.html" class="lbl" style="font-size:12px;color:var(--dim)">Full story &rarr;</a></li>
 <li data-date="2026-12-26"><span class="lbl red">Sprintcar &amp; Midget &middot; Australia &middot; Sat, Dec 26</span><span class="disp" style="font-size:22px;font-weight:700">Boxing Day, Hi-Tec Oils Speedway Toowoomba</span><span style="font-size:14px;color:var(--mute)">Harry Stewart swept both the 31-lap Winged 410 Sprint Car feature (over Nicholas Whell and Casey O&rsquo;Connell) and the Midget Car feature (over Kaidon Brown and Jack Bell). Sources: TJSlideways.com; Sprint Car Ratings.</span><a href="harry-stewart-toowoomba-boxing-day-double-2026.html" class="lbl" style="font-size:12px;color:var(--dim)">Full story &rarr;</a></li>
@@ -504,10 +505,6 @@ t.setAttribute('datetime',d.toISOString());t.textContent=d.toLocaleDateString('e
 <li data-date="2026-12-22"><a href="jonathan-allard-baypark-boxing-night-bay-51-2026.html">Dec 22: Jonathan Allard, Baypark sprint cars and Bay 51 midgets set for Dec. 26 &amp; 28 doubleheader</a></li>
 <li data-date="2026-12-22"><a href="williams-grove-dmi-revenge-showdowns-2027.html">Dec 22: Williams Grove launches four-race DMI Revenge Showdowns for 410s in 2027</a></li>
 <li data-date="2026-12-20"><a href="narc-king-of-the-west-2027-schedule.html">Dec 20: NARC King of the West posts 2027 schedule, opening March 6 at Merced</a></li>
-<li data-date="2026-12-19"><a href="pa-posse-410-2027-format-schedule-point-fund.html">Dec 19: PA Posse 410 revises 2027 format, sets 25 dates and $156,000 point fund</a></li>
-<li data-date="2026-12-19"><a href="dominic-scelzi-dynes-racing-95-2027.html">Dec 19: Scelzi to Dynes Racing No. 95</a></li>
-<li data-date="2026-12-19"><a href="north-american-sprint-car-poll-2026-drivers-of-the-year.html">Dec 19: David Gravel, Sam Hafertepe Jr. and Kyle Cummins named 2026 North American Sprint Car Poll Drivers of the Year</a></li>
-<li data-date="2026-12-19"><a href="high-limit-international-perth-2026-entry-list.html">Dec 19: Carson Macedo, Corey Day and Buddy Kofoid headline 43-car High Limit International entry list at Perth</a></li>
 </ul>
 <a href="archive.html" class="lbl more-arch">More in the archive →</a>
 </div>
@@ -527,8 +524,6 @@ t.setAttribute('datetime',d.toISOString());t.textContent=d.toLocaleDateString('e
 <li data-date="2026-12-19"><a href="rumble-in-fort-wayne-night-1-flores-liguori-2026.html">Dec 19: Ryan Flores and Joe Liguori win opening-night midget features at Rumble in Fort Wayne</a></li>
 <li data-date="2026-12-14"><a href="powri-junior-knepper-55-duquoin-2026.html">Dec 14: POWRi midgets race Junior Knepper 55 at Du Quoin Dec. 19</a></li>
 <li data-date="2026-12-11"><a href="beilman-motorsports-four-car-chili-bowl-2027.html">Dec 11: Beilman Motorsports fields four cars at the Chili Bowl</a></li>
-<li data-date="2026-12-11"><a href="colton-robinson-4-kings-usac-midget-2027.html">Dec 11: Colton Robinson joins 4 Kings Racing effort for full 2027 season</a></li>
-<li data-date="2026-12-10"><a href="kevin-thomas-jr-usac-triple-crown-2027.html">Dec 10: Kevin Thomas Jr. to chase USAC Triple Crown in 2027</a></li>
 </ul>
 <a href="archive.html" class="lbl more-arch">More in the archive →</a>
 </div>
@@ -746,12 +741,6 @@ Rich Forman / USAC; Tyler Carr / World of Outlaws; Jamie Webster via Unsplash; p
     {date:'Mon, Dec 28',name:'3rd Annual High Limit International Night 1',track:'Perth Motorplex, Kwinana Beach, WA',country:'Australia',disc:'Sprint car',status:'Upcoming',series:'High Limit',url:'https://www.highlimitracing.com/schedules/2026?id=32714'},
     {date:'Tue, Dec 29',name:'3rd Annual High Limit International Night 2',track:'Perth Motorplex, Kwinana Beach, WA',country:'Australia',disc:'Sprint car',status:'Upcoming',series:'High Limit',url:'https://www.highlimitracing.com/schedules/2026?id=32714'},
     {date:'Wed, Dec 30',name:'3rd Annual High Limit International Finale ($120,000 to win)',track:'Perth Motorplex, Kwinana Beach, WA',country:'Australia',disc:'Sprint car',status:'Upcoming',series:'High Limit',url:'https://www.highlimitracing.com/schedules/2026?id=32714'},
-    {date:'Sat, Dec 26',name:'USA v WA Speedweek Rd 1',track:'Perth Motorplex, Kwinana Beach, WA · 410',country:'Australia',disc:'Sprint car',status:'Upcoming',series:'USA v WA Speedweek',url:'https://www.maddingtontoyotasprintcars.com/schedules/'},
-    {date:'Sat, Dec 26',name:'QLD Summer Speedweek Rd 1',track:'Toowoomba Speedway, QLD · 410',country:'Australia',disc:'Sprint car',status:'Upcoming',series:'QLD Summer Speedweek',url:'https://sprintcarhub.com/pages/2024-2025-australasian-sprint-car-calendar'},
-    {date:'Sat, Dec 26',name:'Sprintcar Speedweek Rd 1',track:'Murray Bridge Speedway, SA · 410',country:'Australia',disc:'Sprint car',status:'Upcoming',series:'Sprintcar Speedweek',url:'https://murraybridgespeedway.au/'},
-    {date:'Sat, Dec 26',name:'Gold Cup',track:'Avalon Raceway, VIC · 410',country:'Australia',disc:'Sprint car',status:'Upcoming',series:'Avalon Raceway',url:'https://sprintcarhub.com/pages/2024-2025-australasian-sprint-car-calendar'},
-    {date:'Sat, Dec 26',name:'NSW Sprintcar Series',track:'Goulburn Speedway, NSW · 410',country:'Australia',disc:'Sprint car',status:'Upcoming',series:'NSW Sprintcar Series',url:'https://sprintcarhub.com/pages/2024-2025-australasian-sprint-car-calendar'},
-    {date:'Sat, Dec 26',name:'Bay Boxing Day Bonanza',track:'Baypark Speedway, Mount Maunganui, NZ · 410',country:'New Zealand',disc:'Sprint car',status:'Upcoming',series:'Baypark Speedway',url:'https://bayparkspeedway.co.nz/race-schedule/'},
     {date:'Sun, Dec 27',name:'Sprintcar Speedweek Rd 2',track:'Tolmer Speedway, SA · 410',country:'Australia',disc:'Sprint car',status:'Upcoming',series:'Sprintcar Speedweek',url:'https://sprintcarhub.com/pages/2024-2025-australasian-sprint-car-calendar'},
     {date:'Mon, Dec 28',name:'Sprintcar Speedweek Rd 3',track:'Borderline Speedway, Mt Gambier, SA · 410',country:'Australia',disc:'Sprint car',status:'Upcoming',series:'Sprintcar Speedweek',url:'https://www.borderlinespeedway.com.au/calendar'},
     {date:'Mon, Dec 28',name:'QLD Summer Speedweek Rd 2',track:'Toowoomba Speedway, QLD · 410, 360/LS',country:'Australia',disc:'Sprint car',status:'Upcoming',series:'QLD Summer Speedweek',url:'https://sprintcarhub.com/pages/2024-2025-australasian-sprint-car-calendar'},
