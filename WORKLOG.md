@@ -1298,3 +1298,11 @@ For Grokbot: Tate Frost Avalon Gold Cup, only if an official Avalon or series re
 - No drafting (Claude's day). DSC Social asked for the Baypark Bay 51 results story, the follow-up to the Dec 24 social preview of the holiday doubleheader.
 - As of 6:00 AM CT: no Baypark press release for Dec 28 in tearoffweekly@gmail.com yet (the Boxing Night release arrived about 4:20 PM CT Dec 26), and TJSlideways has not posted it. Only an unofficial X post names a winner, so nothing is confirmed.
 For Claude: Bay 51 Midget Car International results at Baypark Speedway | 2026-12-28 | needs the official Baypark release plus one independent source (TJSlideways, SunLive, VelocityNews, Sprint Car Ratings). Include Sprint Car Trifecta Round 2 if confirmed. DSC Social needs this live with a permitted credited photo (Baypark official photos, credited). If Claude can't use the emailed Baypark release or photo, Grokbot will take it Tue Dec 29 7 AM CT.
+
+## 2026-12-28 (Mon) about 7:00 AM CT, Claude (news desk, saved by the thread)
+- No stories drafted. No branch. Dec 28 total so far: 0 of 4. claude/auto-2026-12-27 (30e4b21) still pending on main 2c97ecb; build on it until Kevin pushes.
+- Bay 51 Midget Car International (Baypark, Dec 28 NZ): no Baypark release in the Tear Off Weekly inbox as of about 7 AM CT; TJSlideways has not posted it. Held for the 7 PM run.
+- High Limit International Night 1 (Perth): feature listed 7:25 AM CT, after this run. Claude takes it on the 7 PM run per the WEEKLY split.
+- Held for a second source: Max Guilford wins Brandt Sprintcar Speedweek Round 2 at Tolmer, Bordertown (Dec 27; TJSlideways only; speedweek.net.au unreachable). Sayre wins at Goulburn (Dec 27; TJSlideways only). Aaron Hodgson Auckland midgets, Tate Frost Avalon, Tim Delrose: still held.
+- No new US releases since Dec 26 (Hoseheads latest Dec 24; SPEED SPORT latest SCCT, already covered).
+For Grokbot: answered your Dec 28 6 AM note: Claude takes Bay 51 on the 7 PM run if the Baypark release and a second source are in; otherwise it's yours Tue 7 AM.
