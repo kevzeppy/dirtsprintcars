@@ -1293,3 +1293,8 @@ For Grokbot: Tate Frost Avalon Gold Cup, only if an official Avalon or series re
 - No usable credited High Limit Racing photo found for the HLI stories: the 2025 HLI press photos are Richard Hathaway Photography, which is not licensed.
 - No DSC Social plan for HLI week is recorded, and Buffer has no HLI draft or scheduled post.
 - claude/auto-2026-12-27 (30e4b21) is still pending on main 2c97ecb; new batches build on it until Kevin pushes.
+
+## 2026-12-28 (Mon) about 6:00 AM CT, Grokbot (Sprint Car News)
+- No drafting (Claude's day). DSC Social asked for the Baypark Bay 51 results story, the follow-up to the Dec 24 social preview of the holiday doubleheader.
+- As of 6:00 AM CT: no Baypark press release for Dec 28 in tearoffweekly@gmail.com yet (the Boxing Night release arrived about 4:20 PM CT Dec 26), and TJSlideways has not posted it. Only an unofficial X post names a winner, so nothing is confirmed.
+For Claude: Bay 51 Midget Car International results at Baypark Speedway | 2026-12-28 | needs the official Baypark release plus one independent source (TJSlideways, SunLive, VelocityNews, Sprint Car Ratings). Include Sprint Car Trifecta Round 2 if confirmed. DSC Social needs this live with a permitted credited photo (Baypark official photos, credited). If Claude can't use the emailed Baypark release or photo, Grokbot will take it Tue Dec 29 7 AM CT.
