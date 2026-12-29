@@ -1261,14 +1261,12 @@
     "track": "Memorial Coliseum (Fort Wayne, IN)",
     "result": "Tom Bigelow wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1987-02",
-    "source2": "https://www.thethirdturn.com/wiki/1987_USAC_Jolly_Rancher_Candies_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/jan_4.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Jan. 4, 1987 date, Memorial Coliseum in Fort Wayne, Ind., USAC National Midget feature and Tom Bigelow win confirmed by The Third Turn (USAC National Midget:1987-02), Wheels of Speed Jan. 4 page and the USAC Media indoor feature winners list (FloRacing, March 3, 2020). Left out: indoor 100-lap (Wheels of Speed only; The Third Turn marks lap data missing). Top five Bigelow-Rich Vogler-Johnny Parsons-Kevin Doty-Terry Wente (The Third Turn only), left out. Upgraded from single-source to multi-source.",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Jan. 4 page", "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)"]
   },
   {
     "date": "2026-01-05",
@@ -1278,14 +1276,12 @@
     "track": "Memorial Coliseum (Fort Wayne, IN)",
     "result": "Gary Bettenhausen wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_Midget:1975-01",
-    "source2": "https://www.thethirdturn.com/wiki/1975_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/jan_5.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Jan. 5, 1975 date, Memorial Coliseum in Fort Wayne, Ind., USAC National Midget feature and Gary Bettenhausen win confirmed by The Third Turn (USAC Midget:1975-01), Wheels of Speed Jan. 5 page and the USAC Media indoor feature winners list (FloRacing, March 3, 2020). Left out: 75 laps and Howard Linne No. 93 (Wheels of Speed only; The Third Turn marks lap data missing). Left out: top five Bettenhausen-Spike Gehlhausen-Bill Davis-Steve Cannon-Larry Cannon (The Third Turn only). Upgraded from single-source to multi-source.",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Jan. 5 page", "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)"]
   },
   {
     "date": "2026-01-06",
@@ -1295,14 +1291,12 @@
     "track": "Memorial Coliseum (Fort Wayne, IN)",
     "result": "Rich Vogler wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_Midget:1985-01",
-    "source2": "https://www.thethirdturn.com/wiki/1985_USAC_Jolly_Rancher_Candies_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/jan_6.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Jan. 6, 1985 date, Memorial Coliseum in Fort Wayne, Ind., USAC National Midget feature and Rich Vogler win confirmed by The Third Turn (USAC Midget:1985-01), Wheels of Speed Jan. 6 page and the USAC Media indoor feature winners list (FloRacing, March 3, 2020). 100 laps agreed by The Third Turn and Wheels of Speed. Top five Vogler-Jim Hines-Kenneth Nichols-Mel Kenyon-Mike Fedorcak (The Third Turn only), left out. Upgraded from single-source to multi-source.",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Jan. 6 page", "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)"]
   },
   {
     "date": "2026-01-07",
@@ -1312,14 +1306,12 @@
     "track": "Memorial Coliseum (Fort Wayne, IN)",
     "result": "Steve Lotshaw wins",
     "source_url": "https://www.thethirdturn.com/wiki/USAC_National_Midget:1979-01",
-    "source2": "https://www.thethirdturn.com/wiki/1979_USAC_National_Midget_Car_Series_Central",
+    "source2": "https://www.wheelsofspeed.com/history/jan_7.html",
     "category": "race-result",
-    "verified_notes": "Date/track/winner from The Third Turn season log",
+    "verified_notes": "Jan. 7, 1979 date, Memorial Coliseum in Fort Wayne, Ind., USAC National Midget feature and Steve Lotshaw win confirmed by The Third Turn (USAC National Midget:1979-01), Wheels of Speed Jan. 7 page and the USAC Media indoor feature winners list (FloRacing, March 3, 2020). 75 laps agreed by The Third Turn and Wheels of Speed; Wheels of Speed lists the Harry Lotshaw No. 2 (Wheels of Speed only). Top five Lotshaw-Mel Kenyon-Bob Wente-Johnny Parsons-Jeff Nuckles (The Third Turn only), left out. Upgraded from single-source to multi-source.",
     "birthdays": [],
-    "verification": "single-source",
-    "verification_sources": [
-      "The Third Turn (event page + season log, same publisher)"
-    ]
+    "verification": "multi-source",
+    "verification_sources": ["The Third Turn (event page + season log, same publisher)", "Wheels of Speed Jan. 7 page", "USAC Media indoor history list 'USAC's Indoor History Goes Back to the Beginning' via FloRacing (March 3, 2020)"]
   },
   {
     "date": "2026-01-08",
