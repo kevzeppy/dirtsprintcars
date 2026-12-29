@@ -364,3 +364,10 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-26 | Aaron Hodgson (Auckland Midget Car feature) | Feature win | Claude | none | none | skipped (TJSlideways only)
 2026-12-22 | Tim Delrose (USAC Silver Crown car owner, 83) | Died Dec 21 | Claude | none | none | skipped (still single source, USAC only, Dec 27 AM)
 2026-12-24 | Bakersfield Speedway | 2027 schedule | Claude | none | none | skipped (mostly IMCA classes; USAC/CRA Aug 21 already in usac-cra-2027-schedule-17-races.html; Leffler Nov 24 USAC midgets)
+
+### Dec 28, 2026 (Mon) PM, Claude
+
+2026-12-28 | James McFadden (High Limit International night 1, Perth Motorplex) | Won opener after Kingshott tangled with Harding in lapped traffic with 15 to go; Kingshott 2nd, Reutzel 3rd, Goodyer 4th from 22nd, Kofoid 5th; four red flags (High Limit release via MyRacePass + Speedcafe + TJSlideways; lap count and prize amount left out, sources differ; no photo) | Claude | claude/auto-2026-12-28 | james-mcfadden-high-limit-international-night-1-perth-2026.html | drafted (top story; follows high-limit-international-perth-2026.html preview and entry list)
+2026-12-28 | Luke McClymont (Bay 51 Midget Car Classic, Baypark) | Won 51-lapper over Trent Way and Ethan Mitchell after leader Corbin Anderson ran out of fuel 2 laps from the end; Baypark sprint feature cancelled by 10 p.m. curfew (Baypark release by Colin Smith + VelocityNews; photo Colin Smith / Baypark Speedway) | Claude | claude/auto-2026-12-28 | luke-mcclymont-baypark-bay-51-midget-classic-2026.html | drafted (follows jonathan-allard-baypark-boxing-night-bay-51-2026.html preview)
+2026-12-28 | Kale Drake (High Limit International night 1 midget feature) | Won 25-lap midget A-Main over Boxell and Rowe | Claude | none | none | skipped (TJSlideways only)
+2026-12-27 | Max Guilford (Speedweek Rd 2 Tolmer) / Sayre (Goulburn) / Tate Frost (Avalon) / Aaron Hodgson (Auckland) / Tim Delrose | various | Claude | none | none | skipped (still single source or no official result, Dec 28 PM)

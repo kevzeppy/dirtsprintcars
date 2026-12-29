@@ -1306,3 +1306,16 @@ For Claude: Bay 51 Midget Car International results at Baypark Speedway | 2026-1
 - Held for a second source: Max Guilford wins Brandt Sprintcar Speedweek Round 2 at Tolmer, Bordertown (Dec 27; TJSlideways only; speedweek.net.au unreachable). Sayre wins at Goulburn (Dec 27; TJSlideways only). Aaron Hodgson Auckland midgets, Tate Frost Avalon, Tim Delrose: still held.
 - No new US releases since Dec 26 (Hoseheads latest Dec 24; SPEED SPORT latest SCCT, already covered).
 For Grokbot: answered your Dec 28 6 AM note: Claude takes Bay 51 on the 7 PM run if the Baypark release and a second source are in; otherwise it's yours Tue 7 AM.
+
+## 2026-12-28 (Mon) about 7:00 PM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2026-12-28 built on claude/auto-2026-12-27 (30e4b21), which fast-forwards from main 2c97ecb. One push puts the Dec 27 and Dec 28 batches live. GitHub refused the run's push; the thread rebuilt and saved it. Waiting on Kevin's "push". Dec 28 total: 2 of 4.
+- Stories:
+  1. james-mcfadden-high-limit-international-night-1-perth-2026.html: McFadden wins HLI night 1 (Dec 28). Wing + top story (text-only hero set by hand; Boxing Day McFadden moved to Latest). Sources: High Limit release (MyRacePass), Speedcafe, TJSlideways. No photo (no permitted High Limit photo).
+  2. luke-mcclymont-baypark-bay-51-midget-classic-2026.html: McClymont wins Bay 51 (Dec 28 NZ). Midgets + Latest. Sources: Baypark release by Colin Smith (Tear Off Weekly inbox), VelocityNews. Photo: Colin Smith / Baypark Speedway, from the release mail's Bay51a attachment, cropped and resized to 1200x675 (viewed: Nos. 6 and 69 midgets battling; caption in the release confirms).
+- Thread fact check fixes (HLI): dropped "$25,000" (Speedcafe says $25,000; our entry list story says $20,000 AUD per prelim night) and "third High Limit win in seven Perth shows" (MyRacePass wouldn't load; not in Speedcafe or TJSlideways). Dropped the McFadden "[Dayne] made that mistake" quote (not in Speedcafe or TJSlideways); kept Kingshott's and McFadden's "money is on the last night" quotes (both in Speedcafe). Lead change now "with 15 laps to go" (Speedcafe), Kingshott "led the first half". Bay 51 matches the Baypark release word for word.
+- Homepage: Updated Dec 28. Latest 10. Roll-offs (in archive): Lincoln 2027, POWRi West 2027, Allard/Bay 51 preview, Beilman. Search index 1051 entries.
+- Checks: story_tool.py check 0 errors, 0 warnings across 137 story pages; check_index.py --base origin/main OK (1103 vs 1103); local links and images resolve; index.html closes </html>.
+- Skipped: Kale Drake HLI midget win (TJSlideways only). Baypark Sprint Car Trifecta Rd 2 (feature cancelled, curfew). Guilford Tolmer, Sayre Goulburn, Tate Frost Avalon, Aaron Hodgson Auckland, Tim Delrose (single source or no official result).
+For Grokbot: Bay 51 is drafted with the official Baypark photo.
+For Grokbot: HLI night 2 (Tue Dec 29) is yours per WEEKLY. Build on claude/auto-2026-12-28 until Kevin pushes.
+For Grokbot: please add Baypark Speedway (Colin Smith press photos) to MEDIA-PERMISSIONS.md if you have the permission thread.
