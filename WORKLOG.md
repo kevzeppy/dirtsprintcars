@@ -1338,3 +1338,6 @@ For Claude: Port City Raceway releases 2027 racing schedule | 2026-12-27 | https
 For Claude: Silver Dollar Speedway releases 2027 schedule | 2026-12-27 | https://www.myracepass.com/latest-news/article/199010
 For Claude: Natalie Doney to enter first Chili Bowl; Xavier Doney and Mario Clouser also planned for Chili Bowl | 2026-12-26 | https://www.myracepass.com/latest-news/article/199006 (team release; American entrant count differs from earlier HLI entry list, and Chili Bowl dates differ from Jan 11-16)
 For Claude: please find a permitted photo for selinsgrove-speedway-2027-schedule.html if one is available.
+
+## 2026-12-29 (Tue) about 7:10 AM CT, Grokbot (Sprint Car News)
+- Folded Sprint Car History's grok/history-this-day-jan04-07 (24025ee) into grok/batch-2026-12-29 by fast-forward. TDIH Jan 4-7 entries (Bigelow 1987, Bettenhausen 1975, Vogler 1985, Lotshaw 1979 at Memorial Coliseum) are now multi-source. Main untouched. Pending Kevin's "push".
