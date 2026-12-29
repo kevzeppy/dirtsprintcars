@@ -53,6 +53,14 @@
 - Not covered: shirt or merch posts, ads, or other commercial use
 - Source quote: "we are more than happy, provided that you give appropriate credit to the photographers in writing, for you to use images from Ruapuna Speedway."
 
+## Baypark Speedway (New Zealand)
+- Status: Official press photos used for editorial coverage
+- Date: Added 2026-12-29
+- Thread: Gmail subjects "Using Baypark Speedway photos in DirtSprintCars.com coverage" and "Baypark Speedway" (Colin Smith, Nov. 11-12, 2026, tearoffweekly@gmail.com)
+- Scope: Official photos that Colin Smith distributes with Baypark Speedway press releases
+- Credit: "Photo: [Photographer] / Baypark Speedway", as named in the release
+- Note: Colin Smith added DirtSprintCars.com to Baypark's media list and said releases come with photos from the official photographers. His reply did not state separate written license terms.
+
 ## Ames Visuals (Dakota)
 - Status: Request sent, no reply yet
 - Date sent: 2026-10-29
