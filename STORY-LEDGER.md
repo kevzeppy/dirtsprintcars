@@ -378,3 +378,12 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-26 | USAC MRA Sprint Car Series | 2027 schedule, second season; opens Apr 24 Springfield Raceway, ends Sep 25 Valley Speedway (MRA official schedule + USAC + Performance Racing Industry; conflicting race counts omitted; photo John Lee / USAC file) | Grokbot | grok/batch-2026-12-29 | usac-mra-sprint-car-2027-schedule.html | drafted
 2026-12-26 | Selinsgrove Speedway | 2027 schedule; first High Limit Racing visit Jul 22; Jim Nace Memorial Oct 8-9 (Selinsgrove release via MyRacePass; no photo) | Grokbot | grok/batch-2026-12-29 | selinsgrove-speedway-2027-schedule.html | drafted
 2026-12-27 | POWRi Jugo Superfoods Southwest EcoTec Midget League | 2027 schedule: 16 nights at three Arizona tracks, Mar 13-Nov 20 (POWRi release via MyRacePass; graphic POWRi) | Grokbot | grok/batch-2026-12-29 | powri-southwest-ecotec-midget-league-2027-schedule.html | drafted
+
+### Dec 30, 2026 (Wed) AM, Claude
+
+2026-12-29 | USAC East Coast Sprint Cars | 2027 schedule: 23 races, 12 tracks, PA/NJ/MD/DE; opens Apr 2 Williams Grove, ends Oct 9 Georgetown; first visits Thundering Rock (Jun 26) and Middleford (Oct 8); Selinsgrove 5 dates; release lists two races each on Apr 24 and Aug 28 (USAC + SPEED SPORT; photo Rich Forman / USAC, Drevicki file) | Claude | claude/auto-2026-12-30 | usac-east-coast-sprint-car-2027-schedule.html | drafted
+2026-12-29 | Western PA Sprint League | New 2027 combined point fund for ~20 410 races at Lernerville, Mercer, PPMS, Sharon, Tri City; 21 tentative dates Apr 16-Sep 11; $3,000 minimum to win; top 10 (maybe 15) paid; co-director Tyler Beichner (league release via Hoseheads; no photo) | Claude | claude/auto-2026-12-30 | western-pa-sprint-league-2027.html | drafted
+2026-12-28 | Buddy Kofoid (2026 All-HammerDown! Team) | Leads 24th All-HammerDown Team as Racers' Racing Series champion, 1,094 pts, 4 over Gravel | Claude | none | none | skipped (HammerDown release via Hoseheads only)
+2026-12-27 | Port City Raceway / Silver Dollar Speedway | 2027 schedules (Grokbot overflow) | Claude | none | none | skipped (MyRacePass pages would not load; no second copy found)
+2026-12-26 | Natalie Doney / Xavier Doney / Mario Clouser | Chili Bowl plans (Grokbot overflow) | Claude | none | none | skipped (team release dates and counts conflict with earlier coverage)
+2026-12-30 | High Limit International night 3 finale, Perth | Result | Claude | none | none | pending (no write-up yet at 7 AM CT; PM run)
