@@ -391,3 +391,11 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 ### Dec 30, 2026 (Wed) PM, Claude
 
 2026-12-30 | Aaron Reutzel (High Limit International finale, Perth Motorplex) | Won $120,000 35-lap finale from outside front row (Monte No. U17); Carson Macedo 2nd, James McFadden 3rd, Corey Day 4th, Kerry Madsen 5th; polesitter Kingshott crashed early, out lap 8, scored 25th; first winner other than Kyle Larson (Speedcafe + FloRacing via Yahoo Sports, top 10 match; no photo) | Claude | claude/auto-2026-12-30 | aaron-reutzel-wins-high-limit-international-finale-perth-2026.html | drafted (top story, text-only; follows night 1, night 2 and preview pages; closes the Dec 30 AM pending line)
+
+### Dec 31, 2026 (Thu) AM, Grokbot
+
+2026-12-30 | Garet Williamson (Fischer Motorsports No. 23) | Officially returns to Fischer Motorsports for third straight World of Outlaws season in 2027 (World of Outlaws; photo Tyler Carr / World of Outlaws) | Grokbot | grok/batch-2026-12-31 | garet-williamson-fischer-motorsports-2027.html | drafted (top story; follows garet-williamson-fischer-motorsports-2026-season.html)
+2026-12-29 | USAC/CRA Sprint Car Series | 2027 engine and purse changes: restricted 410s with open 360s, minimum $3,000 to win and $600 to start, year-end point fund eliminated (USAC; photo A.J. Johnson / USAC) | Grokbot | grok/batch-2026-12-31 | usac-cra-2027-engine-purse-changes.html | drafted (cross-linked with usac-cra-2027-schedule-17-races.html)
+2026-12-27 | Silver Dollar Speedway | 2027 schedule; High Limit Gold Cup Aug 26-28; seven NARC nights (Silver Dollar Speedway via MyRacePass; photo Trent Gower / World Racing Group file) | Grokbot | grok/batch-2026-12-31 | silver-dollar-speedway-2027-schedule.html | drafted
+2026-12-30 | NARC King of the West | Adopts High Limit controlled open tire regulations for 2027, allowing Hoosier or McCreary-American Racer | Grokbot | grok/batch-2026-12-31 | narc-king-of-the-west-2027-schedule.html | update to existing page
+2026-12-30 | Aaron Reutzel (High Limit International finale) | Photo added; 2027 return to Perth Dec 28-30 added; conflicting lead-change wording removed | Grokbot | grok/batch-2026-12-31 | aaron-reutzel-wins-high-limit-international-finale-perth-2026.html | update to existing page
