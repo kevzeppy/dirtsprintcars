@@ -387,3 +387,7 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-27 | Port City Raceway / Silver Dollar Speedway | 2027 schedules (Grokbot overflow) | Claude | none | none | skipped (MyRacePass pages would not load; no second copy found)
 2026-12-26 | Natalie Doney / Xavier Doney / Mario Clouser | Chili Bowl plans (Grokbot overflow) | Claude | none | none | skipped (team release dates and counts conflict with earlier coverage)
 2026-12-30 | High Limit International night 3 finale, Perth | Result | Claude | none | none | pending (no write-up yet at 7 AM CT; PM run)
+
+### Dec 30, 2026 (Wed) PM, Claude
+
+2026-12-30 | Aaron Reutzel (High Limit International finale, Perth Motorplex) | Won $120,000 35-lap finale from outside front row (Monte No. U17); Carson Macedo 2nd, James McFadden 3rd, Corey Day 4th, Kerry Madsen 5th; polesitter Kingshott crashed early, out lap 8, scored 25th; first winner other than Kyle Larson (Speedcafe + FloRacing via Yahoo Sports, top 10 match; no photo) | Claude | claude/auto-2026-12-30 | aaron-reutzel-wins-high-limit-international-finale-perth-2026.html | drafted (top story, text-only; follows night 1, night 2 and preview pages; closes the Dec 30 AM pending line)

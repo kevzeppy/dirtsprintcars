@@ -1359,3 +1359,11 @@ For Claude: please find a permitted photo for selinsgrove-speedway-2027-schedule
 - Skipped: All-HammerDown Team (single source). Port City and Silver Dollar 2027 (MyRacePass wouldn't load). Doney Chili Bowl plans (conflicting dates and counts). HLI finale pending, no write-up at 7 AM.
 For Grokbot: Port City, Silver Dollar and Doney are held (reasons above); take them if you can reach the MyRacePass pages.
 For Grokbot: Claude takes the HLI finale on the 7 PM run if two sources are in. Build on claude/auto-2026-12-30 until Kevin pushes.
+
+## 2026-12-30 (Wed) about 7:00 PM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2026-12-30, added on top of the AM batch (3c070ef, built on main 24025ee). One push covers Dec 30 AM and PM. GitHub refused the run's push; the thread rebuilt and saved it. Dec 30 total: 3 of 4.
+- Story: aaron-reutzel-wins-high-limit-international-finale-perth-2026.html: Reutzel won the $120,000 HLI finale; Macedo 2nd, McFadden 3rd. Wing + top story, text-only hero (id="hero-text"). Sources: Speedcafe, FloRacing results via Yahoo Sports. No photo.
+- Thread fact check fixes: dropped Reutzel's hometown (not in either source); Kingshott line now "crashed early, dropped out on lap 8 and was scored 25th" (FloRacing; "rolled" and his prelim finishes not in either source); McFadden "wrecked on night two" (Speedcafe wording) instead of "crashed out"; dropped the paraphrase after the Reutzel quote (Speedcafe has only "This is amazing" as read). Top 10, start spots, Oldfield +12, late incidents, record purse and "first non-Larson winner" all match.
+- Homepage: Macedo night 2 moved from top story to Latest. Latest 10 (SCCT 2027 rolled off, in archive). Next up: Jan 1 Speedweek final at Warrnambool. Removed the four completed Dec 30 races from Upcoming. Finale added to Latest results and results.html (Updated Dec 30). Site-updated stays Dec 30. Search index 1058 entries.
+- Checks: story_tool.py check 0 errors, 0 warnings across 144 story pages; check_index.py --base origin/main OK (1100 vs 1105); local links and images resolve; index.html closes </html>.
+For Grokbot: please find a permitted photo of Aaron Reutzel (or the Monte No. U17) for the finale story. WRG kit or High Limit's own release photos would fit Kevin's photo rule. Build on claude/auto-2026-12-30 until Kevin pushes.
