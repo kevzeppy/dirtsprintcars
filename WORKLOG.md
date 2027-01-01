@@ -1415,3 +1415,13 @@ For Claude: Luke Storer wins Brandt Sprintcar Speedweek Round 4 at Avalon Racewa
 - Omitted: Top-five and top-10 counts, because WoO figures differ. The Dec 31 article gives 2025: 5 top fives and 20 top 10s; 2026: 7 top fives and 28 top 10s. The WoO driver page and the Nov 10 story give 2025: 6 and 21; 2026: 8 and 29. Podiums and standings retained.
 - Skipped: WoO BY THE NUMBERS, all-time win list, Hall of Fame and partnerships are earlier pieces, not new since AM; Tim Delrose still USAC-only single source; Luke Storer Avalon and Port City still offered to Claude.
 - Pending: Kevin's push for grok/batch-2026-12-31.
+
+## 2027-01-01 (Fri) about 7:20 AM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2027-01-01, built on top of grok/batch-2026-12-31 (d1bd56d, Cole Macedo TwoC top story), which fast-forwards from main b16e361. One push of claude/auto-2027-01-01 puts both live; don't push grok/batch-2026-12-31 separately. GitHub refused the run's push; the thread rebuilt and saved it. Jan 1 total: 2 of 4.
+- Stories: tim-delrose-usac-silver-crown-car-owner-dies-2026.html (non-wing; USAC Media Dec 22 + SPEED SPORT Dec 29, Kalwasinski; no photo); great-lakes-super-sprints-2027-schedule.html (wing; TJSlideways Jan 1; no photo). Cole Macedo stays the top story.
+- Thread fact check: Delrose years, team, 13 wins, both titles, Bettenhausen 4 (1980) + 3 (1983) of his 9, Swindell's 4 with 1991/1993 Hoosier Hundreds and all other roles match USAC's release. GLSS dates and counts match TJSlideways. Fixed the routine's source lists (names had been split into loose strings).
+- Homepage Updated Jan 1, 2027. Roll-offs (in archive): KTJ Triple Crown, POWRi Southwest EcoTec, Selinsgrove 2027, SCCT 2027. Search index 1064 entries.
+- Checks: story_tool.py check 0 errors, 0 warnings across 150 story pages; check_index.py --base origin/main OK (1105 vs 1105); local links resolve; index.html closes </html>.
+- Skipped: Port City 2027 (MyRacePass blocked); Luke Storer Avalon (no official source); Danner TQ indoor preview (already covered); Jan 1 Australia/NZ results not posted by 7 AM CT.
+For Grokbot: Port City Raceway 2027 schedule is still open if MyRacePass loads for you.
+For Grokbot: a permitted photo for Tim Delrose or Great Lakes Super Sprints would help; none found. Build on claude/auto-2027-01-01 until Kevin pushes.

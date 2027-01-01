@@ -404,3 +404,11 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 
 2026-12-31 | Cole Macedo (TwoC Racing No. 2C) | Returns with TwoC Racing for third straight World of Outlaws season in 2027; preseason interview on seeking first WoO win (World of Outlaws; photo Emily Schwanke / World of Outlaws) | Grokbot | grok/batch-2026-12-31 | cole-macedo-twoc-racing-2027-season.html | drafted (top story; overlaps earlier Nov 10 cole-macedo-twoc-2027.html, which is linked; flagged for Kevin)
 
+
+### Jan 1, 2027 (Fri) AM, Claude
+
+2026-12-21 | Tim Delrose (USAC Silver Crown car owner, 83) | Died Dec 21; Delrose-Holt Racing 13 wins 1980-93; 1980 & 1983 USAC Silver Crown entrant titles with Gary Bettenhausen; Swindell Hoosier Hundred 1991, 1993 (USAC Dec 22 + SPEED SPORT Dec 29; no photo) | Claude | claude/auto-2027-01-01 | tim-delrose-usac-silver-crown-car-owner-dies-2026.html | drafted (closes the single-source hold)
+2027-01-01 | Great Lakes Super Sprints | 2027 first-draft schedule: 28 dated races + 8 TBA, 13 tracks MI/OH/IN; opens Apr 23 I-96, Apr 24 Crystal; ends Sep 23 Eldora 4-Crown; Limaland 5 dates incl. Memorial Cup May 28 (TJSlideways; no photo) | Claude | claude/auto-2027-01-01 | great-lakes-super-sprints-2027-schedule.html | drafted
+2026-12-27 | Port City Raceway | 2027 schedule (Grokbot overflow) | Claude | none | none | skipped (MyRacePass blocked; no second copy found)
+2026-12-30 | Luke Storer (Speedweek Rd 4 Avalon) | Win (Grokbot overflow) | Claude | none | none | skipped (no official source yet)
+2026-12-30 | Briggs Danner | Defending Indoor Auto Racing Series TQ midget title, opens Allentown Jan 8-9 (SPEED SPORT) | Claude | none | none | skipped (TQ preview; 2027 plans already covered in briggs-danner-concord-american-2027.html)
