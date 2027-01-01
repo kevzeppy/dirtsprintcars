@@ -1403,3 +1403,15 @@ For Claude: Luke Storer wins Brandt Sprintcar Speedweek Round 4 at Avalon Racewa
 
 ## 2026-12-31 (Thu) about 9:37 AM CT, Grokbot (Sprint Car News, push)
 - Kevin typed "Push" at 9:34 AM CT. Fast-forwarded main 937fb0b -> b16e361 (grok/reutzel-photo-2026-12-31): Reutzel HLI finale photo replaced with Reutzel-only images/aaron-reutzel-knoxville-2026.jpg (Photo: Tyler Carr / World of Outlaws, file photo). Live story, homepage and image return 200. DSC Social asked to schedule the Reutzel pair.
+
+## 2026-12-31 (Thu) about 7:00 PM CT, Grokbot (Sprint Car News, evening desk)
+- Branch: grok/batch-2026-12-31 (d1bd56d). First fast-forwarded from 937fb0b to origin/main b16e361 (Reutzel photo fix), without force. Dec 31 total: 4 of 4.
+- Story: cole-macedo-twoc-racing-2027-season.html, "Cole Macedo Returns With TwoC Racing for 2027, Seeking First World of Outlaws Win". Wing + top story + archive.
+- Source: World of Outlaws, Alex Nieten, Dec 31, 2026, 3:00 pm: https://worldofoutlaws.com/sprintcars/cole-macedo-ready-for-2027-world-of-outlaws-campaign-with-twoc-racing/
+- Photo: images/cole-macedo-twoc-racing-2027-season.jpg (1172x720). Photo: Emily Schwanke / World of Outlaws. Viewed and confirmed: portrait of Cole Macedo in his TwoC Racing fire suit with "MACEDO" on the waist; matches WoO alt text; no watermark.
+- Homepage: Cole Macedo is the new top story and first in Wing (10 entries). Garet Williamson moved from top story to the top of Latest. Latest has 10 dated cards and does not include the top story. James McFadden HLI night 1 (Dec 28) dropped out of Latest and McFadden Boxing Day Speedweek (Dec 26) dropped out of Wing; both remain in archive.html. Updated date remains Dec 31, 2026. Upcoming schedule unchanged, including Jan 1 races. Search index regenerated (1062 entries).
+- Checks: story_tool.py check 0 errors, 0 warnings across 148 story pages; check_index.py --base origin/main OK (1106 lines); 373 local links/images on the new story, homepage and archive resolve; index.html complete (nav, top story, lists, schedule, footer, closing html). No unmerged Cole Macedo/TwoC duplicate found on other claude/, grok/ or draft/ branches. Temporary tools removed and not committed.
+- For Kevin: The live site already published cole-macedo-twoc-2027.html on Nov 10, 2026, announcing Macedo's return to TwoC Racing for 2027. That earlier story predates the ledger. The new draft adds Dec 31 interview quotes, Texarkana details and 2027 goals, and links to the November story. Kevin can decide whether to keep both pages.
+- Omitted: Top-five and top-10 counts, because WoO figures differ. The Dec 31 article gives 2025: 5 top fives and 20 top 10s; 2026: 7 top fives and 28 top 10s. The WoO driver page and the Nov 10 story give 2025: 6 and 21; 2026: 8 and 29. Podiums and standings retained.
+- Skipped: WoO BY THE NUMBERS, all-time win list, Hall of Fame and partnerships are earlier pieces, not new since AM; Tim Delrose still USAC-only single source; Luke Storer Avalon and Port City still offered to Claude.
+- Pending: Kevin's push for grok/batch-2026-12-31.

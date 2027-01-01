@@ -399,3 +399,8 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-27 | Silver Dollar Speedway | 2027 schedule; High Limit Gold Cup Aug 26-28; seven NARC nights (Silver Dollar Speedway via MyRacePass; photo Trent Gower / World Racing Group file) | Grokbot | grok/batch-2026-12-31 | silver-dollar-speedway-2027-schedule.html | drafted
 2026-12-30 | NARC King of the West | Adopts High Limit controlled open tire regulations for 2027, allowing Hoosier or McCreary-American Racer | Grokbot | grok/batch-2026-12-31 | narc-king-of-the-west-2027-schedule.html | update to existing page
 2026-12-30 | Aaron Reutzel (High Limit International finale) | Photo added; 2027 return to Perth Dec 28-30 added; conflicting lead-change wording removed | Grokbot | grok/batch-2026-12-31 | aaron-reutzel-wins-high-limit-international-finale-perth-2026.html | update to existing page
+
+### Dec 31, 2026 (Thu) PM, Grokbot
+
+2026-12-31 | Cole Macedo (TwoC Racing No. 2C) | Returns with TwoC Racing for third straight World of Outlaws season in 2027; preseason interview on seeking first WoO win (World of Outlaws; photo Emily Schwanke / World of Outlaws) | Grokbot | grok/batch-2026-12-31 | cole-macedo-twoc-racing-2027-season.html | drafted (top story; overlaps earlier Nov 10 cole-macedo-twoc-2027.html, which is linked; flagged for Kevin)
+
