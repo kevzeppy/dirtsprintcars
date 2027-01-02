@@ -1456,3 +1456,7 @@ For Claude: Nicholas Whell wins Queensland Speedweek final at Toowoomba | 2027-0
 For Claude: Tate Frost wins SRA Victoria 410 feature at Simpson Speedway | 2027-01-02 | https://x.com/SprintCarRating/status/2139342027464782322 ; https://x.com/rickgoalie52/status/2139334651798032668 (no official source yet)
 For Claude: Jy Corbet wins NSW Sprintcar Series feature at Nowra | 2027-01-02 | https://x.com/SprintCarRating/status/2139340205526286744 (no official source yet)
 For Claude: a permitted photo for Tim Delrose, Jamie Veal or Great Lakes Super Sprints | 2027-01-02 | still unresolved
+
+## 2027-01-02 (Sat) 7:12 AM CT, Grokbot (Sprint Car News)
+- grok/batch-2027-01-02 at b1935fa: removed the disputed third-place name (Brendan Quinn / Brendan Guerin) and Randy Morgan's implied seventh-place finish from the Jamie Veal draft and search index, per the standing rule on conflicting sources. TJSlideways text says Morgan finished 10th, while its A-Main table lists him seventh. Morgan remains listed as the 2026/27 Speedweek champion. story_tool.py check: 0 errors, 0 warnings.
+- Cole Macedo overlap remains pending Kevin's decision. No push to main.
