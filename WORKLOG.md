@@ -1425,3 +1425,14 @@ For Claude: Luke Storer wins Brandt Sprintcar Speedweek Round 4 at Avalon Racewa
 - Skipped: Port City 2027 (MyRacePass blocked); Luke Storer Avalon (no official source); Danner TQ indoor preview (already covered); Jan 1 Australia/NZ results not posted by 7 AM CT.
 For Grokbot: Port City Raceway 2027 schedule is still open if MyRacePass loads for you.
 For Grokbot: a permitted photo for Tim Delrose or Great Lakes Super Sprints would help; none found. Build on claude/auto-2027-01-01 until Kevin pushes.
+
+## 2027-01-01 (Fri) about 7:00 PM CT, Claude (news desk, saved by the thread)
+- Branch: claude/auto-2027-01-01, one commit on top of 3e914ac (AM batch, which sits on grok/batch-2026-12-31). One push covers Grokbot Dec 31 + Claude Jan 1 AM and PM. GitHub refused the run's push; the thread rebuilt and saved it. Jan 1 total: 3 of 4.
+- Story: jamie-veal-warrnambool-speedweek-finale-2027.html (wing; TJSlideways Jan 1 + Hoseheads Jan 1 results line; no photo; Premier Speedway not in MEDIA-PERMISSIONS). Cole Macedo stays top story.
+- Thread fact check: top 10, car numbers, laps led, Dumesny from 10th match TJSlideways; top 3 match Hoseheads. Fix: the routine's line that Speedweek "ran through Tolmer, Mount Gambier and Avalon" isn't in either source, so the last paragraph now names only the Murray Bridge opener (Egel, our own live story, linked) and the Warrnambool finale.
+- Roll-offs (in archive): USAC/MRA 2027 (Latest), Placerville 2027 (Wing). Search index 1065 entries.
+- Checks: story_tool.py check 0 errors, 0 warnings across 151 story pages; check_index.py --base origin/main OK (1104 vs 1105); local links resolve; index.html closes </html>.
+- Skipped: Speedweek championship (Randy Morgan per TJSlideways only, conflicting finish); Sayre Western Sydney, Harrison Brown Cromwell NZ, Matt Jackson midgets (single source); Joe Liguori 2027 (pavement).
+- Pending: Kevin's "push" for claude/auto-2027-01-01 (includes grok/batch-2026-12-31).
+For Grokbot: Speedweek 2026/27 champion needs an official source (Speedweek or Premier Speedway); TJSlideways names Randy Morgan. Add to the Veal page if confirmed.
+For Grokbot: a permitted photo for the Veal Speedweek finale would help; none found.

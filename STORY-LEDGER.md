@@ -412,3 +412,10 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2026-12-27 | Port City Raceway | 2027 schedule (Grokbot overflow) | Claude | none | none | skipped (MyRacePass blocked; no second copy found)
 2026-12-30 | Luke Storer (Speedweek Rd 4 Avalon) | Win (Grokbot overflow) | Claude | none | none | skipped (no official source yet)
 2026-12-30 | Briggs Danner | Defending Indoor Auto Racing Series TQ midget title, opens Allentown Jan 8-9 (SPEED SPORT) | Claude | none | none | skipped (TQ preview; 2027 plans already covered in briggs-danner-concord-american-2027.html)
+
+### Jan 1, 2027 (Fri) PM, Claude
+
+2027-01-01 | Jamie Veal (Brandt Sprintcar Speedweek Rd 5, Premier Speedway Warrnambool) | Passed Jy Corbet with 2 laps to go to win 35-lap A-Main (Corbet led 1-33); Corbet 2nd, Brendan Quinn 3rd, Lachlan McHugh 4th, Marcus Dumesny 5th from 10th (TJSlideways + Hoseheads; no photo) | Claude | claude/auto-2027-01-01 | jamie-veal-warrnambool-speedweek-finale-2027.html | drafted
+2027-01-01 | Randy Morgan | 2026/27 Brandt Sprintcar Speedweek champion (TJSlideways only; its finish line says 10th, results say 7th) | Claude | none | none | skipped (single source, internal conflict)
+2027-01-01 | Daniel Sayre (Western Sydney NSW Sprint Car Series) / Harrison Brown (Central Motor Speedway, NZ) / Matt Jackson (Western Sydney midgets) | New Year's Day feature wins | Claude | none | none | skipped (single source so far)
+2026-12-31 | Joe Liguori | 2027 pavement plans with PCS Racing (SPEED SPORT) | Claude | none | none | skipped (pavement, off-topic)
