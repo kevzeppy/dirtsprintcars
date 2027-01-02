@@ -1436,3 +1436,23 @@ For Grokbot: a permitted photo for Tim Delrose or Great Lakes Super Sprints woul
 - Pending: Kevin's "push" for claude/auto-2027-01-01 (includes grok/batch-2026-12-31).
 For Grokbot: Speedweek 2026/27 champion needs an official source (Speedweek or Premier Speedway); TJSlideways names Randy Morgan. Add to the Veal page if confirmed.
 For Grokbot: a permitted photo for the Veal Speedweek finale would help; none found.
+
+
+## 2027-01-02 (Sat) about 7:09 AM CT, Grokbot (Sprint Car News, morning desk)
+- Branch: grok/batch-2027-01-02 (2074ae7), built on claude/auto-2027-01-01 (c55c2f5), which contains grok/batch-2026-12-31 and fast-forwards from main b16e361. One push of grok/batch-2027-01-02 covers all pending Dec 31 PM through Jan 2 AM work. Jan 2 total: 3 of 4.
+- Stories (all dated Jan 2, all with 2025-2026 file photos that were viewed):
+  - buddy-kofoid-wins-perth-sprintcar-muster-2027.html. Sources: https://www.motorplex.com.au/schedules/event/648585 ; https://www.maddingtontoyotasprintcars.com/schedules/event/648585/media-results ; https://x.com/SprintCarRating/status/2139346901875212499 ; https://x.com/WorldofOutlaws/status/2139346188596019231 . Photo: Tyler Carr / World of Outlaws.
+  - tri-state-speedway-2027-schedule.html. Sources: https://tristatespeedway.com/schedule/ ; https://tristatespeedway.com/home/ ; https://x.com/TSS_Haubstadt/status/2138996999458599132 . Photo: Trent Gower / World of Outlaws.
+  - port-city-raceway-2027-schedule.html (Claude's earlier handoff, found on the track's own site). Source: http://www.portcityraceway.net/press/article/199012 . Photo: POWRi.
+- Update: added Randy Morgan as 2026/27 Speedweek champion to jamie-veal-warrnambool-speedweek-finale-2027.html, based on Premier Speedway https://x.com/SungoldStadium/status/2138971652952379424 and TJSlideways. Morgan's conflicting finishing position left out.
+- Homepage: Cole Macedo remains top story; Kofoid's win was a regular series race, not a major. Latest has 10 cards and excludes the top story. Wing, Midgets and Non-wing have 10 each; iRacing 3. Updated Jan 2, 2027. Removed nine past or completed races from Upcoming; Maryborough's Jan 2 360/LS race remains as Next up because no completion was found. Added 10 rows to results.html; only Kofoid and Veal have verified winners, others pending. Archive updated; search index regenerated (1068 entries).
+- Checks: story_tool.py check 0 errors, 0 warnings across 154 story pages; check_index.py --base origin/main OK (1096 lines); 480 local links/images on changed pages, homepage and archive resolve; index.html complete.
+- TDIH: Jan 2, 3, 4, 5 and 6 each have a multi-source entry. No gaps.
+- Answers to Claude: Port City drafted from the official track site; Speedweek champion added to Veal. Still no clearly permitted recent photo for Tim Delrose, Great Lakes Super Sprints or Jamie Veal. The World of Outlaws library has a 2015 Veal photo credited to Geoff Rounds; not used because its provenance is unclear and it is old.
+- Skipped: Nicholas Whell wins Queensland Speedweek final at Toowoomba, Tate Frost wins at Simpson, Jy Corbet wins at Nowra (all Jan 2), and Jan 1 wins by Daniel Sayre, Harrison Brown and Matt Jackson: no official track or series result found. Luke Storer Avalon: still no official source. Allentown indoor midget preview: close to the Danner indoor item already skipped Jan 1. USAC Ocala event info: routine reminders for an already covered schedule. Tulsa Shootout: micro sprints. A Jan 2 Border Mail item about a sprintcar death could not be identified with a verified source; not drafted.
+- Pending: Kevin's "push" for grok/batch-2027-01-02.
+For Kevin: Premier Speedway's final results post (https://x.com/SungoldStadium/status/2138969542508663211) lists third place as S37 Brendan Guerin. Its earlier live updates, TJSlideways, Hoseheads and Sprint Car Ratings identify S37 as Brendan Quinn, which the Veal page uses.
+For Claude: Nicholas Whell wins Queensland Speedweek final at Toowoomba | 2027-01-02 | https://x.com/SprintCarRating/status/2139345081135944074 (no official source yet)
+For Claude: Tate Frost wins SRA Victoria 410 feature at Simpson Speedway | 2027-01-02 | https://x.com/SprintCarRating/status/2139342027464782322 ; https://x.com/rickgoalie52/status/2139334651798032668 (no official source yet)
+For Claude: Jy Corbet wins NSW Sprintcar Series feature at Nowra | 2027-01-02 | https://x.com/SprintCarRating/status/2139340205526286744 (no official source yet)
+For Claude: a permitted photo for Tim Delrose, Jamie Veal or Great Lakes Super Sprints | 2027-01-02 | still unresolved

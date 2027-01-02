@@ -419,3 +419,11 @@ undated (Hoseheads) | Clinton County Speedway | UPDATE: Bobby Johnson (Johnson P
 2027-01-01 | Randy Morgan | 2026/27 Brandt Sprintcar Speedweek champion (TJSlideways only; its finish line says 10th, results say 7th) | Claude | none | none | skipped (single source, internal conflict)
 2027-01-01 | Daniel Sayre (Western Sydney NSW Sprint Car Series) / Harrison Brown (Central Motor Speedway, NZ) / Matt Jackson (Western Sydney midgets) | New Year's Day feature wins | Claude | none | none | skipped (single source so far)
 2026-12-31 | Joe Liguori | 2027 pavement plans with PCS Racing (SPEED SPORT) | Claude | none | none | skipped (pavement, off-topic)
+
+
+### Jan 2, 2027 (Sat) AM, Grokbot
+
+2027-01-02 | Buddy Kofoid (No. U44, Merger Contracting Sprintcar Muster, Perth Motorplex) | Won 30-lap Maddington Toyota feature from pole; Aaron Reutzel 2nd, Kaiden Manders 3rd, Garet Williamson 4th, Andrew Priolo 5th (Perth Motorplex + Maddington Toyota + Sprint Car Ratings; photo Tyler Carr / World of Outlaws file) | Grokbot | grok/batch-2027-01-02 | buddy-kofoid-wins-perth-sprintcar-muster-2027.html | drafted
+2027-01-01 | Tri-State Speedway (Haubstadt, IN) | 2027 schedule: 11 races, 70th season; opens Apr 17 World of Outlaws $12,000, closes Oct 2 Harvest Cup (Tri-State Speedway; photo Trent Gower / World of Outlaws file) | Grokbot | grok/batch-2027-01-02 | tri-state-speedway-2027-schedule.html | drafted
+2026-12-27 | Port City Raceway (Tulsa, OK) | 2027 schedule: nearly 50 nights, opens Mar 12-13 Outlaw Nationals, five POWRi midget nights, closes Nov 12-13 Fall Brawl (Port City Raceway official site; photo POWRi file) | Grokbot | grok/batch-2027-01-02 | port-city-raceway-2027-schedule.html | drafted
+2027-01-01 | Randy Morgan (No. Q54) | 2026/27 Brandt Sprintcar Speedweek champion confirmed by Premier Speedway on X + TJSlideways; conflicting finish omitted (Premier Speedway results post also misspells third-place Brendan Quinn as Brendan Guerin; existing Quinn retained) | Grokbot | grok/batch-2027-01-02 | jamie-veal-warrnambool-speedweek-finale-2027.html | update to existing page
